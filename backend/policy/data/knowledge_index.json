@@ -1,0 +1,23 @@
+{
+  "sources_sha256": {
+    "demoshop_service_standard.md": "8c325a51eef2654ffa5eb38662b302929bf52a393f76c10589ef46d4393c0e00",
+    "demoshop_catalog.md": "742f949f49ec2d89d7f161b4ae0bfceba037dd684efa1234038a1bf90193cc03"
+  },
+  "version": "1.3.1",
+  "chunk_version": "service-h3-v2",
+  "chunking_sha256": "67e845677651090897ad22ed90ae21103edfdec76c219ababe0c339f7f11cfbc",
+  "normalization_sha256": "5c32900ee77634555d327802255c5cd17c029107a13806703399bdf2b4b091e4",
+  "model": "intfloat/multilingual-e5-small",
+  "revision": "614241f622f53c4eeff9890bdc4f31cfecc418b3",
+  "dimension": 384,
+  "normalized": true,
+  "imports_sha256": "",
+  "index_version": "5da90dd460d3c2219975015e",
+  "collection": "demoshop_service_5da90dd460d3c2219975015e_377562f8",
+  "count": 60,
+  "encoded_chunks": 0,
+  "reused_chunks": 60,
+  "metadata_rows_written": 0,
+  "unchanged": true,
+  "documents": 60
+}

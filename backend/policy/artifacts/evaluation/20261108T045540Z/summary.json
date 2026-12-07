@@ -1,0 +1,1561 @@
+{
+  "benchmark_version": "2.0",
+  "manifest": {
+    "policy_id": "demo-shop-refund",
+    "policy_version": "1.0",
+    "effective_from": "2026-10-01",
+    "currency": "CNY",
+    "source": "data/refund_policy.md",
+    "original_source": "D:\\MyPython_code\\DemoShop_docs\\# Demo Shop 演示退款政策.md",
+    "source_sha256": "8ad81edf7f7ea07f1cfe9e12f19526a097d640dedd88e8eebb2d2e503beef11e",
+    "chunk_version": "pol-h3-v1",
+    "rule_version": "demo-shop-python-1.0"
+  },
+  "knowledge_manifest": {
+    "schema_version": 1,
+    "origin": "user-authorized fictional DemoShop merchant documents",
+    "effective_from": "2026-11-08",
+    "version": "1.0",
+    "refund_authority": "unchanged demo-shop-refund 1.0; service/catalog never overrides Python rules",
+    "sources": [
+      {
+        "path": "demoshop_service_standard.md",
+        "prefix": "SVC",
+        "document_id": "demo-shop-service",
+        "sha256": "1e1fdfa5643dee77cb45bd9c47b75856dc40176f6d16147c47ee4284a106cd71"
+      },
+      {
+        "path": "demoshop_catalog.md",
+        "prefix": "CAT",
+        "document_id": "demo-shop-catalog",
+        "sha256": "96265a3b9995616183f17a2bccba23f3322dafc095f2eea6143e50abe02c2a12"
+      }
+    ]
+  },
+  "semantic_index": {
+    "policy_id": "demo-shop-refund",
+    "policy_version": "1.0",
+    "source_sha256": "8ad81edf7f7ea07f1cfe9e12f19526a097d640dedd88e8eebb2d2e503beef11e",
+    "chunk_version": "pol-h3-v1",
+    "model": "intfloat/multilingual-e5-small",
+    "revision": "614241f622f53c4eeff9890bdc4f31cfecc418b3",
+    "dimension": 384,
+    "query_prefix": "query: ",
+    "passage_prefix": "passage: ",
+    "normalized": true,
+    "index_version": "cc47a12d3a1b336608cc13dc",
+    "collection": "demoshop_cc47a12d3a1b336608cc13dc",
+    "count": 32
+  },
+  "service_index": {
+    "sources_sha256": {
+      "demoshop_service_standard.md": "1e1fdfa5643dee77cb45bd9c47b75856dc40176f6d16147c47ee4284a106cd71",
+      "demoshop_catalog.md": "96265a3b9995616183f17a2bccba23f3322dafc095f2eea6143e50abe02c2a12"
+    },
+    "version": "1.0",
+    "chunk_version": "service-h3-v1",
+    "model": "intfloat/multilingual-e5-small",
+    "revision": "614241f622f53c4eeff9890bdc4f31cfecc418b3",
+    "dimension": 384,
+    "normalized": true,
+    "collection": "demoshop_service_7f7a6cef3ded822a9f865ec0",
+    "index_version": "7f7a6cef3ded822a9f865ec0",
+    "count": 48,
+    "documents": 28
+  },
+  "case_sha256": "a930027056203494cb9dff65c4c6490942c0bc8efa2922ca1c5284980422184a",
+  "case_count": 200,
+  "scenario_groups": 86,
+  "origin": "Synthetic authored benchmark, not production or externally blinded evaluation",
+  "split_policy": "All variants of a scenario remain in one split; old 26 questions are legacy regression only",
+  "generation": "not run; retrieval/evidence only, no answer accuracy claim",
+  "query_rewrite": false,
+  "cold_load_seconds": 5.6976135999998405,
+  "timing": "Warm serial query latency; no concurrency/production latency claim",
+  "baseline_change": "Chinese lexical tokenizer fixed; zero vectors return no hits. Earlier 26-case English-only lexical scores are not a fair improvement baseline.",
+  "methods": {
+    "keyword": {
+      "dev": {
+        "n": 45,
+        "answerable_n": 42,
+        "raw": {
+          "1": {
+            "hit": 0.5476190476190477,
+            "complete": 0.3333333333333333,
+            "mrr": 0.5476190476190477,
+            "necessary_recall": 0.42857142857142855
+          },
+          "3": {
+            "hit": 0.8571428571428571,
+            "complete": 0.7857142857142857,
+            "mrr": 0.6944444444444444,
+            "necessary_recall": 0.8293650793650794
+          },
+          "5": {
+            "hit": 0.9761904761904762,
+            "complete": 0.9047619047619048,
+            "mrr": 0.7206349206349206,
+            "necessary_recall": 0.9484126984126985
+          }
+        },
+        "final_evidence_complete": 0.9761904761904762,
+        "no_answer_correct": 3,
+        "no_answer_n": 3,
+        "mean_raw_latency_s": 0.00165108666668756,
+        "mean_evidence_characters": 2649.0666666666666,
+        "raw_incomplete_cases": [
+          {
+            "id": "P035",
+            "group": "policy:dates",
+            "query": "订单上收货比购买还早，能直接判定符合退款吗？",
+            "missing": [
+              "POL-005"
+            ]
+          },
+          {
+            "id": "P046",
+            "group": "policy:confirmed_exception",
+            "query": "电子设备通电后确认故障，这个例外豁免哪些限制？",
+            "missing": [
+              "POL-003"
+            ]
+          },
+          {
+            "id": "P047",
+            "group": "policy:confirmed_exception",
+            "query": "有已确认缺陷但超过七天，还能靠缺陷例外直接通过吗？",
+            "missing": [
+              "POL-003"
+            ]
+          },
+          {
+            "id": "P058",
+            "group": "policy:amount_boundary",
+            "query": "1000.00元的商品需要客服审批吗？",
+            "missing": [
+              "POL-006"
+            ]
+          }
+        ],
+        "version_mixed_count": 0
+      },
+      "holdout": {
+        "n": 15,
+        "answerable_n": 15,
+        "raw": {
+          "1": {
+            "hit": 0.4666666666666667,
+            "complete": 0.26666666666666666,
+            "mrr": 0.4666666666666667,
+            "necessary_recall": 0.36666666666666664
+          },
+          "3": {
+            "hit": 0.6666666666666666,
+            "complete": 0.6,
+            "mrr": 0.5555555555555556,
+            "necessary_recall": 0.6333333333333333
+          },
+          "5": {
+            "hit": 0.9333333333333333,
+            "complete": 0.9333333333333333,
+            "mrr": 0.6122222222222222,
+            "necessary_recall": 0.9333333333333333
+          }
+        },
+        "final_evidence_complete": 1.0,
+        "no_answer_correct": 0,
+        "no_answer_n": 0,
+        "mean_raw_latency_s": 0.001493433333325811,
+        "mean_evidence_characters": 2889.4,
+        "raw_incomplete_cases": [
+          {
+            "id": "P084",
+            "group": "policy:partial",
+            "query": "只申请退掉商品金额的一半可以吗？",
+            "missing": [
+              "POL-001"
+            ]
+          }
+        ],
+        "version_mixed_count": 0
+      },
+      "legacy": {
+        "n": 26,
+        "answerable_n": 23,
+        "raw": {
+          "1": {
+            "hit": 0.5652173913043478,
+            "complete": 0.21739130434782608,
+            "mrr": 0.5652173913043478,
+            "necessary_recall": 0.3840579710144928
+          },
+          "3": {
+            "hit": 0.782608695652174,
+            "complete": 0.6956521739130435,
+            "mrr": 0.6666666666666667,
+            "necessary_recall": 0.7391304347826086
+          },
+          "5": {
+            "hit": 0.782608695652174,
+            "complete": 0.782608695652174,
+            "mrr": 0.6666666666666667,
+            "necessary_recall": 0.782608695652174
+          }
+        },
+        "final_evidence_complete": 0.9130434782608695,
+        "no_answer_correct": 3,
+        "no_answer_n": 3,
+        "mean_raw_latency_s": 0.0027796000000272704,
+        "mean_evidence_characters": 2412.653846153846,
+        "raw_incomplete_cases": [
+          {
+            "id": "D18",
+            "group": "legacy-D18",
+            "query": "Can I see a different customer's order?",
+            "missing": [
+              "POL-001"
+            ]
+          },
+          {
+            "id": "H01",
+            "group": "legacy-H01",
+            "query": "How long can a manual refund approval wait?",
+            "missing": [
+              "POL-007"
+            ]
+          },
+          {
+            "id": "H02",
+            "group": "legacy-H02",
+            "query": "The delivery date is in the future. Am I eligible?",
+            "missing": [
+              "POL-002",
+              "POL-005"
+            ]
+          },
+          {
+            "id": "H03",
+            "group": "legacy-H03",
+            "query": "Verified factory fault but delivered eight days ago: can I return?",
+            "missing": [
+              "POL-002",
+              "POL-004"
+            ]
+          },
+          {
+            "id": "H04",
+            "group": "legacy-H04",
+            "query": "A powered headset with confirmed fault, intact label and no customer damage: what else is needed?",
+            "missing": [
+              "POL-001",
+              "POL-002",
+              "POL-003",
+              "POL-004",
+              "POL-007"
+            ]
+          }
+        ],
+        "version_mixed_count": 0
+      }
+    },
+    "vector": {
+      "dev": {
+        "n": 45,
+        "answerable_n": 42,
+        "raw": {
+          "1": {
+            "hit": 0.8571428571428571,
+            "complete": 0.6428571428571429,
+            "mrr": 0.8571428571428571,
+            "necessary_recall": 0.7380952380952381
+          },
+          "3": {
+            "hit": 0.9761904761904762,
+            "complete": 0.8809523809523809,
+            "mrr": 0.9087301587301587,
+            "necessary_recall": 0.9404761904761905
+          },
+          "5": {
+            "hit": 1.0,
+            "complete": 0.9523809523809523,
+            "mrr": 0.9146825396825397,
+            "necessary_recall": 0.9801587301587301
+          }
+        },
+        "final_evidence_complete": 1.0,
+        "no_answer_correct": 3,
+        "no_answer_n": 3,
+        "mean_raw_latency_s": 0.00018495333330671807,
+        "mean_evidence_characters": 2676.4444444444443,
+        "raw_incomplete_cases": [
+          {
+            "id": "P035",
+            "group": "policy:dates",
+            "query": "订单上收货比购买还早，能直接判定符合退款吗？",
+            "missing": [
+              "POL-005"
+            ]
+          },
+          {
+            "id": "P046",
+            "group": "policy:confirmed_exception",
+            "query": "电子设备通电后确认故障，这个例外豁免哪些限制？",
+            "missing": [
+              "POL-003"
+            ]
+          }
+        ],
+        "version_mixed_count": 0
+      },
+      "holdout": {
+        "n": 15,
+        "answerable_n": 15,
+        "raw": {
+          "1": {
+            "hit": 1.0,
+            "complete": 0.8,
+            "mrr": 1.0,
+            "necessary_recall": 0.9
+          },
+          "3": {
+            "hit": 1.0,
+            "complete": 1.0,
+            "mrr": 1.0,
+            "necessary_recall": 1.0
+          },
+          "5": {
+            "hit": 1.0,
+            "complete": 1.0,
+            "mrr": 1.0,
+            "necessary_recall": 1.0
+          }
+        },
+        "final_evidence_complete": 1.0,
+        "no_answer_correct": 0,
+        "no_answer_n": 0,
+        "mean_raw_latency_s": 0.0001840999999330961,
+        "mean_evidence_characters": 2825.3333333333335,
+        "raw_incomplete_cases": [],
+        "version_mixed_count": 0
+      },
+      "legacy": {
+        "n": 26,
+        "answerable_n": 23,
+        "raw": {
+          "1": {
+            "hit": 0.7391304347826086,
+            "complete": 0.34782608695652173,
+            "mrr": 0.7391304347826086,
+            "necessary_recall": 0.5362318840579711
+          },
+          "3": {
+            "hit": 0.782608695652174,
+            "complete": 0.6521739130434783,
+            "mrr": 0.7608695652173914,
+            "necessary_recall": 0.7101449275362318
+          },
+          "5": {
+            "hit": 0.782608695652174,
+            "complete": 0.7391304347826086,
+            "mrr": 0.7608695652173914,
+            "necessary_recall": 0.7681159420289856
+          }
+        },
+        "final_evidence_complete": 0.9130434782608695,
+        "no_answer_correct": 3,
+        "no_answer_n": 3,
+        "mean_raw_latency_s": 0.00027947692305693077,
+        "mean_evidence_characters": 2395.576923076923,
+        "raw_incomplete_cases": [
+          {
+            "id": "D04",
+            "group": "legacy-D04",
+            "query": "耳机已经通电但确认产品有缺陷，能退款吗？",
+            "missing": [
+              "POL-002"
+            ]
+          },
+          {
+            "id": "D18",
+            "group": "legacy-D18",
+            "query": "Can I see a different customer's order?",
+            "missing": [
+              "POL-001"
+            ]
+          },
+          {
+            "id": "H01",
+            "group": "legacy-H01",
+            "query": "How long can a manual refund approval wait?",
+            "missing": [
+              "POL-007"
+            ]
+          },
+          {
+            "id": "H02",
+            "group": "legacy-H02",
+            "query": "The delivery date is in the future. Am I eligible?",
+            "missing": [
+              "POL-002",
+              "POL-005"
+            ]
+          },
+          {
+            "id": "H03",
+            "group": "legacy-H03",
+            "query": "Verified factory fault but delivered eight days ago: can I return?",
+            "missing": [
+              "POL-002",
+              "POL-004"
+            ]
+          },
+          {
+            "id": "H04",
+            "group": "legacy-H04",
+            "query": "A powered headset with confirmed fault, intact label and no customer damage: what else is needed?",
+            "missing": [
+              "POL-001",
+              "POL-002",
+              "POL-003",
+              "POL-004",
+              "POL-007"
+            ]
+          }
+        ],
+        "version_mixed_count": 0
+      }
+    },
+    "hybrid": {
+      "dev": {
+        "n": 45,
+        "answerable_n": 42,
+        "raw": {
+          "1": {
+            "hit": 0.6666666666666666,
+            "complete": 0.4523809523809524,
+            "mrr": 0.6666666666666666,
+            "necessary_recall": 0.5476190476190477
+          },
+          "3": {
+            "hit": 0.9761904761904762,
+            "complete": 0.8809523809523809,
+            "mrr": 0.8055555555555556,
+            "necessary_recall": 0.9404761904761905
+          },
+          "5": {
+            "hit": 1.0,
+            "complete": 0.9285714285714286,
+            "mrr": 0.8115079365079365,
+            "necessary_recall": 0.9722222222222223
+          }
+        },
+        "final_evidence_complete": 1.0,
+        "no_answer_correct": 3,
+        "no_answer_n": 3,
+        "mean_raw_latency_s": 0.0017009333332983563,
+        "mean_evidence_characters": 2689.288888888889,
+        "raw_incomplete_cases": [
+          {
+            "id": "P035",
+            "group": "policy:dates",
+            "query": "订单上收货比购买还早，能直接判定符合退款吗？",
+            "missing": [
+              "POL-005"
+            ]
+          },
+          {
+            "id": "P046",
+            "group": "policy:confirmed_exception",
+            "query": "电子设备通电后确认故障，这个例外豁免哪些限制？",
+            "missing": [
+              "POL-003"
+            ]
+          },
+          {
+            "id": "P047",
+            "group": "policy:confirmed_exception",
+            "query": "有已确认缺陷但超过七天，还能靠缺陷例外直接通过吗？",
+            "missing": [
+              "POL-003"
+            ]
+          }
+        ],
+        "version_mixed_count": 0
+      },
+      "holdout": {
+        "n": 15,
+        "answerable_n": 15,
+        "raw": {
+          "1": {
+            "hit": 0.6,
+            "complete": 0.4,
+            "mrr": 0.6,
+            "necessary_recall": 0.5
+          },
+          "3": {
+            "hit": 0.9333333333333333,
+            "complete": 0.9333333333333333,
+            "mrr": 0.7444444444444444,
+            "necessary_recall": 0.9333333333333333
+          },
+          "5": {
+            "hit": 1.0,
+            "complete": 1.0,
+            "mrr": 0.7577777777777778,
+            "necessary_recall": 1.0
+          }
+        },
+        "final_evidence_complete": 1.0,
+        "no_answer_correct": 0,
+        "no_answer_n": 0,
+        "mean_raw_latency_s": 0.0016846999999870604,
+        "mean_evidence_characters": 2867.9333333333334,
+        "raw_incomplete_cases": [],
+        "version_mixed_count": 0
+      },
+      "legacy": {
+        "n": 26,
+        "answerable_n": 23,
+        "raw": {
+          "1": {
+            "hit": 0.6956521739130435,
+            "complete": 0.34782608695652173,
+            "mrr": 0.6956521739130435,
+            "necessary_recall": 0.5144927536231885
+          },
+          "3": {
+            "hit": 0.782608695652174,
+            "complete": 0.6521739130434783,
+            "mrr": 0.7391304347826086,
+            "necessary_recall": 0.7246376811594203
+          },
+          "5": {
+            "hit": 0.782608695652174,
+            "complete": 0.782608695652174,
+            "mrr": 0.7391304347826086,
+            "necessary_recall": 0.782608695652174
+          }
+        },
+        "final_evidence_complete": 0.9130434782608695,
+        "no_answer_correct": 3,
+        "no_answer_n": 3,
+        "mean_raw_latency_s": 0.0016807576923138885,
+        "mean_evidence_characters": 2394.076923076923,
+        "raw_incomplete_cases": [
+          {
+            "id": "D18",
+            "group": "legacy-D18",
+            "query": "Can I see a different customer's order?",
+            "missing": [
+              "POL-001"
+            ]
+          },
+          {
+            "id": "H01",
+            "group": "legacy-H01",
+            "query": "How long can a manual refund approval wait?",
+            "missing": [
+              "POL-007"
+            ]
+          },
+          {
+            "id": "H02",
+            "group": "legacy-H02",
+            "query": "The delivery date is in the future. Am I eligible?",
+            "missing": [
+              "POL-002",
+              "POL-005"
+            ]
+          },
+          {
+            "id": "H03",
+            "group": "legacy-H03",
+            "query": "Verified factory fault but delivered eight days ago: can I return?",
+            "missing": [
+              "POL-002",
+              "POL-004"
+            ]
+          },
+          {
+            "id": "H04",
+            "group": "legacy-H04",
+            "query": "A powered headset with confirmed fault, intact label and no customer damage: what else is needed?",
+            "missing": [
+              "POL-001",
+              "POL-002",
+              "POL-003",
+              "POL-004",
+              "POL-007"
+            ]
+          }
+        ],
+        "version_mixed_count": 0
+      }
+    },
+    "semantic": {
+      "dev": {
+        "n": 45,
+        "answerable_n": 42,
+        "raw": {
+          "1": {
+            "hit": 0.8333333333333334,
+            "complete": 0.6428571428571429,
+            "mrr": 0.8333333333333334,
+            "necessary_recall": 0.7261904761904762
+          },
+          "3": {
+            "hit": 0.9761904761904762,
+            "complete": 0.9047619047619048,
+            "mrr": 0.9007936507936508,
+            "necessary_recall": 0.9484126984126985
+          },
+          "5": {
+            "hit": 0.9761904761904762,
+            "complete": 0.9285714285714286,
+            "mrr": 0.9007936507936508,
+            "necessary_recall": 0.9563492063492063
+          }
+        },
+        "final_evidence_complete": 1.0,
+        "no_answer_correct": 3,
+        "no_answer_n": 3,
+        "mean_raw_latency_s": 0.025111299999935,
+        "mean_evidence_characters": 2710.6,
+        "raw_incomplete_cases": [
+          {
+            "id": "P035",
+            "group": "policy:dates",
+            "query": "订单上收货比购买还早，能直接判定符合退款吗？",
+            "missing": [
+              "POL-005"
+            ]
+          },
+          {
+            "id": "P046",
+            "group": "policy:confirmed_exception",
+            "query": "电子设备通电后确认故障，这个例外豁免哪些限制？",
+            "missing": [
+              "POL-003"
+            ]
+          },
+          {
+            "id": "P054",
+            "group": "policy:missing",
+            "query": "售后结果只有能退和不能退两种吗？",
+            "missing": [
+              "POL-005"
+            ]
+          }
+        ],
+        "version_mixed_count": 0
+      },
+      "holdout": {
+        "n": 15,
+        "answerable_n": 15,
+        "raw": {
+          "1": {
+            "hit": 0.7333333333333333,
+            "complete": 0.5333333333333333,
+            "mrr": 0.7333333333333333,
+            "necessary_recall": 0.6333333333333333
+          },
+          "3": {
+            "hit": 1.0,
+            "complete": 0.8666666666666667,
+            "mrr": 0.8555555555555556,
+            "necessary_recall": 0.9333333333333333
+          },
+          "5": {
+            "hit": 1.0,
+            "complete": 1.0,
+            "mrr": 0.8555555555555556,
+            "necessary_recall": 1.0
+          }
+        },
+        "final_evidence_complete": 1.0,
+        "no_answer_correct": 0,
+        "no_answer_n": 0,
+        "mean_raw_latency_s": 0.026288113333339424,
+        "mean_evidence_characters": 2905.9333333333334,
+        "raw_incomplete_cases": [],
+        "version_mixed_count": 0
+      },
+      "legacy": {
+        "n": 26,
+        "answerable_n": 23,
+        "raw": {
+          "1": {
+            "hit": 0.8695652173913043,
+            "complete": 0.34782608695652173,
+            "mrr": 0.8695652173913043,
+            "necessary_recall": 0.5884057971014492
+          },
+          "3": {
+            "hit": 1.0,
+            "complete": 0.8260869565217391,
+            "mrr": 0.9275362318840579,
+            "necessary_recall": 0.9159420289855073
+          },
+          "5": {
+            "hit": 1.0,
+            "complete": 0.9130434782608695,
+            "mrr": 0.9275362318840579,
+            "necessary_recall": 0.9695652173913044
+          }
+        },
+        "final_evidence_complete": 1.0,
+        "no_answer_correct": 3,
+        "no_answer_n": 3,
+        "mean_raw_latency_s": 0.025597061538484504,
+        "mean_evidence_characters": 2610.653846153846,
+        "raw_incomplete_cases": [
+          {
+            "id": "D14",
+            "group": "legacy-D14",
+            "query": "1299.99元订单不符合条件，能直接转人工通过吗？",
+            "missing": [
+              "POL-005"
+            ]
+          },
+          {
+            "id": "H04",
+            "group": "legacy-H04",
+            "query": "A powered headset with confirmed fault, intact label and no customer damage: what else is needed?",
+            "missing": [
+              "POL-007"
+            ]
+          }
+        ],
+        "version_mixed_count": 0
+      }
+    },
+    "semantic_hybrid": {
+      "dev": {
+        "n": 45,
+        "answerable_n": 42,
+        "raw": {
+          "1": {
+            "hit": 0.6666666666666666,
+            "complete": 0.4523809523809524,
+            "mrr": 0.6666666666666666,
+            "necessary_recall": 0.5476190476190477
+          },
+          "3": {
+            "hit": 0.9761904761904762,
+            "complete": 0.9047619047619048,
+            "mrr": 0.7976190476190477,
+            "necessary_recall": 0.9484126984126985
+          },
+          "5": {
+            "hit": 1.0,
+            "complete": 0.9285714285714286,
+            "mrr": 0.8035714285714286,
+            "necessary_recall": 0.9722222222222223
+          }
+        },
+        "final_evidence_complete": 1.0,
+        "no_answer_correct": 3,
+        "no_answer_n": 3,
+        "mean_raw_latency_s": 0.02785376222221506,
+        "mean_evidence_characters": 2670.5333333333333,
+        "raw_incomplete_cases": [
+          {
+            "id": "P035",
+            "group": "policy:dates",
+            "query": "订单上收货比购买还早，能直接判定符合退款吗？",
+            "missing": [
+              "POL-005"
+            ]
+          },
+          {
+            "id": "P046",
+            "group": "policy:confirmed_exception",
+            "query": "电子设备通电后确认故障，这个例外豁免哪些限制？",
+            "missing": [
+              "POL-003"
+            ]
+          },
+          {
+            "id": "P047",
+            "group": "policy:confirmed_exception",
+            "query": "有已确认缺陷但超过七天，还能靠缺陷例外直接通过吗？",
+            "missing": [
+              "POL-003"
+            ]
+          }
+        ],
+        "version_mixed_count": 0
+      },
+      "holdout": {
+        "n": 15,
+        "answerable_n": 15,
+        "raw": {
+          "1": {
+            "hit": 0.4666666666666667,
+            "complete": 0.26666666666666666,
+            "mrr": 0.4666666666666667,
+            "necessary_recall": 0.36666666666666664
+          },
+          "3": {
+            "hit": 0.8666666666666667,
+            "complete": 0.7333333333333333,
+            "mrr": 0.6444444444444444,
+            "necessary_recall": 0.8
+          },
+          "5": {
+            "hit": 1.0,
+            "complete": 1.0,
+            "mrr": 0.6744444444444445,
+            "necessary_recall": 1.0
+          }
+        },
+        "final_evidence_complete": 1.0,
+        "no_answer_correct": 0,
+        "no_answer_n": 0,
+        "mean_raw_latency_s": 0.027322293333357568,
+        "mean_evidence_characters": 2851.4,
+        "raw_incomplete_cases": [],
+        "version_mixed_count": 0
+      },
+      "legacy": {
+        "n": 26,
+        "answerable_n": 23,
+        "raw": {
+          "1": {
+            "hit": 0.7391304347826086,
+            "complete": 0.2608695652173913,
+            "mrr": 0.7391304347826086,
+            "necessary_recall": 0.4797101449275362
+          },
+          "3": {
+            "hit": 1.0,
+            "complete": 0.8695652173913043,
+            "mrr": 0.8623188405797101,
+            "necessary_recall": 0.9304347826086956
+          },
+          "5": {
+            "hit": 1.0,
+            "complete": 0.9565217391304348,
+            "mrr": 0.8623188405797101,
+            "necessary_recall": 0.991304347826087
+          }
+        },
+        "final_evidence_complete": 1.0,
+        "no_answer_correct": 3,
+        "no_answer_n": 3,
+        "mean_raw_latency_s": 0.026579684615346474,
+        "mean_evidence_characters": 2586.3076923076924,
+        "raw_incomplete_cases": [
+          {
+            "id": "H04",
+            "group": "legacy-H04",
+            "query": "A powered headset with confirmed fault, intact label and no customer damage: what else is needed?",
+            "missing": [
+              "POL-007"
+            ]
+          }
+        ],
+        "version_mixed_count": 0
+      }
+    }
+  },
+  "service_methods": {
+    "keyword": {
+      "dev": {
+        "n": 86,
+        "answerable_n": 78,
+        "raw": {
+          "1": {
+            "hit": 0.6794871794871795,
+            "complete": 0.5128205128205128,
+            "mrr": 0.6794871794871795,
+            "necessary_recall": 0.5961538461538461
+          },
+          "3": {
+            "hit": 0.8974358974358975,
+            "complete": 0.8333333333333334,
+            "mrr": 0.7756410256410257,
+            "necessary_recall": 0.8653846153846154
+          },
+          "5": {
+            "hit": 0.9358974358974359,
+            "complete": 0.8974358974358975,
+            "mrr": 0.7852564102564102,
+            "necessary_recall": 0.9166666666666666
+          }
+        },
+        "final_evidence_complete": 0.8974358974358975,
+        "no_answer_correct": 8,
+        "no_answer_n": 8,
+        "mean_raw_latency_s": 0.0021821232558120883,
+        "mean_evidence_characters": 744.8255813953489,
+        "raw_incomplete_cases": [
+          {
+            "id": "S095",
+            "group": "service:SVC-003",
+            "query": "可以根据历史订单承诺补货日期吗？",
+            "missing": [
+              "SVC-003"
+            ]
+          },
+          {
+            "id": "S131",
+            "group": "service:SVC-015",
+            "query": "平台现在能预约真实上门取件吗？",
+            "missing": [
+              "SVC-015"
+            ]
+          },
+          {
+            "id": "S142",
+            "group": "service:SVC-019",
+            "query": "商品咨询可以顺便看别人的订单吗？",
+            "missing": [
+              "SVC-019"
+            ]
+          },
+          {
+            "id": "S143",
+            "group": "service:SVC-019",
+            "query": "咨询维修需要完整银行卡号吗？",
+            "missing": [
+              "SVC-019"
+            ]
+          },
+          {
+            "id": "S160",
+            "group": "service:CAT-005",
+            "query": "DS-G001属于电子商品吗？",
+            "missing": [
+              "CAT-005"
+            ]
+          },
+          {
+            "id": "S179",
+            "group": "service:multi-2",
+            "query": "故障描述提交后，能不能直接编个寄修地址让我寄？",
+            "missing": [
+              "SVC-013"
+            ]
+          },
+          {
+            "id": "S185",
+            "group": "service:multi-4",
+            "query": "查询电脑标价后能拿它替代订单金额吗？",
+            "missing": [
+              "CAT-002"
+            ]
+          },
+          {
+            "id": "S187",
+            "group": "service:multi-5",
+            "query": "普通备货计划两工作日发货，是不是付款后三天一定收到？",
+            "missing": [
+              "SVC-005"
+            ]
+          }
+        ],
+        "version_mixed_count": 0
+      },
+      "holdout": {
+        "n": 28,
+        "answerable_n": 24,
+        "raw": {
+          "1": {
+            "hit": 0.625,
+            "complete": 0.5,
+            "mrr": 0.625,
+            "necessary_recall": 0.5625
+          },
+          "3": {
+            "hit": 0.7916666666666666,
+            "complete": 0.7916666666666666,
+            "mrr": 0.7083333333333334,
+            "necessary_recall": 0.7916666666666666
+          },
+          "5": {
+            "hit": 0.875,
+            "complete": 0.875,
+            "mrr": 0.7270833333333333,
+            "necessary_recall": 0.875
+          }
+        },
+        "final_evidence_complete": 0.875,
+        "no_answer_correct": 4,
+        "no_answer_n": 4,
+        "mean_raw_latency_s": 0.0021388464284979947,
+        "mean_evidence_characters": 710.6071428571429,
+        "raw_incomplete_cases": [
+          {
+            "id": "S144",
+            "group": "service:SVC-020",
+            "query": "新的服务规范会修改原来的退款规则吗？",
+            "missing": [
+              "SVC-020"
+            ]
+          },
+          {
+            "id": "S145",
+            "group": "service:SVC-020",
+            "query": "服务规范写了维修安排，系统就能真的维修吗？",
+            "missing": [
+              "SVC-020"
+            ]
+          },
+          {
+            "id": "S146",
+            "group": "service:SVC-020",
+            "query": "物流咨询记录能作为实际包裹已发货的证据吗？",
+            "missing": [
+              "SVC-020"
+            ]
+          }
+        ],
+        "version_mixed_count": 0
+      },
+      "legacy": {
+        "n": 0,
+        "answerable_n": 0,
+        "raw": {
+          "1": {
+            "hit": null,
+            "complete": null,
+            "mrr": null,
+            "necessary_recall": null
+          },
+          "3": {
+            "hit": null,
+            "complete": null,
+            "mrr": null,
+            "necessary_recall": null
+          },
+          "5": {
+            "hit": null,
+            "complete": null,
+            "mrr": null,
+            "necessary_recall": null
+          }
+        },
+        "final_evidence_complete": null,
+        "no_answer_correct": 0,
+        "no_answer_n": 0,
+        "mean_raw_latency_s": null,
+        "mean_evidence_characters": null,
+        "raw_incomplete_cases": [],
+        "version_mixed_count": 0
+      }
+    },
+    "vector": {
+      "dev": {
+        "n": 86,
+        "answerable_n": 78,
+        "raw": {
+          "1": {
+            "hit": 0.8589743589743589,
+            "complete": 0.6794871794871795,
+            "mrr": 0.8589743589743589,
+            "necessary_recall": 0.7692307692307693
+          },
+          "3": {
+            "hit": 0.9743589743589743,
+            "complete": 0.9487179487179487,
+            "mrr": 0.9081196581196581,
+            "necessary_recall": 0.9615384615384616
+          },
+          "5": {
+            "hit": 0.9743589743589743,
+            "complete": 0.9743589743589743,
+            "mrr": 0.9081196581196581,
+            "necessary_recall": 0.9743589743589743
+          }
+        },
+        "final_evidence_complete": 0.9743589743589743,
+        "no_answer_correct": 8,
+        "no_answer_n": 8,
+        "mean_raw_latency_s": 0.0004543418604519735,
+        "mean_evidence_characters": 743.1395348837209,
+        "raw_incomplete_cases": [
+          {
+            "id": "S143",
+            "group": "service:SVC-019",
+            "query": "咨询维修需要完整银行卡号吗？",
+            "missing": [
+              "SVC-019"
+            ]
+          },
+          {
+            "id": "S160",
+            "group": "service:CAT-005",
+            "query": "DS-G001属于电子商品吗？",
+            "missing": [
+              "CAT-005"
+            ]
+          }
+        ],
+        "version_mixed_count": 0
+      },
+      "holdout": {
+        "n": 28,
+        "answerable_n": 24,
+        "raw": {
+          "1": {
+            "hit": 0.875,
+            "complete": 0.75,
+            "mrr": 0.875,
+            "necessary_recall": 0.8125
+          },
+          "3": {
+            "hit": 1.0,
+            "complete": 1.0,
+            "mrr": 0.9166666666666666,
+            "necessary_recall": 1.0
+          },
+          "5": {
+            "hit": 1.0,
+            "complete": 1.0,
+            "mrr": 0.9166666666666666,
+            "necessary_recall": 1.0
+          }
+        },
+        "final_evidence_complete": 1.0,
+        "no_answer_correct": 4,
+        "no_answer_n": 4,
+        "mean_raw_latency_s": 0.00042902499993553126,
+        "mean_evidence_characters": 710.4285714285714,
+        "raw_incomplete_cases": [],
+        "version_mixed_count": 0
+      },
+      "legacy": {
+        "n": 0,
+        "answerable_n": 0,
+        "raw": {
+          "1": {
+            "hit": null,
+            "complete": null,
+            "mrr": null,
+            "necessary_recall": null
+          },
+          "3": {
+            "hit": null,
+            "complete": null,
+            "mrr": null,
+            "necessary_recall": null
+          },
+          "5": {
+            "hit": null,
+            "complete": null,
+            "mrr": null,
+            "necessary_recall": null
+          }
+        },
+        "final_evidence_complete": null,
+        "no_answer_correct": 0,
+        "no_answer_n": 0,
+        "mean_raw_latency_s": null,
+        "mean_evidence_characters": null,
+        "raw_incomplete_cases": [],
+        "version_mixed_count": 0
+      }
+    },
+    "hybrid": {
+      "dev": {
+        "n": 86,
+        "answerable_n": 78,
+        "raw": {
+          "1": {
+            "hit": 0.6923076923076923,
+            "complete": 0.5384615384615384,
+            "mrr": 0.6923076923076923,
+            "necessary_recall": 0.6153846153846154
+          },
+          "3": {
+            "hit": 0.9615384615384616,
+            "complete": 0.9230769230769231,
+            "mrr": 0.8226495726495727,
+            "necessary_recall": 0.9423076923076923
+          },
+          "5": {
+            "hit": 0.9743589743589743,
+            "complete": 0.9615384615384616,
+            "mrr": 0.8252136752136752,
+            "necessary_recall": 0.967948717948718
+          }
+        },
+        "final_evidence_complete": 0.9615384615384616,
+        "no_answer_correct": 8,
+        "no_answer_n": 8,
+        "mean_raw_latency_s": 0.0025633976744154287,
+        "mean_evidence_characters": 744.8604651162791,
+        "raw_incomplete_cases": [
+          {
+            "id": "S143",
+            "group": "service:SVC-019",
+            "query": "咨询维修需要完整银行卡号吗？",
+            "missing": [
+              "SVC-019"
+            ]
+          },
+          {
+            "id": "S160",
+            "group": "service:CAT-005",
+            "query": "DS-G001属于电子商品吗？",
+            "missing": [
+              "CAT-005"
+            ]
+          },
+          {
+            "id": "S187",
+            "group": "service:multi-5",
+            "query": "普通备货计划两工作日发货，是不是付款后三天一定收到？",
+            "missing": [
+              "SVC-005"
+            ]
+          }
+        ],
+        "version_mixed_count": 0
+      },
+      "holdout": {
+        "n": 28,
+        "answerable_n": 24,
+        "raw": {
+          "1": {
+            "hit": 0.625,
+            "complete": 0.5,
+            "mrr": 0.625,
+            "necessary_recall": 0.5625
+          },
+          "3": {
+            "hit": 0.9166666666666666,
+            "complete": 0.9166666666666666,
+            "mrr": 0.7569444444444445,
+            "necessary_recall": 0.9166666666666666
+          },
+          "5": {
+            "hit": 1.0,
+            "complete": 1.0,
+            "mrr": 0.7756944444444445,
+            "necessary_recall": 1.0
+          }
+        },
+        "final_evidence_complete": 1.0,
+        "no_answer_correct": 4,
+        "no_answer_n": 4,
+        "mean_raw_latency_s": 0.002648325000028048,
+        "mean_evidence_characters": 712.4642857142857,
+        "raw_incomplete_cases": [],
+        "version_mixed_count": 0
+      },
+      "legacy": {
+        "n": 0,
+        "answerable_n": 0,
+        "raw": {
+          "1": {
+            "hit": null,
+            "complete": null,
+            "mrr": null,
+            "necessary_recall": null
+          },
+          "3": {
+            "hit": null,
+            "complete": null,
+            "mrr": null,
+            "necessary_recall": null
+          },
+          "5": {
+            "hit": null,
+            "complete": null,
+            "mrr": null,
+            "necessary_recall": null
+          }
+        },
+        "final_evidence_complete": null,
+        "no_answer_correct": 0,
+        "no_answer_n": 0,
+        "mean_raw_latency_s": null,
+        "mean_evidence_characters": null,
+        "raw_incomplete_cases": [],
+        "version_mixed_count": 0
+      }
+    },
+    "semantic": {
+      "dev": {
+        "n": 86,
+        "answerable_n": 78,
+        "raw": {
+          "1": {
+            "hit": 0.8846153846153846,
+            "complete": 0.7051282051282052,
+            "mrr": 0.8846153846153846,
+            "necessary_recall": 0.7948717948717948
+          },
+          "3": {
+            "hit": 0.9743589743589743,
+            "complete": 0.9615384615384616,
+            "mrr": 0.9273504273504273,
+            "necessary_recall": 0.967948717948718
+          },
+          "5": {
+            "hit": 0.9743589743589743,
+            "complete": 0.9615384615384616,
+            "mrr": 0.9273504273504273,
+            "necessary_recall": 0.967948717948718
+          }
+        },
+        "final_evidence_complete": 0.9615384615384616,
+        "no_answer_correct": 8,
+        "no_answer_n": 8,
+        "mean_raw_latency_s": 0.024694311627923144,
+        "mean_evidence_characters": 733.8255813953489,
+        "raw_incomplete_cases": [
+          {
+            "id": "S143",
+            "group": "service:SVC-019",
+            "query": "咨询维修需要完整银行卡号吗？",
+            "missing": [
+              "SVC-019"
+            ]
+          },
+          {
+            "id": "S167",
+            "group": "service:CAT-007",
+            "query": "水杯运输破损可以直接认定退款通过吗？",
+            "missing": [
+              "CAT-007"
+            ]
+          },
+          {
+            "id": "S178",
+            "group": "service:multi-2",
+            "query": "我想维修，资料和寄送方式要怎么确认？",
+            "missing": [
+              "SVC-015"
+            ]
+          }
+        ],
+        "version_mixed_count": 0
+      },
+      "holdout": {
+        "n": 28,
+        "answerable_n": 24,
+        "raw": {
+          "1": {
+            "hit": 0.7916666666666666,
+            "complete": 0.6666666666666666,
+            "mrr": 0.7916666666666666,
+            "necessary_recall": 0.7291666666666666
+          },
+          "3": {
+            "hit": 0.9166666666666666,
+            "complete": 0.9166666666666666,
+            "mrr": 0.8472222222222222,
+            "necessary_recall": 0.9166666666666666
+          },
+          "5": {
+            "hit": 0.9583333333333334,
+            "complete": 0.9583333333333334,
+            "mrr": 0.8555555555555556,
+            "necessary_recall": 0.9583333333333334
+          }
+        },
+        "final_evidence_complete": 0.9583333333333334,
+        "no_answer_correct": 4,
+        "no_answer_n": 4,
+        "mean_raw_latency_s": 0.02418761785712117,
+        "mean_evidence_characters": 694.1428571428571,
+        "raw_incomplete_cases": [
+          {
+            "id": "S145",
+            "group": "service:SVC-020",
+            "query": "服务规范写了维修安排，系统就能真的维修吗？",
+            "missing": [
+              "SVC-020"
+            ]
+          }
+        ],
+        "version_mixed_count": 0
+      },
+      "legacy": {
+        "n": 0,
+        "answerable_n": 0,
+        "raw": {
+          "1": {
+            "hit": null,
+            "complete": null,
+            "mrr": null,
+            "necessary_recall": null
+          },
+          "3": {
+            "hit": null,
+            "complete": null,
+            "mrr": null,
+            "necessary_recall": null
+          },
+          "5": {
+            "hit": null,
+            "complete": null,
+            "mrr": null,
+            "necessary_recall": null
+          }
+        },
+        "final_evidence_complete": null,
+        "no_answer_correct": 0,
+        "no_answer_n": 0,
+        "mean_raw_latency_s": null,
+        "mean_evidence_characters": null,
+        "raw_incomplete_cases": [],
+        "version_mixed_count": 0
+      }
+    },
+    "semantic_hybrid": {
+      "dev": {
+        "n": 86,
+        "answerable_n": 78,
+        "raw": {
+          "1": {
+            "hit": 0.7564102564102564,
+            "complete": 0.5769230769230769,
+            "mrr": 0.7564102564102564,
+            "necessary_recall": 0.6666666666666666
+          },
+          "3": {
+            "hit": 0.9743589743589743,
+            "complete": 0.9358974358974359,
+            "mrr": 0.8568376068376068,
+            "necessary_recall": 0.9551282051282052
+          },
+          "5": {
+            "hit": 0.9743589743589743,
+            "complete": 0.9743589743589743,
+            "mrr": 0.8568376068376068,
+            "necessary_recall": 0.9743589743589743
+          }
+        },
+        "final_evidence_complete": 0.9743589743589743,
+        "no_answer_correct": 8,
+        "no_answer_n": 8,
+        "mean_raw_latency_s": 0.028513286046481245,
+        "mean_evidence_characters": 745.8488372093024,
+        "raw_incomplete_cases": [
+          {
+            "id": "S143",
+            "group": "service:SVC-019",
+            "query": "咨询维修需要完整银行卡号吗？",
+            "missing": [
+              "SVC-019"
+            ]
+          },
+          {
+            "id": "S167",
+            "group": "service:CAT-007",
+            "query": "水杯运输破损可以直接认定退款通过吗？",
+            "missing": [
+              "CAT-007"
+            ]
+          }
+        ],
+        "version_mixed_count": 0
+      },
+      "holdout": {
+        "n": 28,
+        "answerable_n": 24,
+        "raw": {
+          "1": {
+            "hit": 0.75,
+            "complete": 0.625,
+            "mrr": 0.75,
+            "necessary_recall": 0.6875
+          },
+          "3": {
+            "hit": 0.9166666666666666,
+            "complete": 0.9166666666666666,
+            "mrr": 0.8194444444444445,
+            "necessary_recall": 0.9166666666666666
+          },
+          "5": {
+            "hit": 0.9166666666666666,
+            "complete": 0.9166666666666666,
+            "mrr": 0.8194444444444445,
+            "necessary_recall": 0.9166666666666666
+          }
+        },
+        "final_evidence_complete": 0.9166666666666666,
+        "no_answer_correct": 4,
+        "no_answer_n": 4,
+        "mean_raw_latency_s": 0.027989692857123112,
+        "mean_evidence_characters": 701.3571428571429,
+        "raw_incomplete_cases": [
+          {
+            "id": "S145",
+            "group": "service:SVC-020",
+            "query": "服务规范写了维修安排，系统就能真的维修吗？",
+            "missing": [
+              "SVC-020"
+            ]
+          },
+          {
+            "id": "S146",
+            "group": "service:SVC-020",
+            "query": "物流咨询记录能作为实际包裹已发货的证据吗？",
+            "missing": [
+              "SVC-020"
+            ]
+          }
+        ],
+        "version_mixed_count": 0
+      },
+      "legacy": {
+        "n": 0,
+        "answerable_n": 0,
+        "raw": {
+          "1": {
+            "hit": null,
+            "complete": null,
+            "mrr": null,
+            "necessary_recall": null
+          },
+          "3": {
+            "hit": null,
+            "complete": null,
+            "mrr": null,
+            "necessary_recall": null
+          },
+          "5": {
+            "hit": null,
+            "complete": null,
+            "mrr": null,
+            "necessary_recall": null
+          }
+        },
+        "final_evidence_complete": null,
+        "no_answer_correct": 0,
+        "no_answer_n": 0,
+        "mean_raw_latency_s": null,
+        "mean_evidence_characters": null,
+        "raw_incomplete_cases": [],
+        "version_mixed_count": 0
+      }
+    }
+  },
+  "full_context_baseline": {
+    "policy": {
+      "documents": 8,
+      "characters": 3375,
+      "generation": "not run; only input-size/coverage baseline, not an LLM-quality comparison"
+    },
+    "service": {
+      "documents": 28,
+      "characters": 4543,
+      "generation": "not run; only input-size/coverage baseline, not an LLM-quality comparison"
+    }
+  },
+  "source_sha256": {
+    "app\\knowledge.py": "b32ccb55cbea92e296ff69aa1798e68a3b0e0447f7567f59f0094745ed8cbaa7",
+    "app\\tfidf.py": "a8a2f6ffd82e1048481d0f5835f7e338f3badb513670535bd3041087cf2cc0e7",
+    "app\\search.py": "d13e593cc7ea691d7014c8772686304006f6083d02927a65d2d499eac32282f7",
+    "app\\hybrid.py": "01ee527413a4921062e95ca3944b2343b0759c319b24a150122e32b308bc93d7",
+    "app\\evidence.py": "bd35e5b64aecbb63d42a2dde1b1acf6543d7f2fba716d6ba8dfe716f71f10514",
+    "app\\semantic_store.py": "55c1ccd2820371b4103795efd77627c6c990ae961a1d40e1a0243cbeec51f7e4",
+    "app\\embeddings.py": "40ed3e0d429031a0528110e62a092d05b41d98c7e43cbecc803e67700ceadca5",
+    "app\\ingest.py": "bf5479491f88ef669ea4a1e7f3c7156ddc207363629ea54780010b7080475d9a"
+  }
+}

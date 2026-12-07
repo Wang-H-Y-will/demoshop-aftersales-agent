@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "active": {
+    "customer_chat": "1.3.1",
+    "citation_repair": "1.0.0",
+    "intent_classifier": "1.0.1",
+    "intent_router": "1.0.2"
+  },
+  "releases": [
+    {
+      "id": "customer_chat",
+      "version": "1.0.0",
+      "path": "customer_chat/1.0.0.txt",
+      "sha256": "f67af879de6895f0c127ea12141b09370d1dfaec5a060a807c73d911e8426782",
+      "variables": []
+    },
+    {
+      "id": "citation_repair",
+      "version": "1.0.0",
+      "path": "citation_repair/1.0.0.txt",
+      "sha256": "523e4950b6431dfc65c09d3d640962784318c311fd4a8db5eddfbcc0c63171cb",
+      "variables": []
+    },
+    {
+      "id": "intent_classifier",
+      "version": "1.0.0",
+      "path": "intent_classifier/1.0.0.txt",
+      "sha256": "d53025e7f2576f4c163415fc51bd6d4724bf8ef17b5133d1aff0b31670e437b8",
+      "variables": []
+    },
+    {
+      "id": "intent_classifier",
+      "version": "1.0.1",
+      "path": "intent_classifier/1.0.1.txt",
+      "sha256": "55ac86335dc5343e936d61380d585cab3d7cfbdf79fabc709b897c855719361d",
+      "variables": [
+        "schema"
+      ]
+    },
+    {
+      "id": "intent_router",
+      "version": "1.0.0",
+      "path": "intent_router/1.0.0.txt",
+      "sha256": "80453a4d04b1cf5bb9850d687936092ca9a9472d4ccd993226f655fbd14cc16c",
+      "variables": []
+    },
+    {
+      "id": "intent_router",
+      "version": "1.0.1",
+      "path": "intent_router/1.0.1.txt",
+      "sha256": "55ffdc76a53e0f88eff8947b06bd35626a1d74c18c0dcb58ef937045b508edff",
+      "variables": []
+    },
+    {
+      "id": "intent_router",
+      "version": "1.0.2",
+      "path": "intent_router/1.0.2.txt",
+      "sha256": "62e8c09ca3348da2b9e3530686b2bb7f5ce0c29f33978f36cc738531cd81e94a",
+      "variables": []
+    },
+    {
+      "id": "customer_chat",
+      "version": "1.1.0",
+      "path": "customer_chat/1.1.0.txt",
+      "sha256": "76c27744257542eb8cba4ef3672be6856fd3ad73c958f7cce79d732260a87c61",
+      "variables": []
+    },
+    {
+      "id": "customer_chat",
+      "version": "1.2.0",
+      "path": "customer_chat/1.2.0.txt",
+      "sha256": "b20d3dee3cf3a640a515e57dfab1ff7911c7bc88fd4dc13f7cc2e08da30c61d4",
+      "variables": []
+    },
+    {
+      "id": "customer_chat",
+      "version": "1.3.0",
+      "path": "customer_chat/1.3.0.txt",
+      "sha256": "2c8ea39d3715d027b0d00179d82f26138703485eb46c81c05d86ace48a806e58",
+      "variables": []
+    },
+    {
+      "id": "customer_chat",
+      "version": "1.3.1",
+      "path": "customer_chat/1.3.1.txt",
+      "sha256": "9aa447cad2a7f12e596e044bce9bc525573ab3ab241b8117727b38b7633bd2b8",
+      "variables": []
+    }
+  ]
+}

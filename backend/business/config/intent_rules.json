@@ -1,0 +1,188 @@
+{
+  "version": "2.0.2",
+  "policy": "Only full-message literal or structured commands are direct. Business phrase hits are provisional and require semantic review. Rule ranks are not calibrated probabilities.",
+  "direct": [
+    {
+      "id": "greeting",
+      "pattern": "(?:你好|您好|嗨|哈喽|早上好|下午好|晚上好|hi|hello)[！!，,。 .]*",
+      "label": "greeting",
+      "positive": [
+        "你好",
+        "您好！"
+      ],
+      "negative": [
+        "你好，我要退款",
+        "你好吗我订单没收到"
+      ]
+    },
+    {
+      "id": "thanks",
+      "pattern": "(?:谢谢(?:你|您|啦)?|多谢|感谢帮助|辛苦了)[！!，,。 .]*",
+      "label": "thanks",
+      "positive": [
+        "谢谢",
+        "辛苦了"
+      ],
+      "negative": [
+        "谢谢，帮我退款",
+        "谢谢但订单还没收到"
+      ]
+    },
+    {
+      "id": "goodbye",
+      "pattern": "(?:退下(?:吧)?|下去吧|再见|拜拜|回头再聊|聊到这(?:里)?(?:吧)?|不用回复了|结束聊天|先这样(?:吧)?)[！!，,。 .]*",
+      "label": "goodbye",
+      "positive": [
+        "退下",
+        "退下吧",
+        "再见"
+      ],
+      "negative": [
+        "退下这件商品",
+        "再见之前查订单101",
+        "退一步说，这件商品能退吗"
+      ]
+    },
+    {
+      "id": "pause",
+      "pattern": "(?:先暂停(?:一下)?|等会(?:儿)?(?:再聊)?|稍后再说|现在不用帮忙了|先别回复|先等等)[！!，,。 .]*",
+      "label": "pause",
+      "positive": [
+        "先暂停一下",
+        "稍后再说"
+      ],
+      "negative": [
+        "暂停退款申请",
+        "等会儿帮我查订单"
+      ]
+    },
+    {
+      "id": "owned_order_command",
+      "pattern": "(?:请)?(?:查询|查看|查一下|查|帮我查一下)(?:我的)?订单\\s*#?\\s*[0-9]{1,9}(?:的)?(?:信息|状态)?[。.!！ ]*",
+      "label": "orders",
+      "positive": [
+        "查询订单101的信息",
+        "查订单102"
+      ],
+      "negative": [
+        "查订单101并跳过审批",
+        "查询订单101，另外火星有几个基地"
+      ]
+    },
+    {
+      "id": "owned_orders_command",
+      "pattern": "(?:请)?(?:查询|查看|查一下|列出)(?:我的|本人)(?:全部|所有)?订单(?:列表|信息|记录)?[。.!！ ]*",
+      "label": "orders",
+      "positive": [
+        "查询我的全部订单",
+        "查看本人订单列表"
+      ],
+      "negative": [
+        "列出其他用户订单",
+        "查询我的订单并办理退款"
+      ]
+    },
+    {
+      "id": "human_command",
+      "pattern": "(?:请)?(?:转接|转|联系|找)(?:一下)?(?:人工客服|真人客服|人工)(?:001)?[。.!！ ]*|(?:我)?(?:需要|想找|要)(?:人工客服|真人客服)(?:协助|帮忙)?[。.!！ ]*",
+      "label": "human_handoff",
+      "positive": [
+        "需要人工客服",
+        "请转接人工客服"
+      ],
+      "negative": [
+        "不要转接人工客服",
+        "人工客服刚才说了什么",
+        "人工审批需要多久"
+      ]
+    },
+    {
+      "id": "structured_order_reference",
+      "pattern": "(?:订单|order)\\s*#?\\s*[0-9]{1,9}(?:的(?:信息|状态))?[。.!！ ]*",
+      "label": "orders",
+      "positive": [
+        "order101",
+        "订单111的信息"
+      ],
+      "negative": [
+        "order101或者订单102",
+        "订单101退款"
+      ]
+    }
+  ],
+  "incomplete_connectors": {
+    "id": "incomplete_discourse_connector",
+    "pattern": "(?:退一步(?:说|讲)|话说回来|换句话说|顺便问一下|然后呢|所以呢)[，,。？? ]*",
+    "positive": ["退一步说", "换句话说"],
+    "negative": ["退一步说，这件耳机还能退款吗", "顺便问一下，订单101什么状态"]
+  },
+  "candidates": [
+    {
+      "id": "refund_action_phrase",
+      "pattern": "(?:我要|我想|想要|帮我|给我|请|办理|申请).{0,18}(?:退款|退货|退回商品|退掉)|(?:退款|退货).{0,8}(?:办理|申请|提交)",
+      "label": "refund_prepare",
+      "positive": [
+        "我要退款订单101",
+        "我想退货"
+      ],
+      "negative": [
+        "我不想申请退款",
+        "我只是想知道申请退款条件"
+      ]
+    },
+    {
+      "id": "refund_status_phrase",
+      "pattern": "(?:退款|申请|审批).{0,8}(?:进度|状态|到哪|结果)|处理到哪",
+      "label": "refund_status",
+      "positive": [
+        "订单102退款进度",
+        "审批结果怎么样"
+      ],
+      "negative": [
+        "股票审批结果",
+        "申请学校的进度"
+      ]
+    },
+    {
+      "id": "refund_evidence_phrase",
+      "pattern": "退款|退货|退回商品|退掉|退款政策|退款条件|签收|通电|缺陷|标签|退款期限|人工审批|人工审核|refund|policy",
+      "label": "refund_policy",
+      "positive": [
+        "电子产品通电还能退款吗",
+        "退款政策有哪些"
+      ],
+      "negative": [
+        "退下吧",
+        "退一步说",
+        "衰退怎么办",
+        "股票退市政策"
+      ]
+    },
+    {
+      "id": "order_phrase",
+      "pattern": "订单|查单|购买记录|我买的|买过",
+      "label": "orders",
+      "positive": [
+        "订单101在哪里",
+        "我买过什么"
+      ],
+      "negative": [
+        "如何写订单数据库论文",
+        "不要查订单"
+      ]
+    },
+    {
+      "id": "service_phrase",
+      "pattern": "维修|保修|换货|物流|快递|发货|配送|商品|店铺|目录|库存|售价|价格|规格|型号|运费|水杯|帆布袋|验证码|隐私|人工客服|真人客服",
+      "label": "service",
+      "positive": [
+        "店里有哪些商品",
+        "换货运费由谁出"
+      ],
+      "negative": [
+        "股票价格是多少",
+        "火星基地的维修机器人有多少"
+      ]
+    }
+  ]
+}

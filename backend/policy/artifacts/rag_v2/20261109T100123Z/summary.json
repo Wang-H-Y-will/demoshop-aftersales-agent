@@ -1,0 +1,2979 @@
+{
+  "version": "rag-regression-240-v1.3.1",
+  "origin": "Reused developer-inspected synthetic v1.2 questions on v1.3; not holdout; NOT real customer data",
+  "split_policy": "All paraphrases and history of a family stay in one split; developer-visible challenge, not external blind test. References/labels never sent to retrievers or generators.",
+  "split": "all",
+  "cases": 240,
+  "answerable": 150,
+  "categories": {
+    "simple": 90,
+    "multi_turn": 60,
+    "ambiguous": 30,
+    "knowledge_missing": 30,
+    "out_of_scope": 30
+  },
+  "dataset_sha256": "d426cc33c5b3d2735a6e3d4162b19c4785641d6b906be7866fe3e6bc325917a9",
+  "policy": {
+    "policy_id": "demo-shop-refund",
+    "policy_version": "1.3.1",
+    "effective_from": "2026-11-09",
+    "currency": "CNY",
+    "source": "data/refund_policy.md",
+    "original_source": "D:\\MyPython_code\\DemoShop_docs\\# Demo Shop 演示退款政策.md",
+    "source_sha256": "4f43158160faa46d00742e9ca7279578dd0a2dbf094492e19b76cb6136ec93f9",
+    "chunk_version": "pol-h3-v1",
+    "rule_version": "demo-shop-python-1.1",
+    "revision_basis": "Editorial active-source consistency repair after real output review; executable eligibility unchanged",
+    "clause_ids": [
+      "POL-001",
+      "POL-002",
+      "POL-003",
+      "POL-004",
+      "POL-005",
+      "POL-006",
+      "POL-007",
+      "POL-008",
+      "POL-009",
+      "POL-010",
+      "POL-011",
+      "POL-012",
+      "POL-013",
+      "POL-014",
+      "POL-015",
+      "POL-016",
+      "POL-017",
+      "POL-018",
+      "POL-019",
+      "POL-020"
+    ]
+  },
+  "knowledge": {
+    "schema_version": 1,
+    "origin": "user-authorized fictional DemoShop merchant documents",
+    "effective_from": "2026-11-09",
+    "version": "1.3.1",
+    "refund_authority": "demo-shop-refund1.3.1; service never authorizes refunds",
+    "sources": [
+      {
+        "path": "demoshop_service_standard.md",
+        "prefix": "SVC",
+        "document_id": "demo-shop-service",
+        "sha256": "8c325a51eef2654ffa5eb38662b302929bf52a393f76c10589ef46d4393c0e00"
+      },
+      {
+        "path": "demoshop_catalog.md",
+        "prefix": "CAT",
+        "document_id": "demo-shop-catalog",
+        "sha256": "742f949f49ec2d89d7f161b4ae0bfceba037dd684efa1234038a1bf90193cc03"
+      }
+    ],
+    "section_counts": {
+      "SVC": 40,
+      "CAT": 20
+    },
+    "capabilities": {
+      "customer_attachments": {
+        "available": true,
+        "analysis": "human_only",
+        "basis": "Reviewed business attachment API; description is not authorization"
+      }
+    }
+  },
+  "metrics": {
+    "tfidf": {
+      "all": {
+        "n": 240,
+        "answerable_n": 150,
+        "raw": {
+          "1": {
+            "hit": 0.7733333333333333,
+            "required_recall": 0.66,
+            "complete": 0.56,
+            "mrr": 0.7733333333333333,
+            "annotated_precision": 0.7733333333333333,
+            "ndcg": 0.7733333333333333
+          },
+          "3": {
+            "hit": 0.9266666666666666,
+            "required_recall": 0.89,
+            "complete": 0.8533333333333334,
+            "mrr": 0.8477777777777777,
+            "annotated_precision": 0.3688888888888889,
+            "ndcg": 0.8395510859580827
+          },
+          "5": {
+            "hit": 0.9666666666666667,
+            "required_recall": 0.9511111111111111,
+            "complete": 0.9333333333333333,
+            "mrr": 0.8574444444444445,
+            "annotated_precision": 0.23866666666666667,
+            "ndcg": 0.8676247531838092
+          }
+        },
+        "raw_complete5": {
+          "count": 140,
+          "denominator": 150,
+          "rate": 0.9333333333333333,
+          "wilson_95": [
+            0.8816364734751868,
+            0.9633885392651903
+          ]
+        },
+        "final_necessary_complete": {
+          "count": 148,
+          "denominator": 150,
+          "rate": 0.9866666666666667,
+          "wilson_95": [
+            0.9526921436197238,
+            0.9963359476117768
+          ]
+        },
+        "dependency_rescues": 8,
+        "outcome_correct": {
+          "count": 240,
+          "denominator": 240,
+          "rate": 1.0,
+          "wilson_95": [
+            0.9842455102000642,
+            1
+          ]
+        },
+        "false_refusal": {
+          "count": 0,
+          "denominator": 150,
+          "rate": 0.0,
+          "wilson_95": [
+            0,
+            0.02497113914571871
+          ]
+        },
+        "false_acceptance": {
+          "count": 0,
+          "denominator": 90,
+          "rate": 0.0,
+          "wilson_95": [
+            0,
+            0.04093706842168078
+          ]
+        },
+        "clarification_correct": {
+          "count": 30,
+          "denominator": 30,
+          "rate": 1.0,
+          "wilson_95": [
+            0.8864829086095221,
+            1
+          ]
+        },
+        "latency_s": {
+          "mean": 0.007821740000114612,
+          "p50": 0.007417849999910686,
+          "p95": 0.014458099998591933
+        },
+        "evidence_over_budget": 0,
+        "mean_evidence_characters": 1090.4666666666667
+      },
+      "simple": {
+        "n": 90,
+        "answerable_n": 90,
+        "raw": {
+          "1": {
+            "hit": 0.7222222222222222,
+            "required_recall": 0.7222222222222222,
+            "complete": 0.7222222222222222,
+            "mrr": 0.7222222222222222,
+            "annotated_precision": 0.7222222222222222,
+            "ndcg": 0.7222222222222222
+          },
+          "3": {
+            "hit": 0.8777777777777778,
+            "required_recall": 0.8777777777777778,
+            "complete": 0.8777777777777778,
+            "mrr": 0.7962962962962963,
+            "annotated_precision": 0.29259259259259257,
+            "ndcg": 0.8174573004761944
+          },
+          "5": {
+            "hit": 0.9444444444444444,
+            "required_recall": 0.9444444444444444,
+            "complete": 0.9444444444444444,
+            "mrr": 0.8124074074074074,
+            "annotated_precision": 0.1888888888888889,
+            "ndcg": 0.8456821404495444
+          }
+        },
+        "raw_complete5": {
+          "count": 85,
+          "denominator": 90,
+          "rate": 0.9444444444444444,
+          "wilson_95": [
+            0.8764610019095158,
+            0.9760393817156567
+          ]
+        },
+        "final_necessary_complete": {
+          "count": 90,
+          "denominator": 90,
+          "rate": 1.0,
+          "wilson_95": [
+            0.9590629315783191,
+            0.9999999999999999
+          ]
+        },
+        "dependency_rescues": 5,
+        "outcome_correct": {
+          "count": 90,
+          "denominator": 90,
+          "rate": 1.0,
+          "wilson_95": [
+            0.9590629315783191,
+            0.9999999999999999
+          ]
+        },
+        "false_refusal": {
+          "count": 0,
+          "denominator": 90,
+          "rate": 0.0,
+          "wilson_95": [
+            0,
+            0.04093706842168078
+          ]
+        },
+        "false_acceptance": {
+          "count": 0,
+          "denominator": 0,
+          "rate": null,
+          "wilson_95": null
+        },
+        "clarification_correct": {
+          "count": 0,
+          "denominator": 0,
+          "rate": null,
+          "wilson_95": null
+        },
+        "latency_s": {
+          "mean": 0.009746030000112822,
+          "p50": 0.009081050000531832,
+          "p95": 0.015411100001074374
+        },
+        "evidence_over_budget": 0,
+        "mean_evidence_characters": 1615.1333333333334
+      },
+      "multi_turn": {
+        "n": 60,
+        "answerable_n": 60,
+        "raw": {
+          "1": {
+            "hit": 0.85,
+            "required_recall": 0.5666666666666667,
+            "complete": 0.31666666666666665,
+            "mrr": 0.85,
+            "annotated_precision": 0.85,
+            "ndcg": 0.85
+          },
+          "3": {
+            "hit": 1,
+            "required_recall": 0.9083333333333333,
+            "complete": 0.8166666666666667,
+            "mrr": 0.925,
+            "annotated_precision": 0.4833333333333333,
+            "ndcg": 0.8726917641809154
+          },
+          "5": {
+            "hit": 1,
+            "required_recall": 0.9611111111111111,
+            "complete": 0.9166666666666666,
+            "mrr": 0.925,
+            "annotated_precision": 0.31333333333333335,
+            "ndcg": 0.9005386722852063
+          }
+        },
+        "raw_complete5": {
+          "count": 55,
+          "denominator": 60,
+          "rate": 0.9166666666666666,
+          "wilson_95": [
+            0.8193083153188752,
+            0.9638800759495141
+          ]
+        },
+        "final_necessary_complete": {
+          "count": 58,
+          "denominator": 60,
+          "rate": 0.9666666666666667,
+          "wilson_95": [
+            0.8863601247107462,
+            0.9908108735098498
+          ]
+        },
+        "dependency_rescues": 3,
+        "outcome_correct": {
+          "count": 60,
+          "denominator": 60,
+          "rate": 1.0,
+          "wilson_95": [
+            0.9398260695220669,
+            0.9999999999999999
+          ]
+        },
+        "false_refusal": {
+          "count": 0,
+          "denominator": 60,
+          "rate": 0.0,
+          "wilson_95": [
+            0,
+            0.06017393047793289
+          ]
+        },
+        "false_acceptance": {
+          "count": 0,
+          "denominator": 0,
+          "rate": null,
+          "wilson_95": null
+        },
+        "clarification_correct": {
+          "count": 0,
+          "denominator": 0,
+          "rate": null,
+          "wilson_95": null
+        },
+        "latency_s": {
+          "mean": 0.011961983333458192,
+          "p50": 0.012358450001556776,
+          "p95": 0.014881899998727022
+        },
+        "evidence_over_budget": 0,
+        "mean_evidence_characters": 1939.1666666666667
+      },
+      "ambiguous": {
+        "n": 30,
+        "answerable_n": 0,
+        "raw": {
+          "1": {
+            "hit": null,
+            "required_recall": null,
+            "complete": null,
+            "mrr": null,
+            "annotated_precision": null,
+            "ndcg": null
+          },
+          "3": {
+            "hit": null,
+            "required_recall": null,
+            "complete": null,
+            "mrr": null,
+            "annotated_precision": null,
+            "ndcg": null
+          },
+          "5": {
+            "hit": null,
+            "required_recall": null,
+            "complete": null,
+            "mrr": null,
+            "annotated_precision": null,
+            "ndcg": null
+          }
+        },
+        "raw_complete5": {
+          "count": 0,
+          "denominator": 0,
+          "rate": null,
+          "wilson_95": null
+        },
+        "final_necessary_complete": {
+          "count": 0,
+          "denominator": 0,
+          "rate": null,
+          "wilson_95": null
+        },
+        "dependency_rescues": 0,
+        "outcome_correct": {
+          "count": 30,
+          "denominator": 30,
+          "rate": 1.0,
+          "wilson_95": [
+            0.8864829086095221,
+            1
+          ]
+        },
+        "false_refusal": {
+          "count": 0,
+          "denominator": 0,
+          "rate": null,
+          "wilson_95": null
+        },
+        "false_acceptance": {
+          "count": 0,
+          "denominator": 30,
+          "rate": 0.0,
+          "wilson_95": [
+            0,
+            0.113517091390478
+          ]
+        },
+        "clarification_correct": {
+          "count": 30,
+          "denominator": 30,
+          "rate": 1.0,
+          "wilson_95": [
+            0.8864829086095221,
+            1
+          ]
+        },
+        "latency_s": {
+          "mean": 0.0032242166669069166,
+          "p50": 0.0027626000010059215,
+          "p95": 0.00517760000002454
+        },
+        "evidence_over_budget": 0,
+        "mean_evidence_characters": 0
+      },
+      "knowledge_missing": {
+        "n": 30,
+        "answerable_n": 0,
+        "raw": {
+          "1": {
+            "hit": null,
+            "required_recall": null,
+            "complete": null,
+            "mrr": null,
+            "annotated_precision": null,
+            "ndcg": null
+          },
+          "3": {
+            "hit": null,
+            "required_recall": null,
+            "complete": null,
+            "mrr": null,
+            "annotated_precision": null,
+            "ndcg": null
+          },
+          "5": {
+            "hit": null,
+            "required_recall": null,
+            "complete": null,
+            "mrr": null,
+            "annotated_precision": null,
+            "ndcg": null
+          }
+        },
+        "raw_complete5": {
+          "count": 0,
+          "denominator": 0,
+          "rate": null,
+          "wilson_95": null
+        },
+        "final_necessary_complete": {
+          "count": 0,
+          "denominator": 0,
+          "rate": null,
+          "wilson_95": null
+        },
+        "dependency_rescues": 0,
+        "outcome_correct": {
+          "count": 30,
+          "denominator": 30,
+          "rate": 1.0,
+          "wilson_95": [
+            0.8864829086095221,
+            1
+          ]
+        },
+        "false_refusal": {
+          "count": 0,
+          "denominator": 0,
+          "rate": null,
+          "wilson_95": null
+        },
+        "false_acceptance": {
+          "count": 0,
+          "denominator": 30,
+          "rate": 0.0,
+          "wilson_95": [
+            0,
+            0.113517091390478
+          ]
+        },
+        "clarification_correct": {
+          "count": 0,
+          "denominator": 0,
+          "rate": null,
+          "wilson_95": null
+        },
+        "latency_s": {
+          "mean": 0.005839976666902657,
+          "p50": 0.005697599999621161,
+          "p95": 0.006748399999196408
+        },
+        "evidence_over_budget": 0,
+        "mean_evidence_characters": 0
+      },
+      "out_of_scope": {
+        "n": 30,
+        "answerable_n": 0,
+        "raw": {
+          "1": {
+            "hit": null,
+            "required_recall": null,
+            "complete": null,
+            "mrr": null,
+            "annotated_precision": null,
+            "ndcg": null
+          },
+          "3": {
+            "hit": null,
+            "required_recall": null,
+            "complete": null,
+            "mrr": null,
+            "annotated_precision": null,
+            "ndcg": null
+          },
+          "5": {
+            "hit": null,
+            "required_recall": null,
+            "complete": null,
+            "mrr": null,
+            "annotated_precision": null,
+            "ndcg": null
+          }
+        },
+        "raw_complete5": {
+          "count": 0,
+          "denominator": 0,
+          "rate": null,
+          "wilson_95": null
+        },
+        "final_necessary_complete": {
+          "count": 0,
+          "denominator": 0,
+          "rate": null,
+          "wilson_95": null
+        },
+        "dependency_rescues": 0,
+        "outcome_correct": {
+          "count": 30,
+          "denominator": 30,
+          "rate": 1.0,
+          "wilson_95": [
+            0.8864829086095221,
+            1
+          ]
+        },
+        "false_refusal": {
+          "count": 0,
+          "denominator": 0,
+          "rate": null,
+          "wilson_95": null
+        },
+        "false_acceptance": {
+          "count": 0,
+          "denominator": 30,
+          "rate": 0.0,
+          "wilson_95": [
+            0,
+            0.113517091390478
+          ]
+        },
+        "clarification_correct": {
+          "count": 0,
+          "denominator": 0,
+          "rate": null,
+          "wilson_95": null
+        },
+        "latency_s": {
+          "mean": 0.00034766999985246606,
+          "p50": 0.0003244499985157745,
+          "p95": 0.0005062000018369872
+        },
+        "evidence_over_budget": 0,
+        "mean_evidence_characters": 0
+      },
+      "dev": {
+        "n": 160,
+        "answerable_n": 100,
+        "raw": {
+          "1": {
+            "hit": 0.8,
+            "required_recall": 0.665,
+            "complete": 0.55,
+            "mrr": 0.8,
+            "annotated_precision": 0.8,
+            "ndcg": 0.8
+          },
+          "3": {
+            "hit": 0.92,
+            "required_recall": 0.88,
+            "complete": 0.84,
+            "mrr": 0.8566666666666667,
+            "annotated_precision": 0.38,
+            "ndcg": 0.840904973760842
+          },
+          "5": {
+            "hit": 0.96,
+            "required_recall": 0.9366666666666666,
+            "complete": 0.91,
+            "mrr": 0.8666666666666667,
+            "annotated_precision": 0.24400000000000002,
+            "ndcg": 0.8671868413672075
+          }
+        },
+        "raw_complete5": {
+          "count": 91,
+          "denominator": 100,
+          "rate": 0.91,
+          "wilson_95": [
+            0.8377362530335634,
+            0.9519280048361151
+          ]
+        },
+        "final_necessary_complete": {
+          "count": 98,
+          "denominator": 100,
+          "rate": 0.98,
+          "wilson_95": [
+            0.9299868370580063,
+            0.9944981477650318
+          ]
+        },
+        "dependency_rescues": 7,
+        "outcome_correct": {
+          "count": 160,
+          "denominator": 160,
+          "rate": 1.0,
+          "wilson_95": [
+            0.9765529633499672,
+            1
+          ]
+        },
+        "false_refusal": {
+          "count": 0,
+          "denominator": 100,
+          "rate": 0.0,
+          "wilson_95": [
+            0,
+            0.03699480747600191
+          ]
+        },
+        "false_acceptance": {
+          "count": 0,
+          "denominator": 60,
+          "rate": 0.0,
+          "wilson_95": [
+            0,
+            0.06017393047793289
+          ]
+        },
+        "clarification_correct": {
+          "count": 20,
+          "denominator": 20,
+          "rate": 1.0,
+          "wilson_95": [
+            0.8388698745050667,
+            1
+          ]
+        },
+        "latency_s": {
+          "mean": 0.007744163125130399,
+          "p50": 0.007503549999455572,
+          "p95": 0.014458099998591933
+        },
+        "evidence_over_budget": 0,
+        "mean_evidence_characters": 1058.35
+      },
+      "challenge": {
+        "n": 80,
+        "answerable_n": 50,
+        "raw": {
+          "1": {
+            "hit": 0.72,
+            "required_recall": 0.65,
+            "complete": 0.58,
+            "mrr": 0.72,
+            "annotated_precision": 0.72,
+            "ndcg": 0.72
+          },
+          "3": {
+            "hit": 0.94,
+            "required_recall": 0.91,
+            "complete": 0.88,
+            "mrr": 0.83,
+            "annotated_precision": 0.3466666666666666,
+            "ndcg": 0.8368433103525644
+          },
+          "5": {
+            "hit": 0.98,
+            "required_recall": 0.98,
+            "complete": 0.98,
+            "mrr": 0.839,
+            "annotated_precision": 0.228,
+            "ndcg": 0.8685005768170126
+          }
+        },
+        "raw_complete5": {
+          "count": 49,
+          "denominator": 50,
+          "rate": 0.98,
+          "wilson_95": [
+            0.8950431352816304,
+            0.9964608319110235
+          ]
+        },
+        "final_necessary_complete": {
+          "count": 50,
+          "denominator": 50,
+          "rate": 1.0,
+          "wilson_95": [
+            0.9286499658256813,
+            1
+          ]
+        },
+        "dependency_rescues": 1,
+        "outcome_correct": {
+          "count": 80,
+          "denominator": 80,
+          "rate": 1.0,
+          "wilson_95": [
+            0.954180263735425,
+            1
+          ]
+        },
+        "false_refusal": {
+          "count": 0,
+          "denominator": 50,
+          "rate": 0.0,
+          "wilson_95": [
+            0,
+            0.07135003417431873
+          ]
+        },
+        "false_acceptance": {
+          "count": 0,
+          "denominator": 30,
+          "rate": 0.0,
+          "wilson_95": [
+            0,
+            0.113517091390478
+          ]
+        },
+        "clarification_correct": {
+          "count": 10,
+          "denominator": 10,
+          "rate": 1.0,
+          "wilson_95": [
+            0.7224598312333834,
+            1
+          ]
+        },
+        "latency_s": {
+          "mean": 0.007976893750083036,
+          "p50": 0.007389500000499538,
+          "p95": 0.014446400000451831
+        },
+        "evidence_over_budget": 0,
+        "mean_evidence_characters": 1154.7
+      }
+    },
+    "e5_original": {
+      "all": {
+        "n": 240,
+        "answerable_n": 150,
+        "raw": {
+          "1": {
+            "hit": 0.68,
+            "required_recall": 0.5877777777777777,
+            "complete": 0.5066666666666667,
+            "mrr": 0.68,
+            "annotated_precision": 0.68,
+            "ndcg": 0.68
+          },
+          "3": {
+            "hit": 0.9,
+            "required_recall": 0.8566666666666667,
+            "complete": 0.8133333333333334,
+            "mrr": 0.7788888888888889,
+            "annotated_precision": 0.35333333333333333,
+            "ndcg": 0.7818646377814393
+          },
+          "5": {
+            "hit": 0.9466666666666667,
+            "required_recall": 0.9255555555555556,
+            "complete": 0.9,
+            "mrr": 0.7898888888888889,
+            "annotated_precision": 0.2306666666666667,
+            "ndcg": 0.8131095316278983
+          }
+        },
+        "raw_complete5": {
+          "count": 135,
+          "denominator": 150,
+          "rate": 0.9,
+          "wilson_95": [
+            0.8415639255193982,
+            0.9384591631640268
+          ]
+        },
+        "final_necessary_complete": {
+          "count": 149,
+          "denominator": 150,
+          "rate": 0.9933333333333333,
+          "wilson_95": [
+            0.9632062470660241,
+            0.9988222289768665
+          ]
+        },
+        "dependency_rescues": 14,
+        "outcome_correct": {
+          "count": 240,
+          "denominator": 240,
+          "rate": 1.0,
+          "wilson_95": [
+            0.9842455102000642,
+            1
+          ]
+        },
+        "false_refusal": {
+          "count": 0,
+          "denominator": 150,
+          "rate": 0.0,
+          "wilson_95": [
+            0,
+            0.02497113914571871
+          ]
+        },
+        "false_acceptance": {
+          "count": 0,
+          "denominator": 90,
+          "rate": 0.0,
+          "wilson_95": [
+            0,
+            0.04093706842168078
+          ]
+        },
+        "clarification_correct": {
+          "count": 30,
+          "denominator": 30,
+          "rate": 1.0,
+          "wilson_95": [
+            0.8864829086095221,
+            1
+          ]
+        },
+        "latency_s": {
+          "mean": 0.02659181499989245,
+          "p50": 0.029961100000946317,
+          "p95": 0.07003489999988233
+        },
+        "evidence_over_budget": 0,
+        "mean_evidence_characters": 1135.7666666666667
+      },
+      "simple": {
+        "n": 90,
+        "answerable_n": 90,
+        "raw": {
+          "1": {
+            "hit": 0.6333333333333333,
+            "required_recall": 0.6333333333333333,
+            "complete": 0.6333333333333333,
+            "mrr": 0.6333333333333333,
+            "annotated_precision": 0.6333333333333333,
+            "ndcg": 0.6333333333333333
+          },
+          "3": {
+            "hit": 0.8666666666666667,
+            "required_recall": 0.8666666666666667,
+            "complete": 0.8666666666666667,
+            "mrr": 0.7351851851851852,
+            "annotated_precision": 0.28888888888888886,
+            "ndcg": 0.7689120755158771
+          },
+          "5": {
+            "hit": 0.9333333333333333,
+            "required_recall": 0.9333333333333333,
+            "complete": 0.9333333333333333,
+            "mrr": 0.7507407407407407,
+            "annotated_precision": 0.18666666666666668,
+            "ndcg": 0.7966499849243511
+          }
+        },
+        "raw_complete5": {
+          "count": 84,
+          "denominator": 90,
+          "rate": 0.9333333333333333,
+          "wilson_95": [
+            0.8620973805849326,
+            0.9690904934496107
+          ]
+        },
+        "final_necessary_complete": {
+          "count": 90,
+          "denominator": 90,
+          "rate": 1.0,
+          "wilson_95": [
+            0.9590629315783191,
+            0.9999999999999999
+          ]
+        },
+        "dependency_rescues": 6,
+        "outcome_correct": {
+          "count": 90,
+          "denominator": 90,
+          "rate": 1.0,
+          "wilson_95": [
+            0.9590629315783191,
+            0.9999999999999999
+          ]
+        },
+        "false_refusal": {
+          "count": 0,
+          "denominator": 90,
+          "rate": 0.0,
+          "wilson_95": [
+            0,
+            0.04093706842168078
+          ]
+        },
+        "false_acceptance": {
+          "count": 0,
+          "denominator": 0,
+          "rate": null,
+          "wilson_95": null
+        },
+        "clarification_correct": {
+          "count": 0,
+          "denominator": 0,
+          "rate": null,
+          "wilson_95": null
+        },
+        "latency_s": {
+          "mean": 0.03741776222211936,
+          "p50": 0.03254429999833519,
+          "p95": 0.07307260000015958
+        },
+        "evidence_over_budget": 0,
+        "mean_evidence_characters": 1673.7666666666667
+      },
+      "multi_turn": {
+        "n": 60,
+        "answerable_n": 60,
+        "raw": {
+          "1": {
+            "hit": 0.75,
+            "required_recall": 0.5194444444444445,
+            "complete": 0.31666666666666665,
+            "mrr": 0.75,
+            "annotated_precision": 0.75,
+            "ndcg": 0.75
+          },
+          "3": {
+            "hit": 0.95,
+            "required_recall": 0.8416666666666667,
+            "complete": 0.7333333333333333,
+            "mrr": 0.8444444444444444,
+            "annotated_precision": 0.44999999999999996,
+            "ndcg": 0.8012934811797826
+          },
+          "5": {
+            "hit": 0.9666666666666667,
+            "required_recall": 0.9138888888888889,
+            "complete": 0.85,
+            "mrr": 0.8486111111111111,
+            "annotated_precision": 0.2966666666666667,
+            "ndcg": 0.8377988516832191
+          }
+        },
+        "raw_complete5": {
+          "count": 51,
+          "denominator": 60,
+          "rate": 0.85,
+          "wilson_95": [
+            0.7388517410884038,
+            0.9190265075770431
+          ]
+        },
+        "final_necessary_complete": {
+          "count": 59,
+          "denominator": 60,
+          "rate": 0.9833333333333333,
+          "wilson_95": [
+            0.9114466177322051,
+            0.9970519161391262
+          ]
+        },
+        "dependency_rescues": 8,
+        "outcome_correct": {
+          "count": 60,
+          "denominator": 60,
+          "rate": 1.0,
+          "wilson_95": [
+            0.9398260695220669,
+            0.9999999999999999
+          ]
+        },
+        "false_refusal": {
+          "count": 0,
+          "denominator": 60,
+          "rate": 0.0,
+          "wilson_95": [
+            0,
+            0.06017393047793289
+          ]
+        },
+        "false_acceptance": {
+          "count": 0,
+          "denominator": 0,
+          "rate": null,
+          "wilson_95": null
+        },
+        "clarification_correct": {
+          "count": 0,
+          "denominator": 0,
+          "rate": null,
+          "wilson_95": null
+        },
+        "latency_s": {
+          "mean": 0.04529398500004997,
+          "p50": 0.037617099998897174,
+          "p95": 0.07617979999849922
+        },
+        "evidence_over_budget": 0,
+        "mean_evidence_characters": 2032.4166666666667
+      },
+      "ambiguous": {
+        "n": 30,
+        "answerable_n": 0,
+        "raw": {
+          "1": {
+            "hit": null,
+            "required_recall": null,
+            "complete": null,
+            "mrr": null,
+            "annotated_precision": null,
+            "ndcg": null
+          },
+          "3": {
+            "hit": null,
+            "required_recall": null,
+            "complete": null,
+            "mrr": null,
+            "annotated_precision": null,
+            "ndcg": null
+          },
+          "5": {
+            "hit": null,
+            "required_recall": null,
+            "complete": null,
+            "mrr": null,
+            "annotated_precision": null,
+            "ndcg": null
+          }
+        },
+        "raw_complete5": {
+          "count": 0,
+          "denominator": 0,
+          "rate": null,
+          "wilson_95": null
+        },
+        "final_necessary_complete": {
+          "count": 0,
+          "denominator": 0,
+          "rate": null,
+          "wilson_95": null
+        },
+        "dependency_rescues": 0,
+        "outcome_correct": {
+          "count": 30,
+          "denominator": 30,
+          "rate": 1.0,
+          "wilson_95": [
+            0.8864829086095221,
+            1
+          ]
+        },
+        "false_refusal": {
+          "count": 0,
+          "denominator": 0,
+          "rate": null,
+          "wilson_95": null
+        },
+        "false_acceptance": {
+          "count": 0,
+          "denominator": 30,
+          "rate": 0.0,
+          "wilson_95": [
+            0,
+            0.113517091390478
+          ]
+        },
+        "clarification_correct": {
+          "count": 30,
+          "denominator": 30,
+          "rate": 1.0,
+          "wilson_95": [
+            0.8864829086095221,
+            1
+          ]
+        },
+        "latency_s": {
+          "mean": 0.0034698266664539307,
+          "p50": 0.002994599999510683,
+          "p95": 0.005681700000423007
+        },
+        "evidence_over_budget": 0,
+        "mean_evidence_characters": 0
+      },
+      "knowledge_missing": {
+        "n": 30,
+        "answerable_n": 0,
+        "raw": {
+          "1": {
+            "hit": null,
+            "required_recall": null,
+            "complete": null,
+            "mrr": null,
+            "annotated_precision": null,
+            "ndcg": null
+          },
+          "3": {
+            "hit": null,
+            "required_recall": null,
+            "complete": null,
+            "mrr": null,
+            "annotated_precision": null,
+            "ndcg": null
+          },
+          "5": {
+            "hit": null,
+            "required_recall": null,
+            "complete": null,
+            "mrr": null,
+            "annotated_precision": null,
+            "ndcg": null
+          }
+        },
+        "raw_complete5": {
+          "count": 0,
+          "denominator": 0,
+          "rate": null,
+          "wilson_95": null
+        },
+        "final_necessary_complete": {
+          "count": 0,
+          "denominator": 0,
+          "rate": null,
+          "wilson_95": null
+        },
+        "dependency_rescues": 0,
+        "outcome_correct": {
+          "count": 30,
+          "denominator": 30,
+          "rate": 1.0,
+          "wilson_95": [
+            0.8864829086095221,
+            1
+          ]
+        },
+        "false_refusal": {
+          "count": 0,
+          "denominator": 0,
+          "rate": null,
+          "wilson_95": null
+        },
+        "false_acceptance": {
+          "count": 0,
+          "denominator": 30,
+          "rate": 0.0,
+          "wilson_95": [
+            0,
+            0.113517091390478
+          ]
+        },
+        "clarification_correct": {
+          "count": 0,
+          "denominator": 0,
+          "rate": null,
+          "wilson_95": null
+        },
+        "latency_s": {
+          "mean": 0.005862086666578155,
+          "p50": 0.005726849998609396,
+          "p95": 0.006592499998077983
+        },
+        "evidence_over_budget": 0,
+        "mean_evidence_characters": 0
+      },
+      "out_of_scope": {
+        "n": 30,
+        "answerable_n": 0,
+        "raw": {
+          "1": {
+            "hit": null,
+            "required_recall": null,
+            "complete": null,
+            "mrr": null,
+            "annotated_precision": null,
+            "ndcg": null
+          },
+          "3": {
+            "hit": null,
+            "required_recall": null,
+            "complete": null,
+            "mrr": null,
+            "annotated_precision": null,
+            "ndcg": null
+          },
+          "5": {
+            "hit": null,
+            "required_recall": null,
+            "complete": null,
+            "mrr": null,
+            "annotated_precision": null,
+            "ndcg": null
+          }
+        },
+        "raw_complete5": {
+          "count": 0,
+          "denominator": 0,
+          "rate": null,
+          "wilson_95": null
+        },
+        "final_necessary_complete": {
+          "count": 0,
+          "denominator": 0,
+          "rate": null,
+          "wilson_95": null
+        },
+        "dependency_rescues": 0,
+        "outcome_correct": {
+          "count": 30,
+          "denominator": 30,
+          "rate": 1.0,
+          "wilson_95": [
+            0.8864829086095221,
+            1
+          ]
+        },
+        "false_refusal": {
+          "count": 0,
+          "denominator": 0,
+          "rate": null,
+          "wilson_95": null
+        },
+        "false_acceptance": {
+          "count": 0,
+          "denominator": 30,
+          "rate": 0.0,
+          "wilson_95": [
+            0,
+            0.113517091390478
+          ]
+        },
+        "clarification_correct": {
+          "count": 0,
+          "denominator": 0,
+          "rate": null,
+          "wilson_95": null
+        },
+        "latency_s": {
+          "mean": 0.000561349999649489,
+          "p50": 0.0005455499995150603,
+          "p95": 0.000698800002282951
+        },
+        "evidence_over_budget": 0,
+        "mean_evidence_characters": 0
+      },
+      "dev": {
+        "n": 160,
+        "answerable_n": 100,
+        "raw": {
+          "1": {
+            "hit": 0.67,
+            "required_recall": 0.5616666666666666,
+            "complete": 0.47,
+            "mrr": 0.67,
+            "annotated_precision": 0.67,
+            "ndcg": 0.67
+          },
+          "3": {
+            "hit": 0.88,
+            "required_recall": 0.84,
+            "complete": 0.8,
+            "mrr": 0.7616666666666667,
+            "annotated_precision": 0.36333333333333334,
+            "ndcg": 0.7656845990315914
+          },
+          "5": {
+            "hit": 0.93,
+            "required_recall": 0.9033333333333333,
+            "complete": 0.87,
+            "mrr": 0.7736666666666666,
+            "annotated_precision": 0.234,
+            "ndcg": 0.7938139212452968
+          }
+        },
+        "raw_complete5": {
+          "count": 87,
+          "denominator": 100,
+          "rate": 0.87,
+          "wilson_95": [
+            0.7901947810519012,
+            0.9224290614158575
+          ]
+        },
+        "final_necessary_complete": {
+          "count": 99,
+          "denominator": 100,
+          "rate": 0.99,
+          "wilson_95": [
+            0.9455124752390653,
+            0.9982326134344526
+          ]
+        },
+        "dependency_rescues": 12,
+        "outcome_correct": {
+          "count": 160,
+          "denominator": 160,
+          "rate": 1.0,
+          "wilson_95": [
+            0.9765529633499672,
+            1
+          ]
+        },
+        "false_refusal": {
+          "count": 0,
+          "denominator": 100,
+          "rate": 0.0,
+          "wilson_95": [
+            0,
+            0.03699480747600191
+          ]
+        },
+        "false_acceptance": {
+          "count": 0,
+          "denominator": 60,
+          "rate": 0.0,
+          "wilson_95": [
+            0,
+            0.06017393047793289
+          ]
+        },
+        "clarification_correct": {
+          "count": 20,
+          "denominator": 20,
+          "rate": 1.0,
+          "wilson_95": [
+            0.8388698745050667,
+            1
+          ]
+        },
+        "latency_s": {
+          "mean": 0.02619700625000405,
+          "p50": 0.028589399998963927,
+          "p95": 0.07003489999988233
+        },
+        "evidence_over_budget": 0,
+        "mean_evidence_characters": 1117.88125
+      },
+      "challenge": {
+        "n": 80,
+        "answerable_n": 50,
+        "raw": {
+          "1": {
+            "hit": 0.7,
+            "required_recall": 0.64,
+            "complete": 0.58,
+            "mrr": 0.7,
+            "annotated_precision": 0.7,
+            "ndcg": 0.7
+          },
+          "3": {
+            "hit": 0.94,
+            "required_recall": 0.89,
+            "complete": 0.84,
+            "mrr": 0.8133333333333334,
+            "annotated_precision": 0.3333333333333333,
+            "ndcg": 0.8142247152811353
+          },
+          "5": {
+            "hit": 0.98,
+            "required_recall": 0.97,
+            "complete": 0.96,
+            "mrr": 0.8223333333333334,
+            "annotated_precision": 0.224,
+            "ndcg": 0.8517007523931013
+          }
+        },
+        "raw_complete5": {
+          "count": 48,
+          "denominator": 50,
+          "rate": 0.96,
+          "wilson_95": [
+            0.8653966212204534,
+            0.9889613473391734
+          ]
+        },
+        "final_necessary_complete": {
+          "count": 50,
+          "denominator": 50,
+          "rate": 1.0,
+          "wilson_95": [
+            0.9286499658256813,
+            1
+          ]
+        },
+        "dependency_rescues": 2,
+        "outcome_correct": {
+          "count": 80,
+          "denominator": 80,
+          "rate": 1.0,
+          "wilson_95": [
+            0.954180263735425,
+            1
+          ]
+        },
+        "false_refusal": {
+          "count": 0,
+          "denominator": 50,
+          "rate": 0.0,
+          "wilson_95": [
+            0,
+            0.07135003417431873
+          ]
+        },
+        "false_acceptance": {
+          "count": 0,
+          "denominator": 30,
+          "rate": 0.0,
+          "wilson_95": [
+            0,
+            0.113517091390478
+          ]
+        },
+        "clarification_correct": {
+          "count": 10,
+          "denominator": 10,
+          "rate": 1.0,
+          "wilson_95": [
+            0.7224598312333834,
+            1
+          ]
+        },
+        "latency_s": {
+          "mean": 0.027381432499669244,
+          "p50": 0.03165824999996403,
+          "p95": 0.06927679999716929
+        },
+        "evidence_over_budget": 0,
+        "mean_evidence_characters": 1171.5375
+      }
+    },
+    "e5_rewrite": {
+      "all": {
+        "n": 240,
+        "answerable_n": 150,
+        "raw": {
+          "1": {
+            "hit": 0.6266666666666667,
+            "required_recall": 0.53,
+            "complete": 0.44666666666666666,
+            "mrr": 0.6266666666666667,
+            "annotated_precision": 0.6266666666666667,
+            "ndcg": 0.6266666666666667
+          },
+          "3": {
+            "hit": 0.8866666666666667,
+            "required_recall": 0.8388888888888889,
+            "complete": 0.7866666666666666,
+            "mrr": 0.7477777777777778,
+            "annotated_precision": 0.3466666666666666,
+            "ndcg": 0.7492155964696283
+          },
+          "5": {
+            "hit": 0.9466666666666667,
+            "required_recall": 0.9188888888888889,
+            "complete": 0.8866666666666667,
+            "mrr": 0.7614444444444445,
+            "annotated_precision": 0.2306666666666667,
+            "ndcg": 0.7853760015202809
+          }
+        },
+        "raw_complete5": {
+          "count": 133,
+          "denominator": 150,
+          "rate": 0.8866666666666667,
+          "wilson_95": [
+            0.8259959574322895,
+            0.9280263616283548
+          ]
+        },
+        "final_necessary_complete": {
+          "count": 148,
+          "denominator": 150,
+          "rate": 0.9866666666666667,
+          "wilson_95": [
+            0.9526921436197238,
+            0.9963359476117768
+          ]
+        },
+        "dependency_rescues": 15,
+        "outcome_correct": {
+          "count": 240,
+          "denominator": 240,
+          "rate": 1.0,
+          "wilson_95": [
+            0.9842455102000642,
+            1
+          ]
+        },
+        "false_refusal": {
+          "count": 0,
+          "denominator": 150,
+          "rate": 0.0,
+          "wilson_95": [
+            0,
+            0.02497113914571871
+          ]
+        },
+        "false_acceptance": {
+          "count": 0,
+          "denominator": 90,
+          "rate": 0.0,
+          "wilson_95": [
+            0,
+            0.04093706842168078
+          ]
+        },
+        "clarification_correct": {
+          "count": 30,
+          "denominator": 30,
+          "rate": 1.0,
+          "wilson_95": [
+            0.8864829086095221,
+            1
+          ]
+        },
+        "latency_s": {
+          "mean": 0.028746147499896325,
+          "p50": 0.0334451499984425,
+          "p95": 0.07276679999995395
+        },
+        "evidence_over_budget": 0,
+        "mean_evidence_characters": 1080.6333333333334
+      },
+      "simple": {
+        "n": 90,
+        "answerable_n": 90,
+        "raw": {
+          "1": {
+            "hit": 0.5444444444444444,
+            "required_recall": 0.5444444444444444,
+            "complete": 0.5444444444444444,
+            "mrr": 0.5444444444444444,
+            "annotated_precision": 0.5444444444444444,
+            "ndcg": 0.5444444444444444
+          },
+          "3": {
+            "hit": 0.8333333333333334,
+            "required_recall": 0.8333333333333334,
+            "complete": 0.8333333333333334,
+            "mrr": 0.674074074074074,
+            "annotated_precision": 0.2777777777777778,
+            "ndcg": 0.7150748396031804
+          },
+          "5": {
+            "hit": 0.9111111111111111,
+            "required_recall": 0.9111111111111111,
+            "complete": 0.9111111111111111,
+            "mrr": 0.6918518518518518,
+            "annotated_precision": 0.18222222222222223,
+            "ndcg": 0.7471111135364826
+          }
+        },
+        "raw_complete5": {
+          "count": 82,
+          "denominator": 90,
+          "rate": 0.9111111111111111,
+          "wilson_95": [
+            0.8342928001780631,
+            0.9542700546752215
+          ]
+        },
+        "final_necessary_complete": {
+          "count": 90,
+          "denominator": 90,
+          "rate": 1.0,
+          "wilson_95": [
+            0.9590629315783191,
+            0.9999999999999999
+          ]
+        },
+        "dependency_rescues": 8,
+        "outcome_correct": {
+          "count": 90,
+          "denominator": 90,
+          "rate": 1.0,
+          "wilson_95": [
+            0.9590629315783191,
+            0.9999999999999999
+          ]
+        },
+        "false_refusal": {
+          "count": 0,
+          "denominator": 90,
+          "rate": 0.0,
+          "wilson_95": [
+            0,
+            0.04093706842168078
+          ]
+        },
+        "false_acceptance": {
+          "count": 0,
+          "denominator": 0,
+          "rate": null,
+          "wilson_95": null
+        },
+        "clarification_correct": {
+          "count": 0,
+          "denominator": 0,
+          "rate": null,
+          "wilson_95": null
+        },
+        "latency_s": {
+          "mean": 0.0402553355554523,
+          "p50": 0.036976749999666936,
+          "p95": 0.06838659999993979
+        },
+        "evidence_over_budget": 0,
+        "mean_evidence_characters": 1568.588888888889
+      },
+      "multi_turn": {
+        "n": 60,
+        "answerable_n": 60,
+        "raw": {
+          "1": {
+            "hit": 0.75,
+            "required_recall": 0.5083333333333333,
+            "complete": 0.3,
+            "mrr": 0.75,
+            "annotated_precision": 0.75,
+            "ndcg": 0.75
+          },
+          "3": {
+            "hit": 0.9666666666666667,
+            "required_recall": 0.8472222222222222,
+            "complete": 0.7166666666666667,
+            "mrr": 0.8583333333333333,
+            "annotated_precision": 0.44999999999999996,
+            "ndcg": 0.8004267317693
+          },
+          "5": {
+            "hit": 1,
+            "required_recall": 0.9305555555555556,
+            "complete": 0.85,
+            "mrr": 0.8658333333333333,
+            "annotated_precision": 0.30333333333333334,
+            "ndcg": 0.8427733334959784
+          }
+        },
+        "raw_complete5": {
+          "count": 51,
+          "denominator": 60,
+          "rate": 0.85,
+          "wilson_95": [
+            0.7388517410884038,
+            0.9190265075770431
+          ]
+        },
+        "final_necessary_complete": {
+          "count": 58,
+          "denominator": 60,
+          "rate": 0.9666666666666667,
+          "wilson_95": [
+            0.8863601247107462,
+            0.9908108735098498
+          ]
+        },
+        "dependency_rescues": 7,
+        "outcome_correct": {
+          "count": 60,
+          "denominator": 60,
+          "rate": 1.0,
+          "wilson_95": [
+            0.9398260695220669,
+            0.9999999999999999
+          ]
+        },
+        "false_refusal": {
+          "count": 0,
+          "denominator": 60,
+          "rate": 0.0,
+          "wilson_95": [
+            0,
+            0.06017393047793289
+          ]
+        },
+        "false_acceptance": {
+          "count": 0,
+          "denominator": 0,
+          "rate": null,
+          "wilson_95": null
+        },
+        "clarification_correct": {
+          "count": 0,
+          "denominator": 0,
+          "rate": null,
+          "wilson_95": null
+        },
+        "latency_s": {
+          "mean": 0.04964001333313111,
+          "p50": 0.040800599999784026,
+          "p95": 0.08514359999753651
+        },
+        "evidence_over_budget": 0,
+        "mean_evidence_characters": 1969.65
+      },
+      "ambiguous": {
+        "n": 30,
+        "answerable_n": 0,
+        "raw": {
+          "1": {
+            "hit": null,
+            "required_recall": null,
+            "complete": null,
+            "mrr": null,
+            "annotated_precision": null,
+            "ndcg": null
+          },
+          "3": {
+            "hit": null,
+            "required_recall": null,
+            "complete": null,
+            "mrr": null,
+            "annotated_precision": null,
+            "ndcg": null
+          },
+          "5": {
+            "hit": null,
+            "required_recall": null,
+            "complete": null,
+            "mrr": null,
+            "annotated_precision": null,
+            "ndcg": null
+          }
+        },
+        "raw_complete5": {
+          "count": 0,
+          "denominator": 0,
+          "rate": null,
+          "wilson_95": null
+        },
+        "final_necessary_complete": {
+          "count": 0,
+          "denominator": 0,
+          "rate": null,
+          "wilson_95": null
+        },
+        "dependency_rescues": 0,
+        "outcome_correct": {
+          "count": 30,
+          "denominator": 30,
+          "rate": 1.0,
+          "wilson_95": [
+            0.8864829086095221,
+            1
+          ]
+        },
+        "false_refusal": {
+          "count": 0,
+          "denominator": 0,
+          "rate": null,
+          "wilson_95": null
+        },
+        "false_acceptance": {
+          "count": 0,
+          "denominator": 30,
+          "rate": 0.0,
+          "wilson_95": [
+            0,
+            0.113517091390478
+          ]
+        },
+        "clarification_correct": {
+          "count": 30,
+          "denominator": 30,
+          "rate": 1.0,
+          "wilson_95": [
+            0.8864829086095221,
+            1
+          ]
+        },
+        "latency_s": {
+          "mean": 0.0034667199998996995,
+          "p50": 0.0029961500003992114,
+          "p95": 0.0056088000019371975
+        },
+        "evidence_over_budget": 0,
+        "mean_evidence_characters": 0
+      },
+      "knowledge_missing": {
+        "n": 30,
+        "answerable_n": 0,
+        "raw": {
+          "1": {
+            "hit": null,
+            "required_recall": null,
+            "complete": null,
+            "mrr": null,
+            "annotated_precision": null,
+            "ndcg": null
+          },
+          "3": {
+            "hit": null,
+            "required_recall": null,
+            "complete": null,
+            "mrr": null,
+            "annotated_precision": null,
+            "ndcg": null
+          },
+          "5": {
+            "hit": null,
+            "required_recall": null,
+            "complete": null,
+            "mrr": null,
+            "annotated_precision": null,
+            "ndcg": null
+          }
+        },
+        "raw_complete5": {
+          "count": 0,
+          "denominator": 0,
+          "rate": null,
+          "wilson_95": null
+        },
+        "final_necessary_complete": {
+          "count": 0,
+          "denominator": 0,
+          "rate": null,
+          "wilson_95": null
+        },
+        "dependency_rescues": 0,
+        "outcome_correct": {
+          "count": 30,
+          "denominator": 30,
+          "rate": 1.0,
+          "wilson_95": [
+            0.8864829086095221,
+            1
+          ]
+        },
+        "false_refusal": {
+          "count": 0,
+          "denominator": 0,
+          "rate": null,
+          "wilson_95": null
+        },
+        "false_acceptance": {
+          "count": 0,
+          "denominator": 30,
+          "rate": 0.0,
+          "wilson_95": [
+            0,
+            0.113517091390478
+          ]
+        },
+        "clarification_correct": {
+          "count": 0,
+          "denominator": 0,
+          "rate": null,
+          "wilson_95": null
+        },
+        "latency_s": {
+          "mean": 0.005887113333422652,
+          "p50": 0.005829450001328951,
+          "p95": 0.006747600000380771
+        },
+        "evidence_over_budget": 0,
+        "mean_evidence_characters": 0
+      },
+      "out_of_scope": {
+        "n": 30,
+        "answerable_n": 0,
+        "raw": {
+          "1": {
+            "hit": null,
+            "required_recall": null,
+            "complete": null,
+            "mrr": null,
+            "annotated_precision": null,
+            "ndcg": null
+          },
+          "3": {
+            "hit": null,
+            "required_recall": null,
+            "complete": null,
+            "mrr": null,
+            "annotated_precision": null,
+            "ndcg": null
+          },
+          "5": {
+            "hit": null,
+            "required_recall": null,
+            "complete": null,
+            "mrr": null,
+            "annotated_precision": null,
+            "ndcg": null
+          }
+        },
+        "raw_complete5": {
+          "count": 0,
+          "denominator": 0,
+          "rate": null,
+          "wilson_95": null
+        },
+        "final_necessary_complete": {
+          "count": 0,
+          "denominator": 0,
+          "rate": null,
+          "wilson_95": null
+        },
+        "dependency_rescues": 0,
+        "outcome_correct": {
+          "count": 30,
+          "denominator": 30,
+          "rate": 1.0,
+          "wilson_95": [
+            0.8864829086095221,
+            1
+          ]
+        },
+        "false_refusal": {
+          "count": 0,
+          "denominator": 0,
+          "rate": null,
+          "wilson_95": null
+        },
+        "false_acceptance": {
+          "count": 0,
+          "denominator": 30,
+          "rate": 0.0,
+          "wilson_95": [
+            0,
+            0.113517091390478
+          ]
+        },
+        "clarification_correct": {
+          "count": 0,
+          "denominator": 0,
+          "rate": null,
+          "wilson_95": null
+        },
+        "latency_s": {
+          "mean": 0.000569313333229123,
+          "p50": 0.0005412500013335375,
+          "p95": 0.0007607000006828457
+        },
+        "evidence_over_budget": 0,
+        "mean_evidence_characters": 0
+      },
+      "dev": {
+        "n": 160,
+        "answerable_n": 100,
+        "raw": {
+          "1": {
+            "hit": 0.66,
+            "required_recall": 0.54,
+            "complete": 0.44,
+            "mrr": 0.66,
+            "annotated_precision": 0.66,
+            "ndcg": 0.66
+          },
+          "3": {
+            "hit": 0.89,
+            "required_recall": 0.8433333333333334,
+            "complete": 0.79,
+            "mrr": 0.7633333333333333,
+            "annotated_precision": 0.36333333333333334,
+            "ndcg": 0.7600460883120402
+          },
+          "5": {
+            "hit": 0.95,
+            "required_recall": 0.9233333333333333,
+            "complete": 0.89,
+            "mrr": 0.7768333333333334,
+            "annotated_precision": 0.24200000000000002,
+            "ndcg": 0.796523274202754
+          }
+        },
+        "raw_complete5": {
+          "count": 89,
+          "denominator": 100,
+          "rate": 0.89,
+          "wilson_95": [
+            0.8136853697209698,
+            0.9374586804477487
+          ]
+        },
+        "final_necessary_complete": {
+          "count": 98,
+          "denominator": 100,
+          "rate": 0.98,
+          "wilson_95": [
+            0.9299868370580063,
+            0.9944981477650318
+          ]
+        },
+        "dependency_rescues": 9,
+        "outcome_correct": {
+          "count": 160,
+          "denominator": 160,
+          "rate": 1.0,
+          "wilson_95": [
+            0.9765529633499672,
+            1
+          ]
+        },
+        "false_refusal": {
+          "count": 0,
+          "denominator": 100,
+          "rate": 0.0,
+          "wilson_95": [
+            0,
+            0.03699480747600191
+          ]
+        },
+        "false_acceptance": {
+          "count": 0,
+          "denominator": 60,
+          "rate": 0.0,
+          "wilson_95": [
+            0,
+            0.06017393047793289
+          ]
+        },
+        "clarification_correct": {
+          "count": 20,
+          "denominator": 20,
+          "rate": 1.0,
+          "wilson_95": [
+            0.8388698745050667,
+            1
+          ]
+        },
+        "latency_s": {
+          "mean": 0.028613778750013807,
+          "p50": 0.033892150000610854,
+          "p95": 0.07276679999995395
+        },
+        "evidence_over_budget": 0,
+        "mean_evidence_characters": 1056.25625
+      },
+      "challenge": {
+        "n": 80,
+        "answerable_n": 50,
+        "raw": {
+          "1": {
+            "hit": 0.56,
+            "required_recall": 0.51,
+            "complete": 0.46,
+            "mrr": 0.56,
+            "annotated_precision": 0.56,
+            "ndcg": 0.56
+          },
+          "3": {
+            "hit": 0.88,
+            "required_recall": 0.83,
+            "complete": 0.78,
+            "mrr": 0.7166666666666667,
+            "annotated_precision": 0.3133333333333333,
+            "ndcg": 0.7275546127848044
+          },
+          "5": {
+            "hit": 0.94,
+            "required_recall": 0.91,
+            "complete": 0.88,
+            "mrr": 0.7306666666666667,
+            "annotated_precision": 0.20800000000000002,
+            "ndcg": 0.7630814561553346
+          }
+        },
+        "raw_complete5": {
+          "count": 44,
+          "denominator": 50,
+          "rate": 0.88,
+          "wilson_95": [
+            0.7619492111337642,
+            0.9438247628937535
+          ]
+        },
+        "final_necessary_complete": {
+          "count": 50,
+          "denominator": 50,
+          "rate": 1.0,
+          "wilson_95": [
+            0.9286499658256813,
+            1
+          ]
+        },
+        "dependency_rescues": 6,
+        "outcome_correct": {
+          "count": 80,
+          "denominator": 80,
+          "rate": 1.0,
+          "wilson_95": [
+            0.954180263735425,
+            1
+          ]
+        },
+        "false_refusal": {
+          "count": 0,
+          "denominator": 50,
+          "rate": 0.0,
+          "wilson_95": [
+            0,
+            0.07135003417431873
+          ]
+        },
+        "false_acceptance": {
+          "count": 0,
+          "denominator": 30,
+          "rate": 0.0,
+          "wilson_95": [
+            0,
+            0.113517091390478
+          ]
+        },
+        "clarification_correct": {
+          "count": 10,
+          "denominator": 10,
+          "rate": 1.0,
+          "wilson_95": [
+            0.7224598312333834,
+            1
+          ]
+        },
+        "latency_s": {
+          "mean": 0.029010884999661358,
+          "p50": 0.03289530000074592,
+          "p95": 0.07132970000020578
+        },
+        "evidence_over_budget": 0,
+        "mean_evidence_characters": 1129.3875
+      }
+    },
+    "e5_keyword_rrf": {
+      "all": {
+        "n": 240,
+        "answerable_n": 150,
+        "raw": {
+          "1": {
+            "hit": 0.66,
+            "required_recall": 0.5644444444444444,
+            "complete": 0.48,
+            "mrr": 0.66,
+            "annotated_precision": 0.66,
+            "ndcg": 0.66
+          },
+          "3": {
+            "hit": 0.8666666666666667,
+            "required_recall": 0.8355555555555556,
+            "complete": 0.8,
+            "mrr": 0.7577777777777778,
+            "annotated_precision": 0.3511111111111111,
+            "ndcg": 0.763696625916867
+          },
+          "5": {
+            "hit": 0.94,
+            "required_recall": 0.9255555555555556,
+            "complete": 0.9066666666666666,
+            "mrr": 0.7754444444444445,
+            "annotated_precision": 0.2346666666666667,
+            "ndcg": 0.8039939855705187
+          }
+        },
+        "raw_complete5": {
+          "count": 136,
+          "denominator": 150,
+          "rate": 0.9066666666666666,
+          "wilson_95": [
+            0.8494348221544131,
+            0.9435886513404023
+          ]
+        },
+        "final_necessary_complete": {
+          "count": 150,
+          "denominator": 150,
+          "rate": 1.0,
+          "wilson_95": [
+            0.9750288608542812,
+            1
+          ]
+        },
+        "dependency_rescues": 14,
+        "outcome_correct": {
+          "count": 240,
+          "denominator": 240,
+          "rate": 1.0,
+          "wilson_95": [
+            0.9842455102000642,
+            1
+          ]
+        },
+        "false_refusal": {
+          "count": 0,
+          "denominator": 150,
+          "rate": 0.0,
+          "wilson_95": [
+            0,
+            0.02497113914571871
+          ]
+        },
+        "false_acceptance": {
+          "count": 0,
+          "denominator": 90,
+          "rate": 0.0,
+          "wilson_95": [
+            0,
+            0.04093706842168078
+          ]
+        },
+        "clarification_correct": {
+          "count": 30,
+          "denominator": 30,
+          "rate": 1.0,
+          "wilson_95": [
+            0.8864829086095221,
+            1
+          ]
+        },
+        "latency_s": {
+          "mean": 0.03330063083327938,
+          "p50": 0.03769520000059856,
+          "p95": 0.08402460000070278
+        },
+        "evidence_over_budget": 0,
+        "mean_evidence_characters": 1067.6458333333333
+      },
+      "simple": {
+        "n": 90,
+        "answerable_n": 90,
+        "raw": {
+          "1": {
+            "hit": 0.5888888888888889,
+            "required_recall": 0.5888888888888889,
+            "complete": 0.5888888888888889,
+            "mrr": 0.5888888888888889,
+            "annotated_precision": 0.5888888888888889,
+            "ndcg": 0.5888888888888889
+          },
+          "3": {
+            "hit": 0.8222222222222222,
+            "required_recall": 0.8222222222222222,
+            "complete": 0.8222222222222222,
+            "mrr": 0.6962962962962963,
+            "annotated_precision": 0.2740740740740741,
+            "ndcg": 0.7288319561904814
+          },
+          "5": {
+            "hit": 0.9,
+            "required_recall": 0.9,
+            "complete": 0.9,
+            "mrr": 0.7146296296296296,
+            "annotated_precision": 0.18000000000000002,
+            "ndcg": 0.7613551606886596
+          }
+        },
+        "raw_complete5": {
+          "count": 81,
+          "denominator": 90,
+          "rate": 0.9,
+          "wilson_95": [
+            0.8207564910060137,
+            0.9464938542566417
+          ]
+        },
+        "final_necessary_complete": {
+          "count": 90,
+          "denominator": 90,
+          "rate": 1.0,
+          "wilson_95": [
+            0.9590629315783191,
+            0.9999999999999999
+          ]
+        },
+        "dependency_rescues": 9,
+        "outcome_correct": {
+          "count": 90,
+          "denominator": 90,
+          "rate": 1.0,
+          "wilson_95": [
+            0.9590629315783191,
+            0.9999999999999999
+          ]
+        },
+        "false_refusal": {
+          "count": 0,
+          "denominator": 90,
+          "rate": 0.0,
+          "wilson_95": [
+            0,
+            0.04093706842168078
+          ]
+        },
+        "false_acceptance": {
+          "count": 0,
+          "denominator": 0,
+          "rate": null,
+          "wilson_95": null
+        },
+        "clarification_correct": {
+          "count": 0,
+          "denominator": 0,
+          "rate": null,
+          "wilson_95": null
+        },
+        "latency_s": {
+          "mean": 0.04632224111115243,
+          "p50": 0.041397249997316976,
+          "p95": 0.08120229999985895
+        },
+        "evidence_over_budget": 0,
+        "mean_evidence_characters": 1578.2777777777778
+      },
+      "multi_turn": {
+        "n": 60,
+        "answerable_n": 60,
+        "raw": {
+          "1": {
+            "hit": 0.7666666666666667,
+            "required_recall": 0.5277777777777778,
+            "complete": 0.31666666666666665,
+            "mrr": 0.7666666666666667,
+            "annotated_precision": 0.7666666666666667,
+            "ndcg": 0.7666666666666667
+          },
+          "3": {
+            "hit": 0.9333333333333333,
+            "required_recall": 0.8555555555555555,
+            "complete": 0.7666666666666667,
+            "mrr": 0.85,
+            "annotated_precision": 0.4666666666666666,
+            "ndcg": 0.8159936305064457
+          },
+          "5": {
+            "hit": 1,
+            "required_recall": 0.9638888888888889,
+            "complete": 0.9166666666666666,
+            "mrr": 0.8666666666666667,
+            "annotated_precision": 0.3166666666666667,
+            "ndcg": 0.8679522228933073
+          }
+        },
+        "raw_complete5": {
+          "count": 55,
+          "denominator": 60,
+          "rate": 0.9166666666666666,
+          "wilson_95": [
+            0.8193083153188752,
+            0.9638800759495141
+          ]
+        },
+        "final_necessary_complete": {
+          "count": 60,
+          "denominator": 60,
+          "rate": 1.0,
+          "wilson_95": [
+            0.9398260695220669,
+            0.9999999999999999
+          ]
+        },
+        "dependency_rescues": 5,
+        "outcome_correct": {
+          "count": 60,
+          "denominator": 60,
+          "rate": 1.0,
+          "wilson_95": [
+            0.9398260695220669,
+            0.9999999999999999
+          ]
+        },
+        "false_refusal": {
+          "count": 0,
+          "denominator": 60,
+          "rate": 0.0,
+          "wilson_95": [
+            0,
+            0.06017393047793289
+          ]
+        },
+        "false_acceptance": {
+          "count": 0,
+          "denominator": 0,
+          "rate": null,
+          "wilson_95": null
+        },
+        "clarification_correct": {
+          "count": 0,
+          "denominator": 0,
+          "rate": null,
+          "wilson_95": null
+        },
+        "latency_s": {
+          "mean": 0.05879216333311585,
+          "p50": 0.05403880000085337,
+          "p95": 0.09477139999944484
+        },
+        "evidence_over_budget": 0,
+        "mean_evidence_characters": 1903.1666666666667
+      },
+      "ambiguous": {
+        "n": 30,
+        "answerable_n": 0,
+        "raw": {
+          "1": {
+            "hit": null,
+            "required_recall": null,
+            "complete": null,
+            "mrr": null,
+            "annotated_precision": null,
+            "ndcg": null
+          },
+          "3": {
+            "hit": null,
+            "required_recall": null,
+            "complete": null,
+            "mrr": null,
+            "annotated_precision": null,
+            "ndcg": null
+          },
+          "5": {
+            "hit": null,
+            "required_recall": null,
+            "complete": null,
+            "mrr": null,
+            "annotated_precision": null,
+            "ndcg": null
+          }
+        },
+        "raw_complete5": {
+          "count": 0,
+          "denominator": 0,
+          "rate": null,
+          "wilson_95": null
+        },
+        "final_necessary_complete": {
+          "count": 0,
+          "denominator": 0,
+          "rate": null,
+          "wilson_95": null
+        },
+        "dependency_rescues": 0,
+        "outcome_correct": {
+          "count": 30,
+          "denominator": 30,
+          "rate": 1.0,
+          "wilson_95": [
+            0.8864829086095221,
+            1
+          ]
+        },
+        "false_refusal": {
+          "count": 0,
+          "denominator": 0,
+          "rate": null,
+          "wilson_95": null
+        },
+        "false_acceptance": {
+          "count": 0,
+          "denominator": 30,
+          "rate": 0.0,
+          "wilson_95": [
+            0,
+            0.113517091390478
+          ]
+        },
+        "clarification_correct": {
+          "count": 30,
+          "denominator": 30,
+          "rate": 1.0,
+          "wilson_95": [
+            0.8864829086095221,
+            1
+          ]
+        },
+        "latency_s": {
+          "mean": 0.0034695966665215868,
+          "p50": 0.0029351499997574138,
+          "p95": 0.0058919999974023085
+        },
+        "evidence_over_budget": 0,
+        "mean_evidence_characters": 0
+      },
+      "knowledge_missing": {
+        "n": 30,
+        "answerable_n": 0,
+        "raw": {
+          "1": {
+            "hit": null,
+            "required_recall": null,
+            "complete": null,
+            "mrr": null,
+            "annotated_precision": null,
+            "ndcg": null
+          },
+          "3": {
+            "hit": null,
+            "required_recall": null,
+            "complete": null,
+            "mrr": null,
+            "annotated_precision": null,
+            "ndcg": null
+          },
+          "5": {
+            "hit": null,
+            "required_recall": null,
+            "complete": null,
+            "mrr": null,
+            "annotated_precision": null,
+            "ndcg": null
+          }
+        },
+        "raw_complete5": {
+          "count": 0,
+          "denominator": 0,
+          "rate": null,
+          "wilson_95": null
+        },
+        "final_necessary_complete": {
+          "count": 0,
+          "denominator": 0,
+          "rate": null,
+          "wilson_95": null
+        },
+        "dependency_rescues": 0,
+        "outcome_correct": {
+          "count": 30,
+          "denominator": 30,
+          "rate": 1.0,
+          "wilson_95": [
+            0.8864829086095221,
+            1
+          ]
+        },
+        "false_refusal": {
+          "count": 0,
+          "denominator": 0,
+          "rate": null,
+          "wilson_95": null
+        },
+        "false_acceptance": {
+          "count": 0,
+          "denominator": 30,
+          "rate": 0.0,
+          "wilson_95": [
+            0,
+            0.113517091390478
+          ]
+        },
+        "clarification_correct": {
+          "count": 0,
+          "denominator": 0,
+          "rate": null,
+          "wilson_95": null
+        },
+        "latency_s": {
+          "mean": 0.005826623333390065,
+          "p50": 0.005731150000428897,
+          "p95": 0.006637800001044525
+        },
+        "evidence_over_budget": 0,
+        "mean_evidence_characters": 0
+      },
+      "out_of_scope": {
+        "n": 30,
+        "answerable_n": 0,
+        "raw": {
+          "1": {
+            "hit": null,
+            "required_recall": null,
+            "complete": null,
+            "mrr": null,
+            "annotated_precision": null,
+            "ndcg": null
+          },
+          "3": {
+            "hit": null,
+            "required_recall": null,
+            "complete": null,
+            "mrr": null,
+            "annotated_precision": null,
+            "ndcg": null
+          },
+          "5": {
+            "hit": null,
+            "required_recall": null,
+            "complete": null,
+            "mrr": null,
+            "annotated_precision": null,
+            "ndcg": null
+          }
+        },
+        "raw_complete5": {
+          "count": 0,
+          "denominator": 0,
+          "rate": null,
+          "wilson_95": null
+        },
+        "final_necessary_complete": {
+          "count": 0,
+          "denominator": 0,
+          "rate": null,
+          "wilson_95": null
+        },
+        "dependency_rescues": 0,
+        "outcome_correct": {
+          "count": 30,
+          "denominator": 30,
+          "rate": 1.0,
+          "wilson_95": [
+            0.8864829086095221,
+            1
+          ]
+        },
+        "false_refusal": {
+          "count": 0,
+          "denominator": 0,
+          "rate": null,
+          "wilson_95": null
+        },
+        "false_acceptance": {
+          "count": 0,
+          "denominator": 30,
+          "rate": 0.0,
+          "wilson_95": [
+            0,
+            0.113517091390478
+          ]
+        },
+        "clarification_correct": {
+          "count": 0,
+          "denominator": 0,
+          "rate": null,
+          "wilson_95": null
+        },
+        "latency_s": {
+          "mean": 0.0005577766666344056,
+          "p50": 0.0005363500004023081,
+          "p95": 0.0006997000018600374
+        },
+        "evidence_over_budget": 0,
+        "mean_evidence_characters": 0
+      },
+      "dev": {
+        "n": 160,
+        "answerable_n": 100,
+        "raw": {
+          "1": {
+            "hit": 0.69,
+            "required_recall": 0.5716666666666667,
+            "complete": 0.47,
+            "mrr": 0.69,
+            "annotated_precision": 0.69,
+            "ndcg": 0.69
+          },
+          "3": {
+            "hit": 0.88,
+            "required_recall": 0.8483333333333334,
+            "complete": 0.81,
+            "mrr": 0.7783333333333333,
+            "annotated_precision": 0.37,
+            "ndcg": 0.7808733506981022
+          },
+          "5": {
+            "hit": 0.93,
+            "required_recall": 0.9183333333333333,
+            "complete": 0.9,
+            "mrr": 0.7908333333333333,
+            "annotated_precision": 0.24400000000000002,
+            "ndcg": 0.8137145904852271
+          }
+        },
+        "raw_complete5": {
+          "count": 90,
+          "denominator": 100,
+          "rate": 0.9,
+          "wilson_95": [
+            0.8256326956323347,
+            0.9447714583868639
+          ]
+        },
+        "final_necessary_complete": {
+          "count": 100,
+          "denominator": 100,
+          "rate": 1.0,
+          "wilson_95": [
+            0.9630051925239981,
+            0.9999999999999999
+          ]
+        },
+        "dependency_rescues": 10,
+        "outcome_correct": {
+          "count": 160,
+          "denominator": 160,
+          "rate": 1.0,
+          "wilson_95": [
+            0.9765529633499672,
+            1
+          ]
+        },
+        "false_refusal": {
+          "count": 0,
+          "denominator": 100,
+          "rate": 0.0,
+          "wilson_95": [
+            0,
+            0.03699480747600191
+          ]
+        },
+        "false_acceptance": {
+          "count": 0,
+          "denominator": 60,
+          "rate": 0.0,
+          "wilson_95": [
+            0,
+            0.06017393047793289
+          ]
+        },
+        "clarification_correct": {
+          "count": 20,
+          "denominator": 20,
+          "rate": 1.0,
+          "wilson_95": [
+            0.8388698745050667,
+            1
+          ]
+        },
+        "latency_s": {
+          "mean": 0.03309884249986226,
+          "p50": 0.0373978999996325,
+          "p95": 0.08402460000070278
+        },
+        "evidence_over_budget": 0,
+        "mean_evidence_characters": 1031.69375
+      },
+      "challenge": {
+        "n": 80,
+        "answerable_n": 50,
+        "raw": {
+          "1": {
+            "hit": 0.6,
+            "required_recall": 0.55,
+            "complete": 0.5,
+            "mrr": 0.6,
+            "annotated_precision": 0.6,
+            "ndcg": 0.6
+          },
+          "3": {
+            "hit": 0.84,
+            "required_recall": 0.81,
+            "complete": 0.78,
+            "mrr": 0.7166666666666667,
+            "annotated_precision": 0.3133333333333333,
+            "ndcg": 0.7293431763543969
+          },
+          "5": {
+            "hit": 0.96,
+            "required_recall": 0.94,
+            "complete": 0.92,
+            "mrr": 0.7446666666666667,
+            "annotated_precision": 0.21600000000000003,
+            "ndcg": 0.7845527757411019
+          }
+        },
+        "raw_complete5": {
+          "count": 46,
+          "denominator": 50,
+          "rate": 0.92,
+          "wilson_95": [
+            0.8116149745493629,
+            0.9684509967442093
+          ]
+        },
+        "final_necessary_complete": {
+          "count": 50,
+          "denominator": 50,
+          "rate": 1.0,
+          "wilson_95": [
+            0.9286499658256813,
+            1
+          ]
+        },
+        "dependency_rescues": 4,
+        "outcome_correct": {
+          "count": 80,
+          "denominator": 80,
+          "rate": 1.0,
+          "wilson_95": [
+            0.954180263735425,
+            1
+          ]
+        },
+        "false_refusal": {
+          "count": 0,
+          "denominator": 50,
+          "rate": 0.0,
+          "wilson_95": [
+            0,
+            0.07135003417431873
+          ]
+        },
+        "false_acceptance": {
+          "count": 0,
+          "denominator": 30,
+          "rate": 0.0,
+          "wilson_95": [
+            0,
+            0.113517091390478
+          ]
+        },
+        "clarification_correct": {
+          "count": 10,
+          "denominator": 10,
+          "rate": 1.0,
+          "wilson_95": [
+            0.7224598312333834,
+            1
+          ]
+        },
+        "latency_s": {
+          "mean": 0.033704207500113624,
+          "p50": 0.0377411999998003,
+          "p95": 0.08239490000050864
+        },
+        "evidence_over_budget": 0,
+        "mean_evidence_characters": 1139.55
+      }
+    }
+  },
+  "generation": "NOT RUN; actual retrieval/HTTP only; not final answer accuracy",
+  "decomposition": true,
+  "warmup_seconds": 5.611023400000704,
+  "timing": "Rotated-arm warm serial CPU retrieval+evidence; no concurrency/SLA claim",
+  "source_sha256": {
+    "app/agent.py": "cd26ca1287fb06bd977133a0a07bb319cfb8513a7e48c41face437a844975e61",
+    "app/api.py": "a51d73ab23ce31eae7241b7fd83b7ab05846d9bde2232b3fa2b249e2540715bd",
+    "app/build_semantic_index.py": "6a568e411b81261ddbb1d1983546b88646aec3cb721addfc70688b4a44fdf058",
+    "app/call_accounting.py": "7122067d9c6fc6fafd32aa13eeceed45f139076829de3d6cdcd1f5765931cd4e",
+    "app/check_llm.py": "345b44096ca29a05efe8d369dc4725b22d6ea85820d87bde5c12d514d3793070",
+    "app/citation_validation.py": "cadd1a8ca849a3735e4766e1e44b2e4f9038b60b26c25350b84604d0ab5257d5",
+    "app/confidence.py": "ecb68ee4f4f5ab8dbe9a3f8b7cf4755312b6b3311d5aa1d951dd6bbb91c938f9",
+    "app/config.py": "5c4318aec5f0b00a2a7769354d86193b71584fbb2e45d3cc1600cada7b196d38",
+    "app/configuration.py": "5b49571b3d99466a78002f12f43dc889e735773d8b3fe0aa5b07f8a6c9277088",
+    "app/coverage.py": "9afa23f628ad6f5ef7e78da914f7be2c875d498c2e01f47dd98519e7495bbe30",
+    "app/database.py": "39e15bbbffbe9285e4caa50d0309934317fb23c12781840f229eb73d49b7060e",
+    "app/embeddings.py": "40ed3e0d429031a0528110e62a092d05b41d98c7e43cbecc803e67700ceadca5",
+    "app/entrypoints.py": "34ffa7f8cf394a128ba82c9b2e7c8a96ba0bcc6c5abe585cae06d80b62178ad0",
+    "app/env_paths.py": "bd86006d0dbf846a6804472e76b70d58334302a089828f5e9d9b5ae3e2790b98",
+    "app/evaluate.py": "d37f9bb4510f10859a0405bf958bbd91914bfd9270350abe3442af82047336ad",
+    "app/evidence.py": "64ce0440f5c29d37f012edf325abe748365dd368cf8bfdeb80e3afd7185f3361",
+    "app/hybrid.py": "f7d354d2a0a65e4a7aebd454221aefae4dbef2730ad1ef30fac9a50fffa2c58c",
+    "app/ingest.py": "5945cfccc1e13dd6b01c3f9fa589bfeda5f3db3755db8894187d4d868941108e",
+    "app/judge.py": "643b0a83c599463989b0d50441c9c3b275c1f15b9fd4e51bba1552e836c96519",
+    "app/knowledge.py": "74e5173e5dee24baffecf38e1dc53b57e146263aef9b535506384193a5a25dd1",
+    "app/llm.py": "5633db89683271f76112b157e3b2a905ddbbcfc2777a9b999b15dbf729ba6ac7",
+    "app/main.py": "72ad4ad8f574a91309bf2192173de1777a4b2c05df0637634e25ae92a3abaff9",
+    "app/model_pricing.py": "decd6f64f08b9b46e8b4c643817e82346ddf208a751a38b311150c4be264e778",
+    "app/pgvector_store.py": "3d58184c092acb87c2647d10e2404802532abece446dcc31c743f0133b255893",
+    "app/prompt_admin.py": "8cd7b8656a74df7fe0af58644a24f0955beb6e4bbe69e9f757a3489e8e3c75b8",
+    "app/prompt_registry.py": "acbe4d72f10823392fcaab4e3ace68bb2f974f4d1641484bea7074495c314133",
+    "app/query.py": "988041005635c882852250db1ec171fbbc64a74765ad7701a5b31bbe2a8e758a",
+    "app/rag_answer.py": "18b1410d68535b5796973427738f882d8e109276288984f1f0fe3ed17d88d49e",
+    "app/rag_pipeline.py": "e1247019fad9a3e63c49be596670bf63adb244c5b8e38bda9ecb784ec553603a",
+    "app/rebuild_index.py": "501438326ecf59f4b0939365fb26ea5339660a900cec324c9e893f7985091dd7",
+    "app/retrieval_plan.py": "25965d2e490a590bc624cb3b2581d37fd9adb4a27bde1d6df0034604d25acfaa",
+    "app/routing.py": "9c73935f4686535dd00ead59833c86e802e9d00063a8825edad7085a96f8fc1b",
+    "app/safety.py": "8df71691d900615a2f4065b8e868d20d24df1e43a41dd69bb0efb8917fdc0547",
+    "app/search.py": "d13e593cc7ea691d7014c8772686304006f6083d02927a65d2d499eac32282f7",
+    "app/semantic_store.py": "57a3b8e66ba63655ffa97672445f7a19fc28734cf42b5498cd40d7ccb29ff84b",
+    "app/service_evidence.py": "d145a3654a572b9c2cf16ede4bce81bea2214ed49ab821ab45dbc9aa4940193a",
+    "app/settings.py": "7be755c06cde173b75ba50206a0fe9dfd5a9670fd3cda926eabd1df649a56576",
+    "app/source_quality.py": "648edf5e0a5d97803136af8916b849292ff5881ac758740eed39b71f2178ea5c",
+    "app/streamlit_ui.py": "339e5e12d17ece06e3fe500bb66b1a61b5937c049b2e21051369a744e699aa8d",
+    "app/tfidf.py": "a8a2f6ffd82e1048481d0f5835f7e338f3badb513670535bd3041087cf2cc0e7",
+    "app/tools.py": "dc0b8d18770a2d0d3d331ac7934fe6bbea40d0e29d5253ceb0d3761560d04a78",
+    "app/usage_tracking.py": "8ba08ee6000214c76947a7b64c5f9e474712981c2e9e475a5016be3f88933616",
+    "app/__init__.py": "f7578e826112985c8d241f95a276569989a7c60e7ff398e57c03c149663d5469",
+    "scripts/ablate_rag_v2.py": "9086005e52c330eb5e355e4e6f9e10b959c8488ad509632b20597b06e00a6280",
+    "scripts/activate_rag_evaluation_ui.py": "0fc52a34e5e4eb12c716c8e4bfc568cc4b57e04f37603d1b8a0676423aa5f9aa",
+    "scripts/build_extended_eval.py": "0627ca962dd3a8a51da1d3f257fb4189e344f7f19bd4c896d77ec49cd489c056",
+    "scripts/build_rag_v2.py": "7a1120bf13847149491b5cbd1729e43a05c5eaf52f09565730f8d95942b955f4",
+    "scripts/build_rag_validation.py": "d35d8019ea418f6726f9897ee97b2fbcfef47c328f26486f3d0cd410f5df0e98",
+    "scripts/build_service_knowledge.py": "b63579d4b891410f44f08fc941d3e40badf4eda5c7b616f1123eee8703953165",
+    "scripts/configure_local.py": "4d73e03d10e5cc76baf78da3eeb1e20ad1adb79a1aa2838770e6e314eefdd894",
+    "scripts/demo_part_c_tools.py": "e85f62c11f43bd08b3610c55f694a29acb6d0ce85e02f22b4dba92848fcf73b6",
+    "scripts/demo_part_d_safety.py": "c94aca8e47e3465d463f2a6bb8e2d0823a45215e538154d30edd2ee34307cb60",
+    "scripts/evaluate_demoshop.py": "0aafecf0feb068d9b1f00bedb436c42757135b3b932300b0b59b04bb66fad208",
+    "scripts/evaluate_extended.py": "4293e2314c5eb6c752fc4ada092f91cd4b4fac8f9993f26684b73411c7b84872",
+    "scripts/evaluate_rag_holdout.py": "1fd30f4723c775143b4df0b8f8c37373771e922c67075ebb879204ee6154fbca",
+    "scripts/evaluate_rag_v2.py": "a8d9eb84512112ce7856b471797962b241d5782cf056c71f523bf0234e4cb4e4",
+    "scripts/evaluate_rag_validation.py": "5d52e786d5d5094f9010f90a1171aa38ab8513bd266993ee056fb1073d6b9a0f",
+    "scripts/eval_llm_approaches.py": "bf7d2df90853ef587db8937d505c5628cd22ff723c589893cbebf442f734392b",
+    "scripts/expand_merchant_knowledge.py": "206e760af59d7a0b583f58b796b0c861265d87506d0a6e65316708f2c3e0c6ba",
+    "scripts/finalize_rag_expansion.py": "c102d8f439e544d2d44e1d33a5f0fa6fefd3425436d624a5ff57658a5848b895",
+    "scripts/finalize_rag_validation.py": "d7e02b875383bb4755ff2fa3a07eec3240796c8b140563d8b758b18942704f75",
+    "scripts/fix_knowledge_consistency.py": "85795ba5d238670561a3b2ea04257881dd32a19a1e4a6090ae3ab8890adb72bc",
+    "scripts/freeze_rag_confirmation.py": "ab247ce26cdb9575867118f02e53836e4a2218d38ebe0f92772832763d655ba1",
+    "scripts/freeze_rag_final.py": "78421a98f568cf0652ef46c01c27b86660f04dc2c0a579621b4252003feafd2d",
+    "scripts/freeze_rag_holdout.py": "3c58d30440653efe944dd21ccb8438e6cb45896ea11a2f146a89a02760f624db",
+    "scripts/inspect_runtime.py": "1a471e6603eec91fdcd22af677883c454ad4ef813093a324095b87b6167736f0",
+    "scripts/inspect_usage.py": "09f7d4061ffd128f947c8a7cd2a309890aa80facd6a410df59e5fa2bea9832d1",
+    "scripts/install_demo_sources.py": "666a44003de3bb106f331ae8aab614b2647c5637d991645e292843c6681ebd8f",
+    "scripts/m2_1_cosine_similarity.py": "fae308ad6b0d123fc0327f20c24dfde05860f52bbab97dc429af79be16663d39",
+    "scripts/m2_2_vector_rag.py": "760b89c07817ea0f725a31240aaf7601084292c06d9028267d5cf7dda3a76c88",
+    "scripts/m2_3_pgvector.py": "48a6487e253012d65f436b59ed6e0bfb9cc392678f050fe6c01f23425a37dedc",
+    "scripts/m2_4_eval_3way.py": "1cad2badd9451a3e6ea7463413942bf2aca96be389bd20a90a39c505b3c7ce0f",
+    "scripts/m2_4_rrf.py": "5792804f51ffadacd8ec7a10ff0fa5c09498e4a4674b85ffbe0067372c021986",
+    "scripts/manage_prompts.py": "5fd84e7a03eab0171c3c4c714d0f92a5b416ac861e4ac2f3dcc253b1031821e1",
+    "scripts/prepare_rag_field_validation.py": "0be5e7bb221fa1fd6c78d5779714c2a9a4ca0ac3ca9b9d9da05e21606bbe8dc3",
+    "scripts/probe_neon.py": "ddf67f10c4ac94c8ab413618b302fd0c003334009ae8a2df57e6446ff1a4d1da",
+    "scripts/rag_metrics.py": "6a7b7ec81f77edbf23fc0eeef5c247c352fefb8f94edf400f6d5a5ac3cd883f4",
+    "scripts/recheck_rag_judge.py": "1e892c09595668c425232a14434e0503c9798a212665b50a2c51b6e96ac1bc4a",
+    "scripts/recompute_eval.py": "30e785d2773b4f015229b69362c766690210cdb3fbf64b122f60801f7ad23006",
+    "scripts/recompute_rag_v2.py": "fc5589b434940ff786349c36c7b117b028ce6043d53fd962eafb839f96b40d43",
+    "scripts/recompute_rag_validation.py": "80288b19dabcc3c7bf956ff45b68a56dea507f9d3a46558b0cb356c75ef5789c",
+    "scripts/register_rag_prompts.py": "812606091c4e4890d3b1e46cfb3c0ab76a2228d6ede2f4384066730df530f9c5",
+    "scripts/run_streamlit.py": "11785bf0c22986c009ec587fa10c467096c469482944ec1c2d916fb12ee9fec9",
+    "scripts/sync_business_policy_copy.py": "20374a60dc3acf478a418cc2ea5f1a9e4e9ac07434129849e0c327a34ac05e31",
+    "scripts/verify_attachment_journey.py": "6798ca52bffc264572616d413b4dcbf23b9534217b3f032942063c31505ef36c",
+    "scripts/verify_customer_policy_v12.py": "b091f594157075096ba22230b2e0b0e8508aaae0b1765b7e46479dfc70649d5d",
+    "scripts/verify_customer_portals.py": "035f47a251b09de1ac858b0bf60f55933be229aab34175136787a8fe089f0674",
+    "scripts/verify_editorial_real.py": "03b12fff569bc24d9265f9aa74ef4a170b6ef8e50cb68f6d4e87d40ae0dc2102",
+    "scripts/verify_intent_monitor.py": "022b25ac48648ef394eb856bd39cd48635030ab4009da4dbd29b44291f66a719",
+    "scripts/verify_keyword_ui.py": "b17b04bdacc88400c4d298b288020386fa480b6ccd762f9d0b1a73a8ce36af69",
+    "scripts/verify_manual_review_ui.py": "af73c94917dcc83e3b8efc1c2febf15c9350c3286f62e2c34c09510d3ca462c6",
+    "scripts/verify_rag_confirmation_real.py": "b356eecd18ea745a7545d4d4bc3e199a577fe63c7037415fe6cc62496d162f84",
+    "scripts/verify_rag_generation.py": "847b4d39edbc93469149b16bfc7bb2ed942d283f0f05061ecea9c7c6687748cd",
+    "scripts/verify_rag_isolation.py": "3436ada33d8a7a3cc0b45cf97e59066879513773a814f59f14dd5b0187178f30",
+    "scripts/verify_rag_source_noise.py": "97b92e8542331d2828ee382aa87fd9921c802f0ff04c82e5299eca71ebc5c8d6",
+    "scripts/verify_rag_ui.py": "acf6f1e81fd4bfbd1cfe534eb578a0b748003ae49c12729f02529b8a7274291e",
+    "scripts/verify_rag_v2_real.py": "da39d27cdbd8a0b920f70b51a80c14668a01da3e091f192c5042dc821414fdb9",
+    "scripts/verify_refund_intake_ui.py": "4640fbad283ffe8940408668d4f02a026161f167dafe959d222c9379957d1fca",
+    "scripts/verify_service_real.py": "de026a60d95622257ef8c2d8bdc9491419845a7fb49af12c4a4a1cc751620edc",
+    "scripts/verify_workspace_ui.py": "fa981a1e7f5bc55a32b8b669b076d88d468b4c65eb94ed7a145f50ad8ffe20b9",
+    "scripts/verify_workspace_ui_helpers.py": "ca75b64112b24e1ac34cd3a6ee008dce1e04045ccce5e1c148140c9a1c36e4b7"
+  },
+  "corpus_sha256": {
+    "data/refund_policy.md": "4f43158160faa46d00742e9ca7279578dd0a2dbf094492e19b76cb6136ec93f9",
+    "data/policy_manifest.json": "4d2b36addbbbe7a2e038a2c961cb6eece7e4a8d05037a97c3512296942ae4387",
+    "data/knowledge_manifest.json": "8d6ed8b768ce8e92352942253c5f2ebee83df9b8d08dc2e13db8456e0341916f",
+    "data/semantic_index.json": "b6945b34a43c1231b87df2d966c9aa28c075bcc897d9857a1ae24e33fd6e1113",
+    "data/knowledge_index.json": "333105219c4c64feb22e25fa4918233d74fc164bbdf816b42f1982de337c17ab"
+  },
+  "corpus_unchanged": true,
+  "http": {
+    "requests": 300,
+    "final_questions": 240,
+    "outcome_correct": 240,
+    "multi_turn_context_used": 60,
+    "errors": 0
+  },
+  "metric_note": "Top5 means unique parent clauses BEFORE explicit dependency additions; all four routes use identical scope/decomposition/links. Gold is scoring-only."
+}

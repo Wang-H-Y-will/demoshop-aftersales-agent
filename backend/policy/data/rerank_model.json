@@ -1,0 +1,11 @@
+{
+  "active": "cross_encoder",
+  "model": "BAAI/bge-reranker-v2-m3",
+  "revision": "953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e",
+  "local_directory": "D:\\MyPython_code\\policy-refund-agent-main\\.cache\\models\\bge-reranker-v2-m3",
+  "local_files_only": true,
+  "device": "cpu",
+  "torch_threads": 2,
+  "fallback": "overlap with explicit degraded trace",
+  "authorized": "user requested model-reranking trial and comparison on 2026-11-12"
+}

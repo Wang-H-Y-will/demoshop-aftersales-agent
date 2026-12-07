@@ -1,0 +1,9 @@
+{
+    "database_path":  "artifacts/local-demo.sqlite",
+    "staff_demo":  {
+                       "enabled":  true,
+                       "staff_id":  "STAFF001",
+                       "staff_label":  "人工客服001",
+                       "session_hours":  8
+                   }
+}

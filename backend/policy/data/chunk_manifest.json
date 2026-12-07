@@ -1,0 +1,179 @@
+{
+  "schema_version": 2,
+  "entries": [
+    {
+      "clause_id": "POL-001",
+      "source": "data/refund_policy.md",
+      "clause_sha256": "68e3eb511ff35c504a308099926492a60a65cffd87d3b62c1207cf511cc977a1",
+      "chunk_ids": [
+        "demo-shop-refund:1.3.1:POL-001:0:1bdd6a9a39d3e058",
+        "demo-shop-refund:1.3.1:POL-001:1:5dadb7a6754e1789"
+      ]
+    },
+    {
+      "clause_id": "POL-002",
+      "source": "data/refund_policy.md",
+      "clause_sha256": "dfb76b8364da508edd71cd420ebbf2d78ec07d65ca86d71d77fde17a16bbcc95",
+      "chunk_ids": [
+        "demo-shop-refund:1.3.1:POL-002:0:96832de2189b35df",
+        "demo-shop-refund:1.3.1:POL-002:1:e98cb4bc074e04fc",
+        "demo-shop-refund:1.3.1:POL-002:2:ad6e23d723c5a9d0",
+        "demo-shop-refund:1.3.1:POL-002:3:1078950d7316b72e"
+      ]
+    },
+    {
+      "clause_id": "POL-003",
+      "source": "data/refund_policy.md",
+      "clause_sha256": "02375940a8e294153c04b357c392f0808d1b42bb31019ff0cda0c78b3664baa8",
+      "chunk_ids": [
+        "demo-shop-refund:1.3.1:POL-003:0:080f06f0ef1b173d",
+        "demo-shop-refund:1.3.1:POL-003:1:dd142ab11f6bf382"
+      ]
+    },
+    {
+      "clause_id": "POL-004",
+      "source": "data/refund_policy.md",
+      "clause_sha256": "d56472971d2daa5836d40e5ca46bff917063f5d56999141c2875a5f616c13b00",
+      "chunk_ids": [
+        "demo-shop-refund:1.3.1:POL-004:0:86d974ea058d559c",
+        "demo-shop-refund:1.3.1:POL-004:1:e6d3e57363772e1e",
+        "demo-shop-refund:1.3.1:POL-004:2:ff6ac35dd0b4bc30",
+        "demo-shop-refund:1.3.1:POL-004:3:84f087cccaa0b22d"
+      ]
+    },
+    {
+      "clause_id": "POL-005",
+      "source": "data/refund_policy.md",
+      "clause_sha256": "4f8ae518568d9e705b20563cecb6fe66ad56c8f8266aa6ac238af676a4959876",
+      "chunk_ids": [
+        "demo-shop-refund:1.3.1:POL-005:0:8eab193ff8e7152b",
+        "demo-shop-refund:1.3.1:POL-005:1:6c5f2678f763d394"
+      ]
+    },
+    {
+      "clause_id": "POL-006",
+      "source": "data/refund_policy.md",
+      "clause_sha256": "6221fe72075003b1263ef446fdc4700008d6a5f51a5a3d21d14488161b3cb333",
+      "chunk_ids": [
+        "demo-shop-refund:1.3.1:POL-006:0:f75a3ee3a9c7aadb",
+        "demo-shop-refund:1.3.1:POL-006:1:953a70e6db7d1205",
+        "demo-shop-refund:1.3.1:POL-006:2:0613ed8b8a1c00ca"
+      ]
+    },
+    {
+      "clause_id": "POL-007",
+      "source": "data/refund_policy.md",
+      "clause_sha256": "e3eb1bbb4dd2c1bbae27e0be47ca8883df074d2e4714b1c9154343e47b0d168a",
+      "chunk_ids": [
+        "demo-shop-refund:1.3.1:POL-007:0:6b062d5191450b46",
+        "demo-shop-refund:1.3.1:POL-007:1:2163ffebe691033f",
+        "demo-shop-refund:1.3.1:POL-007:2:031f64befc5fa317",
+        "demo-shop-refund:1.3.1:POL-007:3:936b52e5aaba102d"
+      ]
+    },
+    {
+      "clause_id": "POL-008",
+      "source": "data/refund_policy.md",
+      "clause_sha256": "156f16d417b04b2710abeede4b29bed77fad8cb14d418844effe57d8994ac382",
+      "chunk_ids": [
+        "demo-shop-refund:1.3.1:POL-008:0:bf14bd1396fcb1d4"
+      ]
+    },
+    {
+      "clause_id": "POL-009",
+      "source": "data/refund_policy.md",
+      "clause_sha256": "2810d85a393ea86ae905c53b337530eb7d24bb78aed3f54eedd81d151b373e11",
+      "chunk_ids": [
+        "demo-shop-refund:1.3.1:POL-009:0:97732087b073d32c"
+      ]
+    },
+    {
+      "clause_id": "POL-010",
+      "source": "data/refund_policy.md",
+      "clause_sha256": "fa4f8348a565e41f32395f9b5d1500e74e420b9c842979521586cbbf21a44d44",
+      "chunk_ids": [
+        "demo-shop-refund:1.3.1:POL-010:0:b930777e051ba982"
+      ]
+    },
+    {
+      "clause_id": "POL-011",
+      "source": "data/refund_policy.md",
+      "clause_sha256": "6e06a94424c457abe22a80f6c37e30a52e1623e9cd7b248635ee6b9ffbe4e97f",
+      "chunk_ids": [
+        "demo-shop-refund:1.3.1:POL-011:0:623bbebb7886c255"
+      ]
+    },
+    {
+      "clause_id": "POL-012",
+      "source": "data/refund_policy.md",
+      "clause_sha256": "c27223bb8990949e8edd53460daf463df52d35ad6c04151bb0d1e04cc6affdbd",
+      "chunk_ids": [
+        "demo-shop-refund:1.3.1:POL-012:0:1c256b36eb072adb"
+      ]
+    },
+    {
+      "clause_id": "POL-013",
+      "source": "data/refund_policy.md",
+      "clause_sha256": "e0db2ab94ebbcaf817ef46da761b81aa89bdedd6b54f89c544b697e77d6a8e88",
+      "chunk_ids": [
+        "demo-shop-refund:1.3.1:POL-013:0:7ef74ce26e59a701"
+      ]
+    },
+    {
+      "clause_id": "POL-014",
+      "source": "data/refund_policy.md",
+      "clause_sha256": "1c1434095c679f8809be0e9fad5364d0dff888901f0083fd5a7ec1dc76e872c1",
+      "chunk_ids": [
+        "demo-shop-refund:1.3.1:POL-014:0:e49705462c239c2a"
+      ]
+    },
+    {
+      "clause_id": "POL-015",
+      "source": "data/refund_policy.md",
+      "clause_sha256": "4268b95f7980675062a0748569816ee91cfaffd32577e741898d1ba708101db8",
+      "chunk_ids": [
+        "demo-shop-refund:1.3.1:POL-015:0:1ddc4b26864e5341"
+      ]
+    },
+    {
+      "clause_id": "POL-016",
+      "source": "data/refund_policy.md",
+      "clause_sha256": "14ecdece098617e6d22d23534d3a761f9682797613b26cc18c3f2fc992c7ab53",
+      "chunk_ids": [
+        "demo-shop-refund:1.3.1:POL-016:0:73b88bc991c2ddea"
+      ]
+    },
+    {
+      "clause_id": "POL-017",
+      "source": "data/refund_policy.md",
+      "clause_sha256": "e36bf4ff2efa77ac3328ad1ae3ceed6828a97fdadee4f313f158c0d229be711a",
+      "chunk_ids": [
+        "demo-shop-refund:1.3.1:POL-017:0:99b80ccb038148b6"
+      ]
+    },
+    {
+      "clause_id": "POL-018",
+      "source": "data/refund_policy.md",
+      "clause_sha256": "28c877fb9afa4a7b3e8c18335a92a491e8161aea53856f9966df4f900291148d",
+      "chunk_ids": [
+        "demo-shop-refund:1.3.1:POL-018:0:e173af22915b12de"
+      ]
+    },
+    {
+      "clause_id": "POL-019",
+      "source": "data/refund_policy.md",
+      "clause_sha256": "d87e0875798cade1e08596a343685acaad95f33e5346650ca3bd2a8326110673",
+      "chunk_ids": [
+        "demo-shop-refund:1.3.1:POL-019:0:2dbfdf2df6fc0fe9"
+      ]
+    },
+    {
+      "clause_id": "POL-020",
+      "source": "data/refund_policy.md",
+      "clause_sha256": "de3e81afa75329133fd033167a70eb32eb84cd890c4a4d533d9478b478e2373e",
+      "chunk_ids": [
+        "demo-shop-refund:1.3.1:POL-020:0:456d4aceefd001f9"
+      ]
+    }
+  ]
+}

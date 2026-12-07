@@ -1,0 +1,22 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "DemoShop: customer service",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "reliable_refunds.main",
+      "python": "${workspaceFolder}/backend/business/.venv/Scripts/python.exe",
+      "cwd": "${workspaceFolder}/backend/business",
+      "console": "integratedTerminal",
+      "justMyCode": true,
+      "env": {
+        "DBOS_DATABASE_URL": "",
+        "PORT": "18000",
+        "POLICY_SERVICE_URL": "http://127.0.0.1:18001",
+        "DEMO_USER_ID": "U001",
+        "ENABLE_REFUND_TOOLS": "false"
+      }
+    }
+  ]
+}

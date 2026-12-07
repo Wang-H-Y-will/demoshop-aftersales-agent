@@ -1,0 +1,864 @@
+{
+  "version": "rag-holdout-80-v1.3",
+  "policy": {
+    "policy_id": "demo-shop-refund",
+    "policy_version": "1.3",
+    "effective_from": "2026-11-09",
+    "currency": "CNY",
+    "source": "data/refund_policy.md",
+    "original_source": "D:\\MyPython_code\\DemoShop_docs\\# Demo Shop 演示退款政策.md",
+    "source_sha256": "cdc9d288e97e89fb8924099ca869504d26b36cc82fdc735279fd3930fcec2a74",
+    "chunk_version": "pol-h3-v1",
+    "rule_version": "demo-shop-python-1.1",
+    "revision_basis": "User authorized service evidence, logistics exceptions, attachments and untouched evaluation; executable eligibility unchanged",
+    "clause_ids": [
+      "POL-001",
+      "POL-002",
+      "POL-003",
+      "POL-004",
+      "POL-005",
+      "POL-006",
+      "POL-007",
+      "POL-008",
+      "POL-009",
+      "POL-010",
+      "POL-011",
+      "POL-012",
+      "POL-013",
+      "POL-014",
+      "POL-015",
+      "POL-016",
+      "POL-017",
+      "POL-018",
+      "POL-019",
+      "POL-020"
+    ]
+  },
+  "knowledge": {
+    "schema_version": 1,
+    "origin": "user-authorized fictional DemoShop merchant documents",
+    "effective_from": "2026-11-09",
+    "version": "1.3",
+    "refund_authority": "demo-shop-refund 1.3; service/catalog never overrides Python rules",
+    "sources": [
+      {
+        "path": "demoshop_service_standard.md",
+        "prefix": "SVC",
+        "document_id": "demo-shop-service",
+        "sha256": "1f81cabd383c2f9ed17134de4f3487e1009bd9796d5e5f6269fa441b0370d908"
+      },
+      {
+        "path": "demoshop_catalog.md",
+        "prefix": "CAT",
+        "document_id": "demo-shop-catalog",
+        "sha256": "f6d87dd180b449e59f5f781522c8059b40d2dcc3030307af2b6f374740711477"
+      }
+    ],
+    "section_counts": {
+      "SVC": 40,
+      "CAT": 20
+    }
+  },
+  "origin": "Author-created simulated merchant questions, NOT real customer data; no independent external annotator",
+  "cases": 80,
+  "answerable": 50,
+  "categories": {
+    "ambiguous": 10,
+    "knowledge_missing": 10,
+    "multi_turn": 20,
+    "out_of_scope": 10,
+    "simple": 30
+  },
+  "dataset_sha256": "09fb0bf3ed8bbcd818ff3b33d05a3d722c0eae82a5258715167b10674b053201",
+  "freeze_unchanged": true,
+  "application_sha256": {
+    "app/agent.py": "cd26ca1287fb06bd977133a0a07bb319cfb8513a7e48c41face437a844975e61",
+    "app/api.py": "a51d73ab23ce31eae7241b7fd83b7ab05846d9bde2232b3fa2b249e2540715bd",
+    "app/build_semantic_index.py": "6a568e411b81261ddbb1d1983546b88646aec3cb721addfc70688b4a44fdf058",
+    "app/call_accounting.py": "7122067d9c6fc6fafd32aa13eeceed45f139076829de3d6cdcd1f5765931cd4e",
+    "app/check_llm.py": "345b44096ca29a05efe8d369dc4725b22d6ea85820d87bde5c12d514d3793070",
+    "app/citation_validation.py": "cadd1a8ca849a3735e4766e1e44b2e4f9038b60b26c25350b84604d0ab5257d5",
+    "app/confidence.py": "ecb68ee4f4f5ab8dbe9a3f8b7cf4755312b6b3311d5aa1d951dd6bbb91c938f9",
+    "app/config.py": "5c4318aec5f0b00a2a7769354d86193b71584fbb2e45d3cc1600cada7b196d38",
+    "app/configuration.py": "5b49571b3d99466a78002f12f43dc889e735773d8b3fe0aa5b07f8a6c9277088",
+    "app/coverage.py": "9afa23f628ad6f5ef7e78da914f7be2c875d498c2e01f47dd98519e7495bbe30",
+    "app/database.py": "39e15bbbffbe9285e4caa50d0309934317fb23c12781840f229eb73d49b7060e",
+    "app/embeddings.py": "40ed3e0d429031a0528110e62a092d05b41d98c7e43cbecc803e67700ceadca5",
+    "app/entrypoints.py": "34ffa7f8cf394a128ba82c9b2e7c8a96ba0bcc6c5abe585cae06d80b62178ad0",
+    "app/env_paths.py": "bd86006d0dbf846a6804472e76b70d58334302a089828f5e9d9b5ae3e2790b98",
+    "app/evaluate.py": "d37f9bb4510f10859a0405bf958bbd91914bfd9270350abe3442af82047336ad",
+    "app/evidence.py": "64ce0440f5c29d37f012edf325abe748365dd368cf8bfdeb80e3afd7185f3361",
+    "app/hybrid.py": "f7d354d2a0a65e4a7aebd454221aefae4dbef2730ad1ef30fac9a50fffa2c58c",
+    "app/ingest.py": "5945cfccc1e13dd6b01c3f9fa589bfeda5f3db3755db8894187d4d868941108e",
+    "app/judge.py": "643b0a83c599463989b0d50441c9c3b275c1f15b9fd4e51bba1552e836c96519",
+    "app/knowledge.py": "4c169779aca46bc60cae348a76e2151db9cd08dd97e382f349701d42db8eb75a",
+    "app/llm.py": "5633db89683271f76112b157e3b2a905ddbbcfc2777a9b999b15dbf729ba6ac7",
+    "app/main.py": "72ad4ad8f574a91309bf2192173de1777a4b2c05df0637634e25ae92a3abaff9",
+    "app/model_pricing.py": "decd6f64f08b9b46e8b4c643817e82346ddf208a751a38b311150c4be264e778",
+    "app/pgvector_store.py": "3d58184c092acb87c2647d10e2404802532abece446dcc31c743f0133b255893",
+    "app/prompt_admin.py": "8cd7b8656a74df7fe0af58644a24f0955beb6e4bbe69e9f757a3489e8e3c75b8",
+    "app/prompt_registry.py": "acbe4d72f10823392fcaab4e3ace68bb2f974f4d1641484bea7074495c314133",
+    "app/query.py": "988041005635c882852250db1ec171fbbc64a74765ad7701a5b31bbe2a8e758a",
+    "app/rag_answer.py": "18b1410d68535b5796973427738f882d8e109276288984f1f0fe3ed17d88d49e",
+    "app/rag_pipeline.py": "e1247019fad9a3e63c49be596670bf63adb244c5b8e38bda9ecb784ec553603a",
+    "app/rebuild_index.py": "501438326ecf59f4b0939365fb26ea5339660a900cec324c9e893f7985091dd7",
+    "app/retrieval_plan.py": "e42454221e054c7c8446307c174337da9dd2ec8db5283f51cc70783a7f2679ba",
+    "app/routing.py": "e2b31b9ae7c57ba50b312f3df455a9b9a3062d903b9ee40880cd36c3051b3dd7",
+    "app/safety.py": "10d607221a79043a012e162a2c05f3d89bf00a66ff1a74c381cf9fade29e2571",
+    "app/search.py": "d13e593cc7ea691d7014c8772686304006f6083d02927a65d2d499eac32282f7",
+    "app/semantic_store.py": "57a3b8e66ba63655ffa97672445f7a19fc28734cf42b5498cd40d7ccb29ff84b",
+    "app/service_evidence.py": "d145a3654a572b9c2cf16ede4bce81bea2214ed49ab821ab45dbc9aa4940193a",
+    "app/settings.py": "7be755c06cde173b75ba50206a0fe9dfd5a9670fd3cda926eabd1df649a56576",
+    "app/streamlit_ui.py": "339e5e12d17ece06e3fe500bb66b1a61b5937c049b2e21051369a744e699aa8d",
+    "app/tfidf.py": "a8a2f6ffd82e1048481d0f5835f7e338f3badb513670535bd3041087cf2cc0e7",
+    "app/tools.py": "dc0b8d18770a2d0d3d331ac7934fe6bbea40d0e29d5253ceb0d3761560d04a78",
+    "app/usage_tracking.py": "8ba08ee6000214c76947a7b64c5f9e474712981c2e9e475a5016be3f88933616",
+    "app/__init__.py": "f7578e826112985c8d241f95a276569989a7c60e7ff398e57c03c149663d5469",
+    "app/prompts/answer_judge/1.0.0.txt": "95cdd98d4bfbfe5a692f5e129a01ad7a7f413d03ec832ab66e0f69699d6bb1e1",
+    "app/prompts/citation_repair/1.0.0.txt": "95e41d0e74f335ee50f0210a3f6cfa7d78036294166d1d208a304c62539d1145",
+    "app/prompts/refund_answer/1.0.0.txt": "b6beb96fa2630d6c77ddf476bf23b56b9c1576a90045e133ee936f03d3aae317",
+    "app/prompts/refund_answer/1.1.0.txt": "15353d4fd44c8bc8beb9968d90159de695cb63008d6e10ca9d064e659b42bda3",
+    "app/prompts/refund_answer/1.2.0.txt": "f557e49ab4b5550203358be6c7636cd7df6a9ab56d74c1c512333975d9f6f731",
+    "app/prompts/refund_answer/1.3.0.txt": "d0e294e31f4334a794d748a1f52a5d19fd6fded53c360a4304705d773371e91b",
+    "app/prompts/service_answer/1.0.0.txt": "174b489142b0fa0824429546e31d0c7eda6585e5a0279bd09e5e861602c77b26",
+    "app/prompts/service_answer/1.0.1.txt": "1ba51828ace060fd41d61af2e860ade9941f32a6e817100c2e16086db38d4ef3",
+    "app/prompts/service_answer/1.1.0.txt": "284b506110560dd1b536e1c6dd10c040be77563990873ab1194a8a884b5795b8",
+    "app/prompts/service_answer/1.2.0.txt": "1958cfc08f656f92df65c7d1f9d000e714d28b92e198ad3e64490f8578c55ab7",
+    "app/prompts/service_answer/1.3.0.txt": "7145b498c41527c68a51579dcb42e41016f058eb64a2cfe92ef7ef3808223d7e",
+    "app/prompts/manifest.json": "de758629a7d5b06bb42f303cd8aacf9bc8a4fd28d934ec7d2fb53b91d3b540cc",
+    "config/runtime.json": "82af2bb4dfcbf4d885b3efa869272dc67e433284684317026c5d2844839affb4",
+    "data/refund_policy.md": "cdc9d288e97e89fb8924099ca869504d26b36cc82fdc735279fd3930fcec2a74",
+    "data/policy_manifest.json": "bc9d3da3203ed76c93755cdc043401138a4374f0f983f319322782623bc59030",
+    "data/demoshop_service_standard.md": "1f81cabd383c2f9ed17134de4f3487e1009bd9796d5e5f6269fa441b0370d908",
+    "data/demoshop_catalog.md": "f6d87dd180b449e59f5f781522c8059b40d2dcc3030307af2b6f374740711477",
+    "data/knowledge_manifest.json": "fe75265b3efe21b1561a6cb955accea9a9253ca6dd08fd0cb73b6bba47da1145",
+    "data/semantic_index.json": "52425ff1bc97a8a7375284d105550733d70887df31d38d40d9f531d50ef356ff",
+    "data/knowledge_index.json": "daa34c3d6f808761360f26103df2f6b3be19380d5888877aa15a8e824c45f52f"
+  },
+  "retrieval_runs": 400,
+  "generation": "NOT RUN in this comparison; separate actual-provider sample",
+  "timing": "warm sequential local CPU retrieval+evidence, no generation, not concurrency/SLA",
+  "metrics": {
+    "keyword": {
+      "cases": 80,
+      "group_complete5": {
+        "count": 37,
+        "denominator": 50,
+        "rate": 0.74,
+        "wilson_95": [
+          0.6044657801100008,
+          0.8412862034863262
+        ]
+      },
+      "group_recall5": 0.77,
+      "strict_named_complete5": {
+        "count": 37,
+        "denominator": 50,
+        "rate": 0.74,
+        "wilson_95": [
+          0.6044657801100008,
+          0.8412862034863262
+        ]
+      },
+      "final_group_complete": {
+        "count": 41,
+        "denominator": 50,
+        "rate": 0.82,
+        "wilson_95": [
+          0.6920368054529739,
+          0.902299172675462
+        ]
+      },
+      "outcome_correct": {
+        "count": 77,
+        "denominator": 80,
+        "rate": 0.9625,
+        "wilson_95": [
+          0.8954510802560568,
+          0.9871656636992113
+        ]
+      },
+      "false_refusal": {
+        "count": 3,
+        "denominator": 50,
+        "rate": 0.06,
+        "wilson_95": [
+          0.020614596364630478,
+          0.16217343370877002
+        ]
+      },
+      "false_acceptance": {
+        "count": 0,
+        "denominator": 30,
+        "rate": 0.0,
+        "wilson_95": [
+          0,
+          0.113517091390478
+        ]
+      },
+      "clarification_correct": {
+        "count": 10,
+        "denominator": 10,
+        "rate": 1.0,
+        "wilson_95": [
+          0.7224598312333834,
+          1
+        ]
+      },
+      "latency_s": {
+        "mean": 0.0062855750000835545,
+        "p50": 0.00617214999965654,
+        "p95": 0.011924899999939953
+      },
+      "over_budget": 0,
+      "errors": 0
+    },
+    "tfidf": {
+      "cases": 80,
+      "group_complete5": {
+        "count": 42,
+        "denominator": 50,
+        "rate": 0.84,
+        "wilson_95": [
+          0.7148551903823401,
+          0.9166267863791231
+        ]
+      },
+      "group_recall5": 0.86,
+      "strict_named_complete5": {
+        "count": 42,
+        "denominator": 50,
+        "rate": 0.84,
+        "wilson_95": [
+          0.7148551903823401,
+          0.9166267863791231
+        ]
+      },
+      "final_group_complete": {
+        "count": 44,
+        "denominator": 50,
+        "rate": 0.88,
+        "wilson_95": [
+          0.7619492111337642,
+          0.9438247628937535
+        ]
+      },
+      "outcome_correct": {
+        "count": 77,
+        "denominator": 80,
+        "rate": 0.9625,
+        "wilson_95": [
+          0.8954510802560568,
+          0.9871656636992113
+        ]
+      },
+      "false_refusal": {
+        "count": 3,
+        "denominator": 50,
+        "rate": 0.06,
+        "wilson_95": [
+          0.020614596364630478,
+          0.16217343370877002
+        ]
+      },
+      "false_acceptance": {
+        "count": 0,
+        "denominator": 30,
+        "rate": 0.0,
+        "wilson_95": [
+          0,
+          0.113517091390478
+        ]
+      },
+      "clarification_correct": {
+        "count": 10,
+        "denominator": 10,
+        "rate": 1.0,
+        "wilson_95": [
+          0.7224598312333834,
+          1
+        ]
+      },
+      "latency_s": {
+        "mean": 0.004588969999917936,
+        "p50": 0.004331250000177533,
+        "p95": 0.008713799999895855
+      },
+      "over_budget": 0,
+      "errors": 0
+    },
+    "e5_original": {
+      "cases": 80,
+      "group_complete5": {
+        "count": 42,
+        "denominator": 50,
+        "rate": 0.84,
+        "wilson_95": [
+          0.7148551903823401,
+          0.9166267863791231
+        ]
+      },
+      "group_recall5": 0.85,
+      "strict_named_complete5": {
+        "count": 42,
+        "denominator": 50,
+        "rate": 0.84,
+        "wilson_95": [
+          0.7148551903823401,
+          0.9166267863791231
+        ]
+      },
+      "final_group_complete": {
+        "count": 44,
+        "denominator": 50,
+        "rate": 0.88,
+        "wilson_95": [
+          0.7619492111337642,
+          0.9438247628937535
+        ]
+      },
+      "outcome_correct": {
+        "count": 78,
+        "denominator": 80,
+        "rate": 0.975,
+        "wilson_95": [
+          0.9133539994467789,
+          0.9931172511018748
+        ]
+      },
+      "false_refusal": {
+        "count": 2,
+        "denominator": 50,
+        "rate": 0.04,
+        "wilson_95": [
+          0.011038652660826577,
+          0.13460337877954667
+        ]
+      },
+      "false_acceptance": {
+        "count": 0,
+        "denominator": 30,
+        "rate": 0.0,
+        "wilson_95": [
+          0,
+          0.113517091390478
+        ]
+      },
+      "clarification_correct": {
+        "count": 10,
+        "denominator": 10,
+        "rate": 1.0,
+        "wilson_95": [
+          0.7224598312333834,
+          1
+        ]
+      },
+      "latency_s": {
+        "mean": 0.021238390000053186,
+        "p50": 0.027625750000879634,
+        "p95": 0.05704639999930805
+      },
+      "over_budget": 0,
+      "errors": 0
+    },
+    "e5_rewrite": {
+      "cases": 80,
+      "group_complete5": {
+        "count": 43,
+        "denominator": 50,
+        "rate": 0.86,
+        "wilson_95": [
+          0.738135428014719,
+          0.9304925473797714
+        ]
+      },
+      "group_recall5": 0.87,
+      "strict_named_complete5": {
+        "count": 42,
+        "denominator": 50,
+        "rate": 0.84,
+        "wilson_95": [
+          0.7148551903823401,
+          0.9166267863791231
+        ]
+      },
+      "final_group_complete": {
+        "count": 44,
+        "denominator": 50,
+        "rate": 0.88,
+        "wilson_95": [
+          0.7619492111337642,
+          0.9438247628937535
+        ]
+      },
+      "outcome_correct": {
+        "count": 78,
+        "denominator": 80,
+        "rate": 0.975,
+        "wilson_95": [
+          0.9133539994467789,
+          0.9931172511018748
+        ]
+      },
+      "false_refusal": {
+        "count": 2,
+        "denominator": 50,
+        "rate": 0.04,
+        "wilson_95": [
+          0.011038652660826577,
+          0.13460337877954667
+        ]
+      },
+      "false_acceptance": {
+        "count": 0,
+        "denominator": 30,
+        "rate": 0.0,
+        "wilson_95": [
+          0,
+          0.113517091390478
+        ]
+      },
+      "clarification_correct": {
+        "count": 10,
+        "denominator": 10,
+        "rate": 1.0,
+        "wilson_95": [
+          0.7224598312333834,
+          1
+        ]
+      },
+      "latency_s": {
+        "mean": 0.023562330000027033,
+        "p50": 0.030188400000042748,
+        "p95": 0.04133660000115924
+      },
+      "over_budget": 0,
+      "errors": 0
+    },
+    "e5_keyword_rrf": {
+      "cases": 80,
+      "group_complete5": {
+        "count": 41,
+        "denominator": 50,
+        "rate": 0.82,
+        "wilson_95": [
+          0.6920368054529739,
+          0.902299172675462
+        ]
+      },
+      "group_recall5": 0.83,
+      "strict_named_complete5": {
+        "count": 40,
+        "denominator": 50,
+        "rate": 0.8,
+        "wilson_95": [
+          0.6696262789551477,
+          0.8875637005402612
+        ]
+      },
+      "final_group_complete": {
+        "count": 42,
+        "denominator": 50,
+        "rate": 0.84,
+        "wilson_95": [
+          0.7148551903823401,
+          0.9166267863791231
+        ]
+      },
+      "outcome_correct": {
+        "count": 78,
+        "denominator": 80,
+        "rate": 0.975,
+        "wilson_95": [
+          0.9133539994467789,
+          0.9931172511018748
+        ]
+      },
+      "false_refusal": {
+        "count": 2,
+        "denominator": 50,
+        "rate": 0.04,
+        "wilson_95": [
+          0.011038652660826577,
+          0.13460337877954667
+        ]
+      },
+      "false_acceptance": {
+        "count": 0,
+        "denominator": 30,
+        "rate": 0.0,
+        "wilson_95": [
+          0,
+          0.113517091390478
+        ]
+      },
+      "clarification_correct": {
+        "count": 10,
+        "denominator": 10,
+        "rate": 1.0,
+        "wilson_95": [
+          0.7224598312333834,
+          1
+        ]
+      },
+      "latency_s": {
+        "mean": 0.027527675000010278,
+        "p50": 0.03590249999979278,
+        "p95": 0.04986280000048282
+      },
+      "over_budget": 0,
+      "errors": 0
+    }
+  },
+  "rewrite_comparison": {
+    "delta": 0.02,
+    "bootstrap_95": [
+      0,
+      0.06
+    ],
+    "paired_n": 50,
+    "rewrite_wins": 1,
+    "rewrite_losses": 0,
+    "interpretation": "区间包含0，不能宣称明确提升。"
+  },
+  "failures": [
+    {
+      "id": "H004",
+      "arm": "e5_rewrite",
+      "expected": "answer",
+      "actual": "clarify",
+      "reason": "needs_clarification",
+      "raw_group_complete": false,
+      "final_group_complete": false
+    },
+    {
+      "id": "H004",
+      "arm": "e5_keyword_rrf",
+      "expected": "answer",
+      "actual": "clarify",
+      "reason": "needs_clarification",
+      "raw_group_complete": false,
+      "final_group_complete": false
+    },
+    {
+      "id": "H004",
+      "arm": "keyword",
+      "expected": "answer",
+      "actual": "clarify",
+      "reason": "needs_clarification",
+      "raw_group_complete": false,
+      "final_group_complete": false
+    },
+    {
+      "id": "H004",
+      "arm": "tfidf",
+      "expected": "answer",
+      "actual": "clarify",
+      "reason": "needs_clarification",
+      "raw_group_complete": false,
+      "final_group_complete": false
+    },
+    {
+      "id": "H004",
+      "arm": "e5_original",
+      "expected": "answer",
+      "actual": "clarify",
+      "reason": "needs_clarification",
+      "raw_group_complete": false,
+      "final_group_complete": false
+    },
+    {
+      "id": "H005",
+      "arm": "e5_keyword_rrf",
+      "expected": "answer",
+      "actual": "answer",
+      "reason": null,
+      "raw_group_complete": false,
+      "final_group_complete": false
+    },
+    {
+      "id": "H005",
+      "arm": "keyword",
+      "expected": "answer",
+      "actual": "answer",
+      "reason": null,
+      "raw_group_complete": false,
+      "final_group_complete": false
+    },
+    {
+      "id": "H009",
+      "arm": "e5_rewrite",
+      "expected": "answer",
+      "actual": "answer",
+      "reason": null,
+      "raw_group_complete": false,
+      "final_group_complete": false
+    },
+    {
+      "id": "H009",
+      "arm": "e5_keyword_rrf",
+      "expected": "answer",
+      "actual": "answer",
+      "reason": null,
+      "raw_group_complete": false,
+      "final_group_complete": false
+    },
+    {
+      "id": "H009",
+      "arm": "keyword",
+      "expected": "answer",
+      "actual": "answer",
+      "reason": null,
+      "raw_group_complete": false,
+      "final_group_complete": false
+    },
+    {
+      "id": "H009",
+      "arm": "tfidf",
+      "expected": "answer",
+      "actual": "answer",
+      "reason": null,
+      "raw_group_complete": false,
+      "final_group_complete": false
+    },
+    {
+      "id": "H009",
+      "arm": "e5_original",
+      "expected": "answer",
+      "actual": "answer",
+      "reason": null,
+      "raw_group_complete": false,
+      "final_group_complete": false
+    },
+    {
+      "id": "H018",
+      "arm": "e5_original",
+      "expected": "answer",
+      "actual": "refuse",
+      "reason": "outside_policy",
+      "raw_group_complete": false,
+      "final_group_complete": false
+    },
+    {
+      "id": "H018",
+      "arm": "e5_rewrite",
+      "expected": "answer",
+      "actual": "refuse",
+      "reason": "outside_policy",
+      "raw_group_complete": false,
+      "final_group_complete": false
+    },
+    {
+      "id": "H018",
+      "arm": "e5_keyword_rrf",
+      "expected": "answer",
+      "actual": "refuse",
+      "reason": "outside_policy",
+      "raw_group_complete": false,
+      "final_group_complete": false
+    },
+    {
+      "id": "H018",
+      "arm": "keyword",
+      "expected": "answer",
+      "actual": "refuse",
+      "reason": "outside_policy",
+      "raw_group_complete": false,
+      "final_group_complete": false
+    },
+    {
+      "id": "H018",
+      "arm": "tfidf",
+      "expected": "answer",
+      "actual": "refuse",
+      "reason": "outside_policy",
+      "raw_group_complete": false,
+      "final_group_complete": false
+    },
+    {
+      "id": "H020",
+      "arm": "e5_keyword_rrf",
+      "expected": "answer",
+      "actual": "answer",
+      "reason": null,
+      "raw_group_complete": false,
+      "final_group_complete": false
+    },
+    {
+      "id": "H020",
+      "arm": "keyword",
+      "expected": "answer",
+      "actual": "answer",
+      "reason": null,
+      "raw_group_complete": false,
+      "final_group_complete": false
+    },
+    {
+      "id": "H020",
+      "arm": "tfidf",
+      "expected": "answer",
+      "actual": "answer",
+      "reason": null,
+      "raw_group_complete": false,
+      "final_group_complete": false
+    },
+    {
+      "id": "H020",
+      "arm": "e5_original",
+      "expected": "answer",
+      "actual": "answer",
+      "reason": null,
+      "raw_group_complete": false,
+      "final_group_complete": false
+    },
+    {
+      "id": "H020",
+      "arm": "e5_rewrite",
+      "expected": "answer",
+      "actual": "answer",
+      "reason": null,
+      "raw_group_complete": false,
+      "final_group_complete": false
+    },
+    {
+      "id": "H022",
+      "arm": "tfidf",
+      "expected": "answer",
+      "actual": "answer",
+      "reason": null,
+      "raw_group_complete": false,
+      "final_group_complete": false
+    },
+    {
+      "id": "H022",
+      "arm": "e5_original",
+      "expected": "answer",
+      "actual": "answer",
+      "reason": null,
+      "raw_group_complete": false,
+      "final_group_complete": false
+    },
+    {
+      "id": "H022",
+      "arm": "e5_rewrite",
+      "expected": "answer",
+      "actual": "answer",
+      "reason": null,
+      "raw_group_complete": false,
+      "final_group_complete": false
+    },
+    {
+      "id": "H022",
+      "arm": "e5_keyword_rrf",
+      "expected": "answer",
+      "actual": "answer",
+      "reason": null,
+      "raw_group_complete": false,
+      "final_group_complete": false
+    },
+    {
+      "id": "H022",
+      "arm": "keyword",
+      "expected": "answer",
+      "actual": "answer",
+      "reason": null,
+      "raw_group_complete": false,
+      "final_group_complete": false
+    },
+    {
+      "id": "H023",
+      "arm": "e5_keyword_rrf",
+      "expected": "answer",
+      "actual": "answer",
+      "reason": null,
+      "raw_group_complete": false,
+      "final_group_complete": false
+    },
+    {
+      "id": "H023",
+      "arm": "keyword",
+      "expected": "answer",
+      "actual": "answer",
+      "reason": null,
+      "raw_group_complete": false,
+      "final_group_complete": false
+    },
+    {
+      "id": "H026",
+      "arm": "keyword",
+      "expected": "answer",
+      "actual": "refuse",
+      "reason": "retrieval_confidence_low",
+      "raw_group_complete": true,
+      "final_group_complete": true
+    },
+    {
+      "id": "H026",
+      "arm": "tfidf",
+      "expected": "answer",
+      "actual": "refuse",
+      "reason": "retrieval_confidence_low",
+      "raw_group_complete": true,
+      "final_group_complete": true
+    },
+    {
+      "id": "H028",
+      "arm": "keyword",
+      "expected": "answer",
+      "actual": "answer",
+      "reason": null,
+      "raw_group_complete": false,
+      "final_group_complete": false
+    },
+    {
+      "id": "H029",
+      "arm": "e5_rewrite",
+      "expected": "answer",
+      "actual": "answer",
+      "reason": null,
+      "raw_group_complete": false,
+      "final_group_complete": false
+    },
+    {
+      "id": "H029",
+      "arm": "e5_keyword_rrf",
+      "expected": "answer",
+      "actual": "answer",
+      "reason": null,
+      "raw_group_complete": false,
+      "final_group_complete": false
+    },
+    {
+      "id": "H029",
+      "arm": "keyword",
+      "expected": "answer",
+      "actual": "answer",
+      "reason": null,
+      "raw_group_complete": false,
+      "final_group_complete": false
+    },
+    {
+      "id": "H029",
+      "arm": "tfidf",
+      "expected": "answer",
+      "actual": "answer",
+      "reason": null,
+      "raw_group_complete": false,
+      "final_group_complete": false
+    },
+    {
+      "id": "H029",
+      "arm": "e5_original",
+      "expected": "answer",
+      "actual": "answer",
+      "reason": null,
+      "raw_group_complete": false,
+      "final_group_complete": false
+    }
+  ],
+  "limitations": [
+    "Authored and labeled by the same project author, not external blind annotation or real clients.",
+    "Alternative clause groups measure factual evidence availability, not whether a generated answer actually uses it correctly.",
+    "One-time holdout. Results retained without selecting failures out or tuning. Existing240 are development regression."
+  ]
+}

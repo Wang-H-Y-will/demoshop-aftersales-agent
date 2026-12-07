@@ -1,0 +1,7 @@
+{
+  "schema_version": 1,
+  "entries": [
+    {"canonical": "退款申请期限", "aliases": ["退货申请时限", "申请退货的截止时间"], "category": "policy"},
+    {"canonical": "退货运费", "aliases": ["退回邮费"], "category": "service"}
+  ]
+}

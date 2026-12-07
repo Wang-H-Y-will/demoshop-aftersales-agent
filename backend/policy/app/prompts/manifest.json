@@ -1,0 +1,102 @@
+{
+  "schema_version": 1,
+  "active": {
+    "refund_answer": "1.3.1",
+    "service_answer": "1.3.1",
+    "answer_judge": "1.0.0",
+    "citation_repair": "1.0.0"
+  },
+  "releases": [
+    {
+      "id": "refund_answer",
+      "version": "1.0.0",
+      "path": "refund_answer/1.0.0.txt",
+      "sha256": "b6beb96fa2630d6c77ddf476bf23b56b9c1576a90045e133ee936f03d3aae317",
+      "variables": []
+    },
+    {
+      "id": "service_answer",
+      "version": "1.0.0",
+      "path": "service_answer/1.0.0.txt",
+      "sha256": "174b489142b0fa0824429546e31d0c7eda6585e5a0279bd09e5e861602c77b26",
+      "variables": []
+    },
+    {
+      "id": "answer_judge",
+      "version": "1.0.0",
+      "path": "answer_judge/1.0.0.txt",
+      "sha256": "95cdd98d4bfbfe5a692f5e129a01ad7a7f413d03ec832ab66e0f69699d6bb1e1",
+      "variables": []
+    },
+    {
+      "id": "service_answer",
+      "version": "1.0.1",
+      "path": "service_answer/1.0.1.txt",
+      "sha256": "1ba51828ace060fd41d61af2e860ade9941f32a6e817100c2e16086db38d4ef3",
+      "variables": []
+    },
+    {
+      "id": "refund_answer",
+      "version": "1.1.0",
+      "path": "refund_answer/1.1.0.txt",
+      "sha256": "15353d4fd44c8bc8beb9968d90159de695cb63008d6e10ca9d064e659b42bda3",
+      "variables": []
+    },
+    {
+      "id": "service_answer",
+      "version": "1.1.0",
+      "path": "service_answer/1.1.0.txt",
+      "sha256": "284b506110560dd1b536e1c6dd10c040be77563990873ab1194a8a884b5795b8",
+      "variables": []
+    },
+    {
+      "id": "refund_answer",
+      "version": "1.2.0",
+      "path": "refund_answer/1.2.0.txt",
+      "sha256": "f557e49ab4b5550203358be6c7636cd7df6a9ab56d74c1c512333975d9f6f731",
+      "variables": []
+    },
+    {
+      "id": "service_answer",
+      "version": "1.2.0",
+      "path": "service_answer/1.2.0.txt",
+      "sha256": "1958cfc08f656f92df65c7d1f9d000e714d28b92e198ad3e64490f8578c55ab7",
+      "variables": []
+    },
+    {
+      "id": "citation_repair",
+      "version": "1.0.0",
+      "path": "citation_repair/1.0.0.txt",
+      "sha256": "95e41d0e74f335ee50f0210a3f6cfa7d78036294166d1d208a304c62539d1145",
+      "variables": []
+    },
+    {
+      "id": "refund_answer",
+      "version": "1.3.0",
+      "path": "refund_answer/1.3.0.txt",
+      "sha256": "d0e294e31f4334a794d748a1f52a5d19fd6fded53c360a4304705d773371e91b",
+      "variables": []
+    },
+    {
+      "id": "service_answer",
+      "version": "1.3.0",
+      "path": "service_answer/1.3.0.txt",
+      "sha256": "7145b498c41527c68a51579dcb42e41016f058eb64a2cfe92ef7ef3808223d7e",
+      "variables": []
+    },
+    {
+      "id": "refund_answer",
+      "version": "1.3.1",
+      "path": "refund_answer/1.3.1.txt",
+      "sha256": "f5b076921535db252e3aeecd93d2f9af7d481d917330fddadccc2dd62f80d7d0",
+      "variables": []
+    },
+    {
+      "id": "service_answer",
+      "version": "1.3.1",
+      "path": "service_answer/1.3.1.txt",
+      "sha256": "91cd1e0733070fdfa139bbc0d109869c406036940bca15032836d2ea4997a6af",
+      "variables": []
+    }
+  ]
+}

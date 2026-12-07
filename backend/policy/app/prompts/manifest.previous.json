@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "active": {
+    "refund_answer": "1.0.0",
+    "service_answer": "1.0.0",
+    "answer_judge": "1.0.0"
+  },
+  "releases": [
+    {
+      "id": "refund_answer",
+      "version": "1.0.0",
+      "path": "refund_answer/1.0.0.txt",
+      "sha256": "b6beb96fa2630d6c77ddf476bf23b56b9c1576a90045e133ee936f03d3aae317",
+      "variables": []
+    },
+    {
+      "id": "service_answer",
+      "version": "1.0.0",
+      "path": "service_answer/1.0.0.txt",
+      "sha256": "174b489142b0fa0824429546e31d0c7eda6585e5a0279bd09e5e861602c77b26",
+      "variables": []
+    },
+    {
+      "id": "answer_judge",
+      "version": "1.0.0",
+      "path": "answer_judge/1.0.0.txt",
+      "sha256": "95cdd98d4bfbfe5a692f5e129a01ad7a7f413d03ec832ab66e0f69699d6bb1e1",
+      "variables": []
+    },
+    {
+      "id": "service_answer",
+      "version": "1.0.1",
+      "path": "service_answer/1.0.1.txt",
+      "sha256": "1ba51828ace060fd41d61af2e860ade9941f32a6e817100c2e16086db38d4ef3",
+      "variables": []
+    }
+  ]
+}

@@ -1,0 +1,323 @@
+/* Integrate docs — match Product dark teal */
+@import url("https://cdn.jsdelivr.net/npm/swagger-ui-dist@5.17.14/swagger-ui.css");
+
+html {
+  box-sizing: border-box;
+}
+*, *::before, *::after { box-sizing: inherit; }
+
+body {
+  margin: 0;
+  background: #0b0f14 !important;
+}
+
+.swagger-ui {
+  color: #e8edf5;
+  font-family: "Segoe UI", system-ui, -apple-system, sans-serif;
+}
+
+.swagger-ui .topbar { display: none; }
+
+.swagger-ui .wrapper {
+  padding: 0 20px 40px;
+  max-width: 1100px;
+}
+
+.swagger-ui .info {
+  margin: 28px 0 18px;
+}
+.swagger-ui .info .title {
+  color: #e8edf5 !important;
+  font-weight: 700;
+}
+.swagger-ui .info .title small.version-stamp {
+  background: #0d9488 !important;
+}
+.swagger-ui .info p,
+.swagger-ui .info li,
+.swagger-ui .info table,
+.swagger-ui .info a {
+  color: #8b97a8 !important;
+}
+.swagger-ui .info a { color: #2dd4bf !important; }
+
+.swagger-ui .scheme-container {
+  background: #171d28 !important;
+  box-shadow: none !important;
+  border: 1px solid #2c3648;
+  border-radius: 12px;
+  margin: 0 0 18px;
+  padding: 12px 16px;
+}
+
+.swagger-ui .opblock-tag {
+  color: #e8edf5 !important;
+  border-bottom: 1px solid #2c3648 !important;
+}
+.swagger-ui .opblock-tag small { color: #8b97a8 !important; }
+
+.swagger-ui .opblock {
+  background: #1b2330 !important;
+  border: 1px solid #2c3648 !important;
+  border-radius: 10px !important;
+  box-shadow: none !important;
+}
+.swagger-ui .opblock .opblock-summary {
+  border: 0 !important;
+}
+.swagger-ui .opblock .opblock-summary-method {
+  background: #0d9488 !important;
+  color: #fff !important;
+}
+.swagger-ui .opblock.opblock-get .opblock-summary-method { background: #0f766e !important; }
+.swagger-ui .opblock.opblock-post .opblock-summary-method { background: #166534 !important; }
+.swagger-ui .opblock.opblock-put .opblock-summary-method { background: #854d0e !important; }
+.swagger-ui .opblock.opblock-delete .opblock-summary-method { background: #991b1b !important; }
+
+.swagger-ui .opblock .opblock-summary-path,
+.swagger-ui .opblock .opblock-summary-path__deprecated,
+.swagger-ui .opblock .opblock-summary-description,
+.swagger-ui .opblock-description-wrapper p,
+.swagger-ui .opblock-external-docs-wrapper,
+.swagger-ui .opblock-title_normal {
+  color: #c9d4e3 !important;
+}
+
+.swagger-ui .opblock-body {
+  background: #171d28 !important;
+}
+.swagger-ui .opblock-section-header {
+  background: #222b3a !important;
+  border-top: 1px solid #2c3648 !important;
+  box-shadow: none !important;
+}
+.swagger-ui .opblock-section-header h4,
+.swagger-ui .opblock-section-header label {
+  color: #e8edf5 !important;
+}
+
+.swagger-ui table thead tr td,
+.swagger-ui table thead tr th,
+.swagger-ui .parameter__name,
+.swagger-ui .parameter__type,
+.swagger-ui .parameter__deprecated,
+.swagger-ui .parameter__in,
+.swagger-ui .response-col_status,
+.swagger-ui .response-col_links,
+.swagger-ui .tab li,
+.swagger-ui label,
+.swagger-ui .response-col_description {
+  color: #c9d4e3 !important;
+  border-color: #2c3648 !important;
+}
+
+.swagger-ui .model-box,
+.swagger-ui section.models,
+.swagger-ui section.models.is-open {
+  background: #1b2330 !important;
+  border: 1px solid #2c3648 !important;
+  border-radius: 10px !important;
+}
+.swagger-ui section.models h4,
+.swagger-ui .model-title,
+.swagger-ui .model,
+.swagger-ui .prop-type,
+.swagger-ui .prop-format {
+  color: #e8edf5 !important;
+}
+.swagger-ui .model-toggle::after { background: #8b97a8 !important; }
+
+.swagger-ui input[type=text],
+.swagger-ui input[type=password],
+.swagger-ui input[type=search],
+.swagger-ui input[type=email],
+.swagger-ui textarea,
+.swagger-ui select {
+  background: #0f141c !important;
+  color: #e8edf5 !important;
+  border: 1px solid #2c3648 !important;
+  border-radius: 8px !important;
+  outline: none !important;
+}
+.swagger-ui input:focus,
+.swagger-ui textarea:focus,
+.swagger-ui select:focus {
+  border-color: #00d1c1 !important;
+}
+
+.swagger-ui .btn {
+  border-radius: 8px !important;
+  box-shadow: none !important;
+}
+.swagger-ui .btn.execute {
+  background: #0d9488 !important;
+  border-color: #0d9488 !important;
+  color: #fff !important;
+}
+.swagger-ui .btn.execute:hover {
+  background: #00d1c1 !important;
+  border-color: #00d1c1 !important;
+  color: #042f2e !important;
+}
+.swagger-ui .btn.cancel {
+  background: transparent !important;
+  border-color: #2c3648 !important;
+  color: #c9d4e3 !important;
+}
+
+.swagger-ui .highlight-code,
+.swagger-ui .microlight,
+.swagger-ui .responses-inner h4,
+.swagger-ui .responses-inner h5 {
+  color: #e8edf5 !important;
+}
+.swagger-ui .highlight-code {
+  background: #0f141c !important;
+  border: 1px solid #2c3648;
+  border-radius: 8px;
+}
+
+.swagger-ui .response-col_description__inner div.markdown,
+.swagger-ui .response-col_description__inner div.markdown p,
+.swagger-ui .markdown p,
+.swagger-ui .markdown code {
+  color: #c9d4e3 !important;
+}
+
+.swagger-ui .copy-to-clipboard button {
+  background: #222b3a !important;
+}
+
+.swagger-ui .dialog-ux .modal-ux {
+  background: #1b2330 !important;
+  border: 1px solid #2c3648 !important;
+}
+.swagger-ui .dialog-ux .modal-ux-header h3,
+.swagger-ui .dialog-ux .modal-ux-content h4,
+.swagger-ui .dialog-ux .modal-ux-content p {
+  color: #e8edf5 !important;
+}
+
+/* Schemas — brighter panels + high-contrast text */
+.swagger-ui section.models,
+.swagger-ui section.models.is-open,
+.swagger-ui section.models .models-control,
+.swagger-ui .model-container,
+.swagger-ui .model-box,
+.swagger-ui .model-box-control,
+.swagger-ui span.model,
+.swagger-ui .model-box .model,
+.swagger-ui .json-schema-2020-12,
+.swagger-ui .json-schema-2020-12-accordion,
+.swagger-ui .json-schema-2020-12-expand-deep-button,
+.swagger-ui .json-schema-2020-12__title,
+.swagger-ui .json-schema-2020-12-body,
+.swagger-ui .json-schema-2020-12-head {
+  background: #1e2836 !important;
+  background-color: #1e2836 !important;
+  color: #f1f5f9 !important;
+  border-color: #334155 !important;
+  box-shadow: none !important;
+}
+
+.swagger-ui section.models {
+  border: 1px solid rgba(0, 209, 193, 0.28) !important;
+  border-radius: 12px !important;
+  padding: 4px 8px 12px !important;
+  background: #1a2330 !important;
+}
+
+.swagger-ui section.models h4,
+.swagger-ui section.models h4 span,
+.swagger-ui section.models .models-control,
+.swagger-ui .model-title,
+.swagger-ui .model-title__text,
+.swagger-ui .model .property.primitive,
+.swagger-ui .prop-name,
+.swagger-ui .prop-type,
+.swagger-ui .prop-format,
+.swagger-ui .model .property,
+.swagger-ui .parameter__type,
+.swagger-ui .brace-open,
+.swagger-ui .brace-close,
+.swagger-ui .punctuation,
+.swagger-ui .inner-object,
+.swagger-ui .model .property.primitive .prop-type,
+.swagger-ui .model-box .model-box,
+.swagger-ui span[class*="json-schema"],
+.swagger-ui .json-schema-2020-12-keyword,
+.swagger-ui .json-schema-2020-12-keyword__name,
+.swagger-ui .json-schema-2020-12-keyword__value,
+.swagger-ui .json-schema-2020-12__title,
+.swagger-ui .json-schema-2020-12-expand-deep-button,
+.swagger-ui .json-schema-2020-12-accordion,
+.swagger-ui .json-schema-2020-12 .property-row,
+.swagger-ui .json-schema-2020-12 .property-row * {
+  color: #f1f5f9 !important;
+}
+
+.swagger-ui .prop-type,
+.swagger-ui .parameter__type,
+.swagger-ui .prop-format,
+.swagger-ui .model .property .prop-type {
+  color: #5eead4 !important;
+}
+
+.swagger-ui .model-box {
+  background: #243041 !important;
+  border: 1px solid #3d4f66 !important;
+  border-radius: 10px !important;
+  margin: 6px 0 !important;
+}
+
+.swagger-ui .model-box-control:focus,
+.swagger-ui .models-control:focus {
+  outline: 1px solid #00d1c1 !important;
+}
+
+.swagger-ui .model-toggle,
+.swagger-ui .model-toggle::after {
+  background: transparent !important;
+  filter: invert(0.92) brightness(1.15);
+}
+
+.swagger-ui table.model tbody tr td,
+.swagger-ui table.model,
+.swagger-ui .model-box table {
+  background: transparent !important;
+  border-color: #3d4f66 !important;
+  color: #e2e8f0 !important;
+}
+
+.swagger-ui .property-row,
+.swagger-ui .property-row .star,
+.swagger-ui .property-row td,
+.swagger-ui .property-row th {
+  background: transparent !important;
+  color: #e2e8f0 !important;
+}
+
+.swagger-ui .model .renderedMarkdown p,
+.swagger-ui .model-box .markdown p,
+.swagger-ui .model .renderedMarkdown,
+.swagger-ui .json-schema-2020-12-description,
+.swagger-ui .json-schema-2020-12-description * {
+  color: #cbd5e1 !important;
+}
+
+.swagger-ui .json-schema-2020-12-body,
+.swagger-ui .json-schema-2020-12-head,
+.swagger-ui .json-schema-2020-12 .property-row {
+  background: #243041 !important;
+  color: #f1f5f9 !important;
+  border-color: #3d4f66 !important;
+}
+
+/* Enum / anyOf chips often inherit near-black from default theme */
+.swagger-ui .model-box .prop .prop,
+.swagger-ui .model .property .prop,
+.swagger-ui section.models code,
+.swagger-ui .model code {
+  color: #f8fafc !important;
+  background: #0f172a !important;
+}

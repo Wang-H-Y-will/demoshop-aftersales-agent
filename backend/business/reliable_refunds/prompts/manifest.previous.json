@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "active": {
+    "customer_chat": "1.0.0",
+    "citation_repair": "1.0.0",
+    "intent_classifier": "1.0.0"
+  },
+  "releases": [
+    {
+      "id": "customer_chat",
+      "version": "1.0.0",
+      "path": "customer_chat/1.0.0.txt",
+      "sha256": "f67af879de6895f0c127ea12141b09370d1dfaec5a060a807c73d911e8426782",
+      "variables": []
+    },
+    {
+      "id": "citation_repair",
+      "version": "1.0.0",
+      "path": "citation_repair/1.0.0.txt",
+      "sha256": "523e4950b6431dfc65c09d3d640962784318c311fd4a8db5eddfbcc0c63171cb",
+      "variables": []
+    },
+    {
+      "id": "intent_classifier",
+      "version": "1.0.0",
+      "path": "intent_classifier/1.0.0.txt",
+      "sha256": "d53025e7f2576f4c163415fc51bd6d4724bf8ef17b5133d1aff0b31670e437b8",
+      "variables": []
+    },
+    {
+      "id": "intent_classifier",
+      "version": "1.0.1",
+      "path": "intent_classifier/1.0.1.txt",
+      "sha256": "55ac86335dc5343e936d61380d585cab3d7cfbdf79fabc709b897c855719361d",
+      "variables": [
+        "schema"
+      ]
+    }
+  ]
+}

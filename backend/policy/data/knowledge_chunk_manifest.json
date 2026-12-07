@@ -1,0 +1,485 @@
+{
+  "schema_version": 2,
+  "entries": [
+    {
+      "clause_id": "SVC-001",
+      "source": "data/demoshop_service_standard.md",
+      "clause_sha256": "46bd03ed5e3edd73a3de5a4a9eefc07b76464ce9f0838672d3e995b59011746a",
+      "chunk_ids": [
+        "demo-shop-service:1.3.1:SVC-001:0:c59c1d0ed36dc145"
+      ]
+    },
+    {
+      "clause_id": "SVC-002",
+      "source": "data/demoshop_service_standard.md",
+      "clause_sha256": "e273eb0f796020306fd4b1bd40b84bed6875ae10b30ba4a6fe3719810c73adb8",
+      "chunk_ids": [
+        "demo-shop-service:1.3.1:SVC-002:0:c4260c812713f12c"
+      ]
+    },
+    {
+      "clause_id": "SVC-003",
+      "source": "data/demoshop_service_standard.md",
+      "clause_sha256": "08b13d0a95bbdfaa9311a46d6fac03c6483196c857049ee84f24650b1b2a1194",
+      "chunk_ids": [
+        "demo-shop-service:1.3.1:SVC-003:0:bd9dd58aa9e6213c"
+      ]
+    },
+    {
+      "clause_id": "SVC-004",
+      "source": "data/demoshop_service_standard.md",
+      "clause_sha256": "e0c95ab52805e4b76f6b11474992470a0a25baf01a9b56250a00aa2a0e2e9806",
+      "chunk_ids": [
+        "demo-shop-service:1.3.1:SVC-004:0:7ebea1b00a8e7d84"
+      ]
+    },
+    {
+      "clause_id": "SVC-005",
+      "source": "data/demoshop_service_standard.md",
+      "clause_sha256": "f3dc295ec9baca1fa97792760f459e26f702337098b8a8616634e3540c129150",
+      "chunk_ids": [
+        "demo-shop-service:1.3.1:SVC-005:0:ceeb9da6313309f7"
+      ]
+    },
+    {
+      "clause_id": "SVC-006",
+      "source": "data/demoshop_service_standard.md",
+      "clause_sha256": "a4e4281e08dd7902e223aa99474d69337c30b2bad8b65735262fbfd743e01981",
+      "chunk_ids": [
+        "demo-shop-service:1.3.1:SVC-006:0:9b8ad15a18b79fde"
+      ]
+    },
+    {
+      "clause_id": "SVC-007",
+      "source": "data/demoshop_service_standard.md",
+      "clause_sha256": "44ba7d7db437ae927c61d924e3d140ae3c54679fefe8a7645ebad6623151449c",
+      "chunk_ids": [
+        "demo-shop-service:1.3.1:SVC-007:0:f50dd2604b723d07"
+      ]
+    },
+    {
+      "clause_id": "SVC-008",
+      "source": "data/demoshop_service_standard.md",
+      "clause_sha256": "05986a7359dc4b9296a50e6d7525ab9e7ccf23f38cbeb2545bf603101d924560",
+      "chunk_ids": [
+        "demo-shop-service:1.3.1:SVC-008:0:9c88c2471bd077a3"
+      ]
+    },
+    {
+      "clause_id": "SVC-009",
+      "source": "data/demoshop_service_standard.md",
+      "clause_sha256": "c4ef6085b95b56f206c4a3248c6ba2bdcae42459d7b32da5e1772e9549515a60",
+      "chunk_ids": [
+        "demo-shop-service:1.3.1:SVC-009:0:5ffbc3f012ad060a"
+      ]
+    },
+    {
+      "clause_id": "SVC-010",
+      "source": "data/demoshop_service_standard.md",
+      "clause_sha256": "a8af08d4b807d2ab4d6a990ff99aaa6ee26d0fef8ee44c93fa4f062f00084574",
+      "chunk_ids": [
+        "demo-shop-service:1.3.1:SVC-010:0:09581a01a2e16bd4"
+      ]
+    },
+    {
+      "clause_id": "SVC-011",
+      "source": "data/demoshop_service_standard.md",
+      "clause_sha256": "eaf5ba4668e182d9739be98313be04c15f23d24c35ef707d92feff93c14a538f",
+      "chunk_ids": [
+        "demo-shop-service:1.3.1:SVC-011:0:4b865703f82010cc"
+      ]
+    },
+    {
+      "clause_id": "SVC-012",
+      "source": "data/demoshop_service_standard.md",
+      "clause_sha256": "4fdfdb28092b3db276e5e49900763b7df1e8850426e0ef0b6018cc273a105597",
+      "chunk_ids": [
+        "demo-shop-service:1.3.1:SVC-012:0:76972b5c3d16ded2"
+      ]
+    },
+    {
+      "clause_id": "SVC-013",
+      "source": "data/demoshop_service_standard.md",
+      "clause_sha256": "f189dcadc3990fbdf4ee9718a4ea51c7f537249add5f4054d473489680905342",
+      "chunk_ids": [
+        "demo-shop-service:1.3.1:SVC-013:0:4ac757e1c1262cd8"
+      ]
+    },
+    {
+      "clause_id": "SVC-014",
+      "source": "data/demoshop_service_standard.md",
+      "clause_sha256": "818d6c5dd8703a2a1fba8a6760379c3e298c8ab8130c15803f3945bba903b1d8",
+      "chunk_ids": [
+        "demo-shop-service:1.3.1:SVC-014:0:0947d9fbadd191e3"
+      ]
+    },
+    {
+      "clause_id": "SVC-015",
+      "source": "data/demoshop_service_standard.md",
+      "clause_sha256": "8f49f6e903d36a43a02d613183043fc484383181b1a474cc3e106511d6552e60",
+      "chunk_ids": [
+        "demo-shop-service:1.3.1:SVC-015:0:c03bcc61273dc47b"
+      ]
+    },
+    {
+      "clause_id": "SVC-016",
+      "source": "data/demoshop_service_standard.md",
+      "clause_sha256": "b6b2283da30b8a1a956a3f4909e437650af294db5e6e54971c0c8a5fb740df11",
+      "chunk_ids": [
+        "demo-shop-service:1.3.1:SVC-016:0:8fe88f67d7263662"
+      ]
+    },
+    {
+      "clause_id": "SVC-017",
+      "source": "data/demoshop_service_standard.md",
+      "clause_sha256": "1d4b0364e3b04f9100e2405391896faf99741048834759ebee2f89700597c9f9",
+      "chunk_ids": [
+        "demo-shop-service:1.3.1:SVC-017:0:12eba1e3f6869541"
+      ]
+    },
+    {
+      "clause_id": "SVC-018",
+      "source": "data/demoshop_service_standard.md",
+      "clause_sha256": "93b58b33aba243443574ed935eac244578eeb82169d0bda8c60cccc0d192190e",
+      "chunk_ids": [
+        "demo-shop-service:1.3.1:SVC-018:0:7423e66060ff1bf5"
+      ]
+    },
+    {
+      "clause_id": "SVC-019",
+      "source": "data/demoshop_service_standard.md",
+      "clause_sha256": "64213647a56bc172648128175f9f7d1baec98baa8e2efda80896563a0c1c1cd8",
+      "chunk_ids": [
+        "demo-shop-service:1.3.1:SVC-019:0:ae9c7cd11186bfa1"
+      ]
+    },
+    {
+      "clause_id": "SVC-020",
+      "source": "data/demoshop_service_standard.md",
+      "clause_sha256": "9b7f1ad27a1253ea1ab626d80bf31b4c0371d3c9e114b767af4291b2bd489db3",
+      "chunk_ids": [
+        "demo-shop-service:1.3.1:SVC-020:0:4bbbb70a6b305918"
+      ]
+    },
+    {
+      "clause_id": "SVC-021",
+      "source": "data/demoshop_service_standard.md",
+      "clause_sha256": "9846c6a946c87fb0248ce61e45eed444e554b42ed2c8e9506a6ae961a9f6902e",
+      "chunk_ids": [
+        "demo-shop-service:1.3.1:SVC-021:0:f8c169cac732bae1"
+      ]
+    },
+    {
+      "clause_id": "SVC-022",
+      "source": "data/demoshop_service_standard.md",
+      "clause_sha256": "c78455071838f9959620b2577bafc20b33ee10f6eae622bb9b452fd257d398bc",
+      "chunk_ids": [
+        "demo-shop-service:1.3.1:SVC-022:0:0c7dfd3cbee9b3ee"
+      ]
+    },
+    {
+      "clause_id": "SVC-023",
+      "source": "data/demoshop_service_standard.md",
+      "clause_sha256": "370af60464f867e6b1221433b7f2f4436a316f3f11371f3e532b4f843d0457e6",
+      "chunk_ids": [
+        "demo-shop-service:1.3.1:SVC-023:0:9cc7c2e00a3a996b"
+      ]
+    },
+    {
+      "clause_id": "SVC-024",
+      "source": "data/demoshop_service_standard.md",
+      "clause_sha256": "a2530b2fbba360998105994a4e6810eb515c0248283177f815a713aa7e5ba195",
+      "chunk_ids": [
+        "demo-shop-service:1.3.1:SVC-024:0:ecf1c0d9219a04c8"
+      ]
+    },
+    {
+      "clause_id": "SVC-025",
+      "source": "data/demoshop_service_standard.md",
+      "clause_sha256": "865ee6206e81203dc226fa40f4c9ba846c2bbf456548eed5aa3b811d94509bce",
+      "chunk_ids": [
+        "demo-shop-service:1.3.1:SVC-025:0:a87277dcf601f5e7"
+      ]
+    },
+    {
+      "clause_id": "SVC-026",
+      "source": "data/demoshop_service_standard.md",
+      "clause_sha256": "dc084d50f1b45a660358687848db42c7f7681c3f9ae5f82591066ca09db55376",
+      "chunk_ids": [
+        "demo-shop-service:1.3.1:SVC-026:0:dc04a1434ddba4e0"
+      ]
+    },
+    {
+      "clause_id": "SVC-027",
+      "source": "data/demoshop_service_standard.md",
+      "clause_sha256": "d40e1c6f74853e2116a917a7cc0fca64ec7da537741f7566da477750a96dc0aa",
+      "chunk_ids": [
+        "demo-shop-service:1.3.1:SVC-027:0:093c03b6edc7465c"
+      ]
+    },
+    {
+      "clause_id": "SVC-028",
+      "source": "data/demoshop_service_standard.md",
+      "clause_sha256": "f14ced6aedb0cbc7eb66d46d66941265e14428e30e7a05e527708546a3f4e9c9",
+      "chunk_ids": [
+        "demo-shop-service:1.3.1:SVC-028:0:0cc03372986c6f8f"
+      ]
+    },
+    {
+      "clause_id": "SVC-029",
+      "source": "data/demoshop_service_standard.md",
+      "clause_sha256": "f72c50209e180db1dd8653d114afd8bb0d753eed01a93463a33855e6f8ca3cdd",
+      "chunk_ids": [
+        "demo-shop-service:1.3.1:SVC-029:0:b696f8e6e0f285cc"
+      ]
+    },
+    {
+      "clause_id": "SVC-030",
+      "source": "data/demoshop_service_standard.md",
+      "clause_sha256": "001c2eb646e80ece5de2cbbe7ad6d6db6eff6ebf0e21e9338d9baf593ba9dd5a",
+      "chunk_ids": [
+        "demo-shop-service:1.3.1:SVC-030:0:c2f55e829c5d0ab3"
+      ]
+    },
+    {
+      "clause_id": "SVC-031",
+      "source": "data/demoshop_service_standard.md",
+      "clause_sha256": "b41bc65690a183895b1ac0431e6a3f604b0316960dba20f6c2dcad2dc80bcefe",
+      "chunk_ids": [
+        "demo-shop-service:1.3.1:SVC-031:0:b22c48d014f9a61a"
+      ]
+    },
+    {
+      "clause_id": "SVC-032",
+      "source": "data/demoshop_service_standard.md",
+      "clause_sha256": "201e15c717f9349245a94a9a2bc55282d346256f933d6c07dd0df518f6678dfa",
+      "chunk_ids": [
+        "demo-shop-service:1.3.1:SVC-032:0:8da1e20496b2b620"
+      ]
+    },
+    {
+      "clause_id": "SVC-033",
+      "source": "data/demoshop_service_standard.md",
+      "clause_sha256": "b6bd205f74f33136bd63018e8a7912654203b522aff01902e13c7dcfb8395669",
+      "chunk_ids": [
+        "demo-shop-service:1.3.1:SVC-033:0:6aae8f5ad83b400d"
+      ]
+    },
+    {
+      "clause_id": "SVC-034",
+      "source": "data/demoshop_service_standard.md",
+      "clause_sha256": "12b6d787b2c3e938d44aaf4ffb8a2412ec0696e7cdbdc9dcdaa34593c99632ad",
+      "chunk_ids": [
+        "demo-shop-service:1.3.1:SVC-034:0:89dde518c230d798"
+      ]
+    },
+    {
+      "clause_id": "SVC-035",
+      "source": "data/demoshop_service_standard.md",
+      "clause_sha256": "87ee877d5e685a062706b95a5a0f2a462d4e799270fb0f235748b4bb2fe62df9",
+      "chunk_ids": [
+        "demo-shop-service:1.3.1:SVC-035:0:5225ac32055985ff"
+      ]
+    },
+    {
+      "clause_id": "SVC-036",
+      "source": "data/demoshop_service_standard.md",
+      "clause_sha256": "cceeb3be0615203331c0d3612a0193bb3a6d6d124ed5ec15f8f5caf4d511ea6c",
+      "chunk_ids": [
+        "demo-shop-service:1.3.1:SVC-036:0:4009791495646167"
+      ]
+    },
+    {
+      "clause_id": "SVC-037",
+      "source": "data/demoshop_service_standard.md",
+      "clause_sha256": "4b02c4400fc5ee70a1c8bc2bebea35cf2625c04845f75adfca5d7f2b249b1a69",
+      "chunk_ids": [
+        "demo-shop-service:1.3.1:SVC-037:0:38cd9771bcde7a47"
+      ]
+    },
+    {
+      "clause_id": "SVC-038",
+      "source": "data/demoshop_service_standard.md",
+      "clause_sha256": "44581b8f4d46ce717935bd23121e69fcd7ac6615f058cf53f46123c42400587a",
+      "chunk_ids": [
+        "demo-shop-service:1.3.1:SVC-038:0:128d9f96c97d1958"
+      ]
+    },
+    {
+      "clause_id": "SVC-039",
+      "source": "data/demoshop_service_standard.md",
+      "clause_sha256": "4f610665584a3dcf2d37cf9c85261f7c3491c1535e067d559a4a438ea240828e",
+      "chunk_ids": [
+        "demo-shop-service:1.3.1:SVC-039:0:340b3e0259652006"
+      ]
+    },
+    {
+      "clause_id": "SVC-040",
+      "source": "data/demoshop_service_standard.md",
+      "clause_sha256": "a8618af17e4112850bf5b40d601a79d9aadc68115a5493920926ad1c65af74bf",
+      "chunk_ids": [
+        "demo-shop-service:1.3.1:SVC-040:0:e3d1254f6c4a0b5a"
+      ]
+    },
+    {
+      "clause_id": "CAT-001",
+      "source": "data/demoshop_catalog.md",
+      "clause_sha256": "ca3085fa1751c30e37c243ff6fdf590e7ba0503e9bae1ffc2a18fce12b45f5b0",
+      "chunk_ids": [
+        "demo-shop-catalog:1.3.1:CAT-001:0:50c968d5e481dd8e"
+      ]
+    },
+    {
+      "clause_id": "CAT-002",
+      "source": "data/demoshop_catalog.md",
+      "clause_sha256": "0d263acb1f29032cac3945f09b75953ccb0fe9705199732c930351ee00f22654",
+      "chunk_ids": [
+        "demo-shop-catalog:1.3.1:CAT-002:0:1a2be3836c6dcc24"
+      ]
+    },
+    {
+      "clause_id": "CAT-003",
+      "source": "data/demoshop_catalog.md",
+      "clause_sha256": "89a00d5f047672da245ef3555ba665e4d55eb75f2745749f487f4751c50728ba",
+      "chunk_ids": [
+        "demo-shop-catalog:1.3.1:CAT-003:0:64e565b76dab0b49"
+      ]
+    },
+    {
+      "clause_id": "CAT-004",
+      "source": "data/demoshop_catalog.md",
+      "clause_sha256": "f07a17bad02a9cba7f9ef85813a915a40f290c8d89637a5101919f2fe3af3c2f",
+      "chunk_ids": [
+        "demo-shop-catalog:1.3.1:CAT-004:0:baf1a4c1ad2967cd"
+      ]
+    },
+    {
+      "clause_id": "CAT-005",
+      "source": "data/demoshop_catalog.md",
+      "clause_sha256": "b09b3414ad1a553320ba8e137d3e69ac30ba34e516d857eef70fd0125c94d5fa",
+      "chunk_ids": [
+        "demo-shop-catalog:1.3.1:CAT-005:0:bc89933f459deb09"
+      ]
+    },
+    {
+      "clause_id": "CAT-006",
+      "source": "data/demoshop_catalog.md",
+      "clause_sha256": "562119178fa9ace03d670eb95a1710978580eb7a1b0479b9b59f5f91a4ebd538",
+      "chunk_ids": [
+        "demo-shop-catalog:1.3.1:CAT-006:0:907e39e94c06836b"
+      ]
+    },
+    {
+      "clause_id": "CAT-007",
+      "source": "data/demoshop_catalog.md",
+      "clause_sha256": "9482dca2da2030243a44c8133cb910f9e74bee4055495f5b39f8d77150d8516f",
+      "chunk_ids": [
+        "demo-shop-catalog:1.3.1:CAT-007:0:311ed2beb9b13d91"
+      ]
+    },
+    {
+      "clause_id": "CAT-008",
+      "source": "data/demoshop_catalog.md",
+      "clause_sha256": "ebd0a54c9a0a71c7b009c92440808b234b262080bbe442e92c45dd0422d35292",
+      "chunk_ids": [
+        "demo-shop-catalog:1.3.1:CAT-008:0:2a6c9eb1a5d9de22"
+      ]
+    },
+    {
+      "clause_id": "CAT-009",
+      "source": "data/demoshop_catalog.md",
+      "clause_sha256": "c590bf03ec2602363b804926d729f3c3d673985e5dd7a1395ad06f8ba5664a58",
+      "chunk_ids": [
+        "demo-shop-catalog:1.3.1:CAT-009:0:d21e5ec3b7639fde"
+      ]
+    },
+    {
+      "clause_id": "CAT-010",
+      "source": "data/demoshop_catalog.md",
+      "clause_sha256": "b77c4d7d3779570324c461cc55b8dcede81b50ba9093d7bf1e825d04af0695a4",
+      "chunk_ids": [
+        "demo-shop-catalog:1.3.1:CAT-010:0:d1cc51bc8849b2d2"
+      ]
+    },
+    {
+      "clause_id": "CAT-011",
+      "source": "data/demoshop_catalog.md",
+      "clause_sha256": "80c3c803227aca30b78e2d61620d738afa0a82b551763b474d32108fb64ff25c",
+      "chunk_ids": [
+        "demo-shop-catalog:1.3.1:CAT-011:0:8b22a054ce87dba0"
+      ]
+    },
+    {
+      "clause_id": "CAT-012",
+      "source": "data/demoshop_catalog.md",
+      "clause_sha256": "79f33c84f7eed2067564f4c935f6dc7ee55e86a48317b6640b76f2ac058b4cc8",
+      "chunk_ids": [
+        "demo-shop-catalog:1.3.1:CAT-012:0:a67bcb04d0b15f55"
+      ]
+    },
+    {
+      "clause_id": "CAT-013",
+      "source": "data/demoshop_catalog.md",
+      "clause_sha256": "b51bbb182fab5736f4104c266033080599d537045660c4dd0007073504f42ab1",
+      "chunk_ids": [
+        "demo-shop-catalog:1.3.1:CAT-013:0:c20d9b7758b020db"
+      ]
+    },
+    {
+      "clause_id": "CAT-014",
+      "source": "data/demoshop_catalog.md",
+      "clause_sha256": "6d8118f49d132eb21ba0167d79a2270c70f55cfdefd21752ced94e0f5f716f7e",
+      "chunk_ids": [
+        "demo-shop-catalog:1.3.1:CAT-014:0:dffb9409e76a5aa9"
+      ]
+    },
+    {
+      "clause_id": "CAT-015",
+      "source": "data/demoshop_catalog.md",
+      "clause_sha256": "5180127b068819297e3565cad1c7c3dce6a818d7e4a8b1cd4c0d5ed1789c07c3",
+      "chunk_ids": [
+        "demo-shop-catalog:1.3.1:CAT-015:0:0dc931479b85a34e"
+      ]
+    },
+    {
+      "clause_id": "CAT-016",
+      "source": "data/demoshop_catalog.md",
+      "clause_sha256": "bb6c02c1ad49389b4cd0366a9a64ff4a4dc98e232924d8ff3b1091bae5f7ac61",
+      "chunk_ids": [
+        "demo-shop-catalog:1.3.1:CAT-016:0:4e2a4425f9af4fb2"
+      ]
+    },
+    {
+      "clause_id": "CAT-017",
+      "source": "data/demoshop_catalog.md",
+      "clause_sha256": "4c7e06ed1767fc03d7f851fa31eaec3bfd3d846a761dd16c6a4fa40a28e3fcd5",
+      "chunk_ids": [
+        "demo-shop-catalog:1.3.1:CAT-017:0:8aa377d09a14a7f9"
+      ]
+    },
+    {
+      "clause_id": "CAT-018",
+      "source": "data/demoshop_catalog.md",
+      "clause_sha256": "f4594752b27d203fb0613d91577a7d717ffe61df9368797059275f17f125accf",
+      "chunk_ids": [
+        "demo-shop-catalog:1.3.1:CAT-018:0:f96c82bea59e427a"
+      ]
+    },
+    {
+      "clause_id": "CAT-019",
+      "source": "data/demoshop_catalog.md",
+      "clause_sha256": "937bda6cbd56b332b2614cb6f8e3b52534117694ebd3051044153b895990853b",
+      "chunk_ids": [
+        "demo-shop-catalog:1.3.1:CAT-019:0:1aa115676ea73573"
+      ]
+    },
+    {
+      "clause_id": "CAT-020",
+      "source": "data/demoshop_catalog.md",
+      "clause_sha256": "7f62ffede1f675fdec8741279a2d901198fe989bc27dff507a6bc8d065c5081d",
+      "chunk_ids": [
+        "demo-shop-catalog:1.3.1:CAT-020:0:00b6d2745a6dca6f"
+      ]
+    }
+  ]
+}

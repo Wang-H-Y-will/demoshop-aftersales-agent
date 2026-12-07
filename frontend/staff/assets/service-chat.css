@@ -1,0 +1,8 @@
+.staff-live-thread{max-height:600px;min-height:350px;overflow-y:auto;background:#fafcf9}
+.staff-chat-message{display:flex;flex-direction:column;align-items:flex-start;margin:18px 0;padding-right:35px}
+.staff-chat-message.outgoing{align-items:flex-end;padding-right:0;padding-left:35px}
+.staff-chat-meta{font-size:11px;color:#7a8b7a;margin:0 0 7px}
+.staff-chat-bubble{max-width:100%;padding:14px 17px;border-radius:0 14px 14px;background:#f0f4ee;line-height:1.9;font-size:13px;overflow-wrap:anywhere}
+.outgoing .staff-chat-bubble{background:#e3f0ea;border-radius:14px 0 14px 14px}
+.staff-chat-system{font-size:11px;text-align:center;color:#80907e;line-height:1.9;margin:15px}
+.plain-message{white-space:pre-wrap;overflow-wrap:anywhere}

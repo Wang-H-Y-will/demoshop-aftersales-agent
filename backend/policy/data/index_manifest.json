@@ -1,0 +1,392 @@
+{
+  "schema_version": 2,
+  "status": "ok",
+  "rebuilt_at": "2026-11-11T17:40:08.636627+00:00",
+  "policy_sha256": "4f43158160faa46d00742e9ca7279578dd0a2dbf094492e19b76cb6136ec93f9",
+  "section_count": 20,
+  "knowledge_section_count": 60,
+  "policy_index": {
+    "policy_id": "demo-shop-refund",
+    "policy_version": "1.3.1",
+    "source_sha256": "4f43158160faa46d00742e9ca7279578dd0a2dbf094492e19b76cb6136ec93f9",
+    "chunk_version": "pol-h3-v2",
+    "chunking_sha256": "67e845677651090897ad22ed90ae21103edfdec76c219ababe0c339f7f11cfbc",
+    "normalization_sha256": "5c32900ee77634555d327802255c5cd17c029107a13806703399bdf2b4b091e4",
+    "model": "intfloat/multilingual-e5-small",
+    "revision": "614241f622f53c4eeff9890bdc4f31cfecc418b3",
+    "dimension": 384,
+    "query_prefix": "query: ",
+    "passage_prefix": "passage: ",
+    "normalized": true,
+    "index_version": "b0110a3627a57b1a73167e46",
+    "collection": "demoshop_b0110a3627a57b1a73167e46_6dfe1960",
+    "count": 34,
+    "encoded_chunks": 0,
+    "reused_chunks": 34,
+    "metadata_rows_written": 0,
+    "unchanged": true,
+    "persistent_directory": "D:\\MyPython_code\\policy-refund-agent-main\\data\\chroma"
+  },
+  "knowledge_index": {
+    "sources_sha256": {
+      "demoshop_service_standard.md": "8c325a51eef2654ffa5eb38662b302929bf52a393f76c10589ef46d4393c0e00",
+      "demoshop_catalog.md": "742f949f49ec2d89d7f161b4ae0bfceba037dd684efa1234038a1bf90193cc03"
+    },
+    "version": "1.3.1",
+    "chunk_version": "service-h3-v2",
+    "chunking_sha256": "67e845677651090897ad22ed90ae21103edfdec76c219ababe0c339f7f11cfbc",
+    "normalization_sha256": "5c32900ee77634555d327802255c5cd17c029107a13806703399bdf2b4b091e4",
+    "model": "intfloat/multilingual-e5-small",
+    "revision": "614241f622f53c4eeff9890bdc4f31cfecc418b3",
+    "dimension": 384,
+    "normalized": true,
+    "imports_sha256": "",
+    "index_version": "5da90dd460d3c2219975015e",
+    "collection": "demoshop_service_5da90dd460d3c2219975015e_377562f8",
+    "count": 60,
+    "encoded_chunks": 0,
+    "reused_chunks": 60,
+    "metadata_rows_written": 0,
+    "unchanged": true,
+    "documents": 60
+  },
+  "retrieval_method": "bm25_semantic",
+  "smoke_retrieval_used": "vector-local",
+  "smoke_hits": [
+    {
+      "id": "demo-shop-refund:1.3.1:POL-002",
+      "section": "POL-002：退款申请期限"
+    },
+    {
+      "id": "demo-shop-refund:1.3.1:POL-007",
+      "section": "POL-007：申请、审批与处理状态"
+    },
+    {
+      "id": "demo-shop-refund:1.3.1:POL-006",
+      "section": "POL-006：金额与人工审批路径"
+    }
+  ],
+  "sections": [
+    {
+      "id": "demo-shop-refund:1.3.1:POL-001",
+      "section": "POL-001：适用范围与订单归属"
+    },
+    {
+      "id": "demo-shop-refund:1.3.1:POL-002",
+      "section": "POL-002：退款申请期限"
+    },
+    {
+      "id": "demo-shop-refund:1.3.1:POL-003",
+      "section": "POL-003：商品状况与标签要求"
+    },
+    {
+      "id": "demo-shop-refund:1.3.1:POL-004",
+      "section": "POL-004：电子产品通电与缺陷例外"
+    },
+    {
+      "id": "demo-shop-refund:1.3.1:POL-005",
+      "section": "POL-005：信息不足时的处理"
+    },
+    {
+      "id": "demo-shop-refund:1.3.1:POL-006",
+      "section": "POL-006：金额与人工审批路径"
+    },
+    {
+      "id": "demo-shop-refund:1.3.1:POL-007",
+      "section": "POL-007：申请、审批与处理状态"
+    },
+    {
+      "id": "demo-shop-refund:1.3.1:POL-008",
+      "section": "POL-008：政策之外的问题"
+    },
+    {
+      "id": "demo-shop-refund:1.3.1:POL-009",
+      "section": "POL-009：客户申请渠道与咨询边界"
+    },
+    {
+      "id": "demo-shop-refund:1.3.1:POL-010",
+      "section": "POL-010：申请理由与证明材料"
+    },
+    {
+      "id": "demo-shop-refund:1.3.1:POL-011",
+      "section": "POL-011：事实核实与更正"
+    },
+    {
+      "id": "demo-shop-refund:1.3.1:POL-012",
+      "section": "POL-012：多个条件的联合判断"
+    },
+    {
+      "id": "demo-shop-refund:1.3.1:POL-013",
+      "section": "POL-013：商品类别与无关资料"
+    },
+    {
+      "id": "demo-shop-refund:1.3.1:POL-014",
+      "section": "POL-014：订单号、申请号与进度查询"
+    },
+    {
+      "id": "demo-shop-refund:1.3.1:POL-015",
+      "section": "POL-015：金额、币种与目录价格"
+    },
+    {
+      "id": "demo-shop-refund:1.3.1:POL-016",
+      "section": "POL-016：确认的有效性与变更"
+    },
+    {
+      "id": "demo-shop-refund:1.3.1:POL-017",
+      "section": "POL-017：核实与人工审批的分工"
+    },
+    {
+      "id": "demo-shop-refund:1.3.1:POL-018",
+      "section": "POL-018：改变诉求与撤回咨询"
+    },
+    {
+      "id": "demo-shop-refund:1.3.1:POL-019",
+      "section": "POL-019：模拟退款与真实资金查询"
+    },
+    {
+      "id": "demo-shop-refund:1.3.1:POL-020",
+      "section": "POL-020：政策版本、来源与争议"
+    }
+  ],
+  "vector_chunks": 34,
+  "vector_error": null,
+  "gate": {
+    "passed": true,
+    "metrics": {
+      "hit@1": 0.84,
+      "hit@3": 0.9666666666666667,
+      "hit@5": 0.98,
+      "mrr": 0.9041111111111112,
+      "n": 150
+    },
+    "comparison_vs_tfidf": {
+      "hit@1": 0.0,
+      "hit@3": 0.0,
+      "hit@5": 0.0,
+      "mrr": 0.0
+    },
+    "evidence_file": "D:\\MyPython_code\\agent-learning\\artifacts\\project1_hybrid\\20261112\\comparison.json",
+    "baseline_path": "retrieval_baseline_bm25_semantic.json",
+    "note": "Real E5 and BGE, no degradation; user approved hybrid default conditional on comparison passing"
+  },
+  "changes": {
+    "policy": {
+      "added": [],
+      "removed": [],
+      "changed": [],
+      "unchanged": [
+        "POL-001",
+        "POL-002",
+        "POL-003",
+        "POL-004",
+        "POL-005",
+        "POL-006",
+        "POL-007",
+        "POL-008",
+        "POL-009",
+        "POL-010",
+        "POL-011",
+        "POL-012",
+        "POL-013",
+        "POL-014",
+        "POL-015",
+        "POL-016",
+        "POL-017",
+        "POL-018",
+        "POL-019",
+        "POL-020"
+      ]
+    },
+    "knowledge": {
+      "added": [],
+      "removed": [],
+      "changed": [],
+      "unchanged": [
+        "CAT-001",
+        "CAT-002",
+        "CAT-003",
+        "CAT-004",
+        "CAT-005",
+        "CAT-006",
+        "CAT-007",
+        "CAT-008",
+        "CAT-009",
+        "CAT-010",
+        "CAT-011",
+        "CAT-012",
+        "CAT-013",
+        "CAT-014",
+        "CAT-015",
+        "CAT-016",
+        "CAT-017",
+        "CAT-018",
+        "CAT-019",
+        "CAT-020",
+        "SVC-001",
+        "SVC-002",
+        "SVC-003",
+        "SVC-004",
+        "SVC-005",
+        "SVC-006",
+        "SVC-007",
+        "SVC-008",
+        "SVC-009",
+        "SVC-010",
+        "SVC-011",
+        "SVC-012",
+        "SVC-013",
+        "SVC-014",
+        "SVC-015",
+        "SVC-016",
+        "SVC-017",
+        "SVC-018",
+        "SVC-019",
+        "SVC-020",
+        "SVC-021",
+        "SVC-022",
+        "SVC-023",
+        "SVC-024",
+        "SVC-025",
+        "SVC-026",
+        "SVC-027",
+        "SVC-028",
+        "SVC-029",
+        "SVC-030",
+        "SVC-031",
+        "SVC-032",
+        "SVC-033",
+        "SVC-034",
+        "SVC-035",
+        "SVC-036",
+        "SVC-037",
+        "SVC-038",
+        "SVC-039",
+        "SVC-040"
+      ]
+    }
+  },
+  "chunk_profiles": {
+    "policy": {
+      "chunk_count": 34,
+      "char_count": {
+        "min": 62,
+        "median": 151.0,
+        "mean": 158.8235294117647,
+        "max": 299,
+        "total": 5400
+      },
+      "long_chunks": {
+        "count": 0,
+        "ratio": 0.0,
+        "ids": []
+      },
+      "over_soft_max": {
+        "count": 0,
+        "ratio": 0.0,
+        "ids": []
+      },
+      "tiny_chunks": {
+        "count": 0,
+        "ratio": 0.0,
+        "ids": []
+      },
+      "empty_chunks": [],
+      "duplicate_text_chunks": [],
+      "overlap_total_chars": 0,
+      "thresholds": {
+        "max_chars": 600,
+        "min_chars": 120,
+        "overlap_chars": 80,
+        "long_chars": 800,
+        "tiny_chars": 60
+      }
+    },
+    "knowledge": {
+      "chunk_count": 60,
+      "char_count": {
+        "min": 92,
+        "median": 141.5,
+        "mean": 144.11666666666667,
+        "max": 233,
+        "total": 8647
+      },
+      "long_chunks": {
+        "count": 0,
+        "ratio": 0.0,
+        "ids": []
+      },
+      "over_soft_max": {
+        "count": 0,
+        "ratio": 0.0,
+        "ids": []
+      },
+      "tiny_chunks": {
+        "count": 0,
+        "ratio": 0.0,
+        "ids": []
+      },
+      "empty_chunks": [],
+      "duplicate_text_chunks": [],
+      "overlap_total_chars": 0,
+      "thresholds": {
+        "max_chars": 600,
+        "min_chars": 120,
+        "overlap_chars": 80,
+        "long_chars": 800,
+        "tiny_chars": 60
+      }
+    }
+  },
+  "tfidf_matrix_rebuilt": "full",
+  "minsearch_rebuilt": "full",
+  "semantic_update": "reuse unchanged embeddings; publish copy-on-write collection",
+  "pgvector_update": "not enabled; no optional PostgreSQL vector table mutated",
+  "profile_sha256": {
+    "policy": "0e46084884482e15cde0a7954d1cb82a3c5f34a634ed37e1997fe46522810c0c",
+    "knowledge": "9caaca8df3580bcc31de05f0574aa50d7d2023a0bc86d81c00355787b9f47f2c"
+  },
+  "rerank_configuration": {
+    "model": "BAAI/bge-reranker-v2-m3",
+    "revision": "953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e",
+    "candidate_pool": 12,
+    "top_n": 5
+  },
+  "rerank_updated_at": "2026-11-12T06:31:38.863724+00:00",
+  "hybrid_configuration": {
+    "bm25_k1": 1.5,
+    "bm25_b": 0.75,
+    "candidate_pool": 15,
+    "lexical_backend": "bm25",
+    "rrf_k": 60,
+    "policy_semantic": {
+      "policy_id": "demo-shop-refund",
+      "policy_version": "1.3.1",
+      "source_sha256": "4f43158160faa46d00742e9ca7279578dd0a2dbf094492e19b76cb6136ec93f9",
+      "chunk_version": "pol-h3-v2",
+      "chunking_sha256": "67e845677651090897ad22ed90ae21103edfdec76c219ababe0c339f7f11cfbc",
+      "normalization_sha256": "5c32900ee77634555d327802255c5cd17c029107a13806703399bdf2b4b091e4",
+      "model": "intfloat/multilingual-e5-small",
+      "revision": "614241f622f53c4eeff9890bdc4f31cfecc418b3",
+      "dimension": 384,
+      "query_prefix": "query: ",
+      "passage_prefix": "passage: ",
+      "normalized": true
+    },
+    "knowledge_semantic": {
+      "sources_sha256": {
+        "demoshop_service_standard.md": "8c325a51eef2654ffa5eb38662b302929bf52a393f76c10589ef46d4393c0e00",
+        "demoshop_catalog.md": "742f949f49ec2d89d7f161b4ae0bfceba037dd684efa1234038a1bf90193cc03"
+      },
+      "version": "1.3.1",
+      "chunk_version": "service-h3-v2",
+      "chunking_sha256": "67e845677651090897ad22ed90ae21103edfdec76c219ababe0c339f7f11cfbc",
+      "normalization_sha256": "5c32900ee77634555d327802255c5cd17c029107a13806703399bdf2b4b091e4",
+      "model": "intfloat/multilingual-e5-small",
+      "revision": "614241f622f53c4eeff9890bdc4f31cfecc418b3",
+      "dimension": 384,
+      "normalized": true,
+      "imports_sha256": ""
+    }
+  },
+  "bm25_index_rebuilt": "full global statistics; source/normalization cached"
+}
